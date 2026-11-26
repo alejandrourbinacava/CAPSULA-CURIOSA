@@ -3,7 +3,17 @@ node_modules/
 # secretos (las API keys van en GitHub Secrets, NUNCA en el repo)
 .env
 # salidas de render
-out/
+out/*
+!out/mk.mjs
+!out/timecheck.mjs
+!out/sentences.mjs
+!out/commit_ep.sh
+!out/GUIA_ESCENAS.md
+!out/BRIEF_EPISODIO.md
+!out/_fix_templates.py
+!out/clipcheck.py
+!out/blackcheck.py
+!out/recover_ai33.mjs
 # temporales de generación de voz
 public/voz1deep/_raw/
 public/voz1full/_raw/
