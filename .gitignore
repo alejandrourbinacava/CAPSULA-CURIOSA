@@ -14,6 +14,7 @@ out/*
 !out/clipcheck.py
 !out/blackcheck.py
 !out/recover_ai33.mjs
+!out/make025b.mjs
 # temporales de generación de voz
 public/voz1deep/_raw/
 public/voz1full/_raw/
