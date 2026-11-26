@@ -13,12 +13,24 @@ import { AutoVideo, TOTAL as TOTAL_AUTO } from "./AutoVideo";
 import { AutoThumb } from "./AutoThumb";
 import { makeSceneVideo } from "./scenes/SceneVideo";
 import testScenes from "../public/active/scenes.json";
+import { makeShortClip, SHORT_TAIL, type ShortProps } from "./ShortClip";
 
 const SceneTest = makeSceneVideo(testScenes as any);
+const ShortTest = makeShortClip(SceneTest);
 
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition
+        id="Short"
+        component={ShortTest}
+        durationInFrames={300}
+        fps={30}
+        width={1080}
+        height={1920}
+        defaultProps={{ start: 0, end: 5, hook1: "", hook2: "", cta: "", words: [] } as ShortProps}
+        calculateMetadata={({ props }) => ({ durationInFrames: Math.ceil((props.end - props.start + SHORT_TAIL) * 30) })}
+      />
       <Composition
         id="Scene"
         component={SceneTest}
