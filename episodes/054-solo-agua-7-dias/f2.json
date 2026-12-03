@@ -1,0 +1,807 @@
+{
+  "titulo": "Qué le pasa a tu cuerpo si solo bebes agua durante 7 días",
+  "mini": {
+    "negro": "SOLO AGUA",
+    "rojo": "7 DÍAS"
+  },
+  "puntos": [
+    {
+      "etiqueta": "Día 1",
+      "titulo_rojo": "DÍA 1",
+      "titulo_negro": "SOLO AGUA",
+      "circulo": "the man pouring a big glass of water next to an empty plate with a knife and fork",
+      "escenas": [
+        {
+          "s": "Día uno. Solo agua.",
+          "img": "the man holding a glass of water and pushing away a plate with a sandwich",
+          "frase": "Solo agua, nada más",
+          "rojo": false
+        },
+        {
+          "s": "¿Cómo puede ser? Porque",
+          "img": "the man looking surprised at a slice of watermelon dripping water",
+          "obj": "a bowl of soup with steam",
+          "frase": "La comida también es agua",
+          "rojo": false
+        },
+        {
+          "s": "Según la Clínica Mayo,",
+          "img": "the man pointing at a pie chart where one fifth slice is a plate of food and the rest is a glass",
+          "frase": "Una quinta parte, comida",
+          "rojo": true
+        },
+        {
+          "s": "Así que, aunque llenes",
+          "img": "the man filling a glass at the kitchen tap while a salt shaker walks away",
+          "frase": "También se va la sal",
+          "rojo": false
+        },
+        {
+          "s": "La mayor parte del",
+          "img": "the man comparing a salty bag of crisps with a glass of tap water on a scale",
+          "obj": "a salt shaker with a small crown",
+          "frase": "El sodio viene comiendo",
+          "rojo": false
+        },
+        {
+          "s": "Por dentro, tu cuerpo",
+          "img": "the man opening a small pantry door on his belly showing a liver with sugar cubes inside",
+          "frase": "Tira del glucógeno",
+          "rojo": false
+        },
+        {
+          "s": "Pero hay un cambio",
+          "img": "the man watching a thermometer-like gauge labelled insulin going down",
+          "obj": "cartoon kidney holding a salt crystal",
+          "frase": "La insulina baja",
+          "rojo": true
+        },
+        {
+          "s": "Cuando baja, tus riñones",
+          "img": "the man looking at two cartoon kidneys letting go of salt crystals followed by water drops",
+          "frase": "El sodio arrastra agua",
+          "rojo": false
+        },
+        {
+          "s": "El resultado sí está",
+          "img": "the man walking quickly towards a bathroom door, holding a glass of water",
+          "frase": "Vas más al baño",
+          "rojo": true
+        },
+        {
+          "s": "Además, es probable que",
+          "img": "the man holding his growling stomach and looking at a wall clock at lunchtime",
+          "obj": "a wall clock pointing at two o'clock",
+          "frase": "Tu estómago tiene horario",
+          "rojo": false
+        },
+        {
+          "s": "Los médicos lo achacan",
+          "img": "the man rubbing his temples next to an empty coffee cup and a sugar cube",
+          "frase": "Azúcar, agua y cafeína",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué significa esto para",
+          "img": "the man balancing a glass of water in one hand and a salt shaker in the other",
+          "frase": "Va de agua y sal",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "Día 2",
+      "titulo_rojo": "DÍA 2",
+      "titulo_negro": "LA BÁSCULA ENGAÑA",
+      "circulo": "the man standing on a bathroom scale looking surprised while water drops fly off him",
+      "escenas": [
+        {
+          "s": "Día dos. Te subes",
+          "img": "the man standing on a bathroom scale with his mouth open in surprise",
+          "obj": "a bathroom scale display with a down arrow",
+          "frase": "La báscula baja deprisa",
+          "rojo": false
+        },
+        {
+          "s": "¿Es grasa? Muy poca.",
+          "img": "the man holding a small piece of fat in one hand and a big water drop in the other",
+          "frase": "Sobre todo es agua",
+          "rojo": true
+        },
+        {
+          "s": "Lo guarda empapado. Por",
+          "img": "the man holding a sugar cube with four water drops stuck to it",
+          "obj": "one sugar cube next to four water drops",
+          "frase": "Un gramo, cuatro de agua",
+          "rojo": true
+        },
+        {
+          "s": "Es como una esponja.",
+          "img": "the man squeezing a big yellow sponge and water pouring out",
+          "frase": "Una esponja que se escurre",
+          "rojo": false
+        },
+        {
+          "s": "Y con ella se",
+          "img": "the man waving goodbye to a banana-shaped potassium symbol floating away with a water drop",
+          "obj": "a big fat storage jar, almost full",
+          "frase": "También se va potasio",
+          "rojo": false
+        },
+        {
+          "s": "Por eso la báscula engaña",
+          "img": "the man pointing at a scale with a big question mark above it",
+          "frase": "La báscula engaña",
+          "rojo": false
+        },
+        {
+          "s": "Con tanto líquido saliendo",
+          "img": "the man looking at a glass of dark yellow liquid next to a light one, thinking",
+          "frase": "Orina más oscura",
+          "rojo": false
+        },
+        {
+          "s": "Y aquí viene la",
+          "img": "the man eating a plate of rice while a sponge refills with water beside him",
+          "obj": "a sponge soaking up water",
+          "frase": "El agua vuelve",
+          "rojo": true
+        },
+        {
+          "s": "No es que hayas",
+          "img": "the man shrugging next to a chalkboard with a simple chemistry flask drawing",
+          "frase": "No es culpa, es química",
+          "rojo": false
+        },
+        {
+          "s": "Para ti, la lección",
+          "img": "the man holding two weights, one labelled with a water drop and one with a fat drop",
+          "frase": "Esos kilos son agua",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "Día 3",
+      "titulo_rojo": "DÍA 3",
+      "titulo_negro": "MAREO Y SALES",
+      "circulo": "the man standing up from his bed and holding his head, dizzy stars spinning around him",
+      "escenas": [
+        {
+          "s": "Día tres. Te levantas",
+          "img": "the man sitting up in bed and holding his head with little stars spinning around",
+          "frase": "Todo da vueltas",
+          "rojo": false
+        },
+        {
+          "s": "Tienes que agarrarte a",
+          "img": "the man leaning with one hand against a wall, eyes closed",
+          "frase": "Muy, muy común",
+          "rojo": false
+        },
+        {
+          "s": "En una revisión de casi",
+          "img": "the man reading a big clipboard with a bar showing one in four people",
+          "obj": "four little people icons, one of them highlighted",
+          "frase": "Una de cada cuatro",
+          "rojo": true
+        },
+        {
+          "s": "¿Por qué pasa? Por",
+          "img": "the man looking at a blood vessel tube that is half empty",
+          "frase": "Menos sodio, menos líquido",
+          "rojo": false
+        },
+        {
+          "s": "Y menos líquido significa",
+          "img": "the man standing while an arrow shows blood going down towards his legs",
+          "obj": "a pressure gauge with the needle low",
+          "frase": "La sangre baja",
+          "rojo": false
+        },
+        {
+          "s": "Normalmente tu cuerpo lo",
+          "img": "the man with a small worried brain floating above his head receiving fewer drops",
+          "frase": "Llega menos sangre al cerebro",
+          "rojo": true
+        },
+        {
+          "s": "Los médicos lo llaman",
+          "img": "the man stepping out of a steamy hot shower and feeling dizzy",
+          "frase": "Hipotensión ortostática",
+          "rojo": false
+        },
+        {
+          "s": "Aquí entran en juego",
+          "img": "the man juggling three balls labelled Na, K and Mg",
+          "frase": "Sodio, potasio y magnesio",
+          "rojo": true
+        },
+        {
+          "s": "Son electrolitos, minerales con",
+          "img": "the man holding a glass of water with tiny lightning sparks inside it",
+          "obj": "a lightning bolt inside a water drop",
+          "frase": "Minerales con carga eléctrica",
+          "rojo": false
+        },
+        {
+          "s": "Y no comes nada",
+          "img": "the man holding his calf with a cramp, a little lightning bolt on the muscle",
+          "frase": "Calambres y debilidad",
+          "rojo": false
+        },
+        {
+          "s": "Lo que significa para",
+          "img": "the man pointing at a warning sign next to a half empty salt shaker",
+          "frase": "Te faltan sales",
+          "rojo": true
+        },
+        {
+          "s": "Y una caída al",
+          "img": "the man carefully sitting on the edge of the bed before standing up",
+          "frase": "Una caída hace daño",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "Día 4",
+      "titulo_rojo": "DÍA 4",
+      "titulo_negro": "ALIENTO CETÓNICO",
+      "circulo": "the man covering his mouth with his hand, a small fruity cloud coming out, a nail polish remover bottle beside him",
+      "escenas": [
+        {
+          "s": "Día cuatro. Alguien se",
+          "img": "the man breathing out a small green fruity cloud and looking embarrassed",
+          "obj": "a nail polish remover bottle",
+          "frase": "Tu aliento ha cambiado",
+          "rojo": false
+        },
+        {
+          "s": "No es que te",
+          "img": "the man holding a toothbrush and shaking his head, a liver turning fat drops into little energy balls",
+          "frase": "Es tu metabolismo",
+          "rojo": false
+        },
+        {
+          "s": "Tu cerebro, que normalmente",
+          "img": "the man pointing at a cartoon brain eating small energy balls instead of sugar cubes",
+          "obj": "cartoon brain with a fuel pump",
+          "frase": "Tu cerebro cambia de combustible",
+          "rojo": false
+        },
+        {
+          "s": "En ayunos de varias",
+          "img": "the man showing a pie chart with two thirds coloured in",
+          "frase": "Hasta dos tercios",
+          "rojo": true
+        },
+        {
+          "s": "Una de ellas se",
+          "img": "the man holding a nail polish remover bottle with a surprised face",
+          "frase": "Acetona, como el quitaesmalte",
+          "rojo": true
+        },
+        {
+          "s": "La acetona es tan",
+          "img": "the man breathing out while tiny dots travel from his chest out of his mouth",
+          "obj": "cartoon pair of lungs",
+          "frase": "Sale al respirar",
+          "rojo": false
+        },
+        {
+          "s": "El dato curioso: durante",
+          "img": "the man blowing into a small handheld breath meter",
+          "frase": "Se detecta oliendo el aliento",
+          "rojo": false
+        },
+        {
+          "s": "Y como no comes",
+          "img": "the man with a dry tongue looking at an empty glass",
+          "frase": "Boca seca, más olor",
+          "rojo": false
+        },
+        {
+          "s": "Pero hay algo importante",
+          "img": "the man holding a small bottle with an acid warning symbol, calm face",
+          "obj": "a balance scale perfectly level",
+          "frase": "Las cetonas son ácidos",
+          "rojo": false
+        },
+        {
+          "s": "En una persona con diabetes",
+          "img": "the man holding a glucose meter next to a red alarm light",
+          "frase": "En diabetes, urgencia",
+          "rojo": true
+        },
+        {
+          "s": "Por eso, si tienes",
+          "img": "the man shaking his head at a calendar with seven crossed days, a stethoscope beside it",
+          "frase": "Nunca por tu cuenta",
+          "rojo": false
+        },
+        {
+          "s": "No es suciedad. Es",
+          "img": "the man smiling and holding a simple chemistry flask",
+          "frase": "Es química, no suciedad",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "Día 5",
+      "titulo_rojo": "DÍA 5",
+      "titulo_negro": "TU CORAZÓN",
+      "circulo": "the man holding a big red heart with a heartbeat line and a small lightning bolt",
+      "escenas": [
+        {
+          "s": "Día cinco. Tu corazón",
+          "img": "the man holding a big red heart with a small lightning bolt on it",
+          "obj": "a heartbeat line on a small monitor",
+          "frase": "Cada latido es electricidad",
+          "rojo": false
+        },
+        {
+          "s": "Según la Biblioteca Nacional",
+          "img": "the man looking at a heart monitor with an irregular zigzag line",
+          "frase": "Poco potasio, ritmo alterado",
+          "rojo": true
+        },
+        {
+          "s": "Y con el magnesio",
+          "img": "the man holding a magnifying glass over a small bottle labelled P",
+          "frase": "El fósforo, recuérdalo",
+          "rojo": false
+        },
+        {
+          "s": "Guárdate su nombre, porque",
+          "img": "the man tying a reminder string on his finger",
+          "obj": "a phosphorus symbol P inside a circle",
+          "frase": "Será el protagonista",
+          "rojo": false
+        },
+        {
+          "s": "En la revisión de la",
+          "img": "the man with a hand on his chest and a jumping heart above him",
+          "frase": "Una de cada nueve, palpitaciones",
+          "rojo": true
+        },
+        {
+          "s": "Ahora, la parte que",
+          "img": "the man wearing a blood pressure cuff on his arm looking at the gauge",
+          "frase": "La tensión suele bajar",
+          "rojo": false
+        },
+        {
+          "s": "En un estudio con",
+          "img": "the man pointing at a bar chart with a tall bar going down",
+          "obj": "a hospital bed",
+          "frase": "La tensión bajó en clínica",
+          "rojo": false
+        },
+        {
+          "s": "Suena genial, ¿verdad? Pero",
+          "img": "the man lying in a hospital bed with a clipboard and a pill box next to him",
+          "frase": "Con médicos cada día",
+          "rojo": false
+        },
+        {
+          "s": "Si tomas medicación para",
+          "img": "the man holding a pill box and a glass of water with a dizzy face",
+          "frase": "Puede bajar demasiado",
+          "rojo": true
+        },
+        {
+          "s": "Además, esos estudios son",
+          "img": "the man looking at a tiny stack of papers through a magnifying glass",
+          "frase": "Estudios pequeños",
+          "rojo": false
+        },
+        {
+          "s": "Y ese equilibrio, durante",
+          "img": "the man holding a test tube rack with blood sample tubes",
+          "obj": "a balance scale with salt on one side and a heart on the other",
+          "frase": "Solo con análisis",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "Día 6",
+      "titulo_rojo": "DÍA 6",
+      "titulo_negro": "SUEÑO Y ÁNIMO",
+      "circulo": "the man lying awake in bed at night with wide open eyes, an alarm clock showing three o'clock",
+      "escenas": [
+        {
+          "s": "Día seis. Son las",
+          "img": "the man lying in bed with wide open eyes, a clock showing three o'clock",
+          "frase": "Despierto a las tres",
+          "rojo": false
+        },
+        {
+          "s": "Y, sin embargo, por",
+          "img": "the man yawning and dragging himself with a low battery icon above him",
+          "obj": "an empty battery icon",
+          "frase": "Una de cada tres, insomnio",
+          "rojo": true
+        },
+        {
+          "s": "También fueron frecuentes las",
+          "img": "the man holding his stomach with a slightly green face",
+          "frase": "Náuseas y dolor de cabeza",
+          "rojo": false
+        },
+        {
+          "s": "Una de las ideas",
+          "img": "the man sitting in bed with an alarm bell ringing above his head",
+          "obj": "a ringing alarm bell",
+          "frase": "Hormonas de alerta",
+          "rojo": false
+        },
+        {
+          "s": "Tiene sentido si lo",
+          "img": "the man holding a flashlight and searching inside an empty fridge",
+          "frase": "Despierto para buscar comida",
+          "rojo": false
+        },
+        {
+          "s": "Y aquí llega lo",
+          "img": "the man calmly reading a book with a crossed out hunger icon",
+          "frase": "El hambre casi desaparece",
+          "rojo": false
+        },
+        {
+          "s": "Según algunos estudios, la",
+          "img": "the man looking at a clock while a little hunger hormone character rises like a wave",
+          "obj": "simple wave chart going up and down",
+          "frase": "La grelina sube y baja",
+          "rojo": false
+        },
+        {
+          "s": "El hambre va por olas",
+          "img": "the man surfing a small wave and holding a fork and knife",
+          "frase": "El hambre va por olas",
+          "rojo": true
+        },
+        {
+          "s": "En un estudio alemán",
+          "img": "the man drinking a cup of broth with a small glass of juice beside him",
+          "frase": "Caldo y zumo, en clínica",
+          "rojo": false
+        },
+        {
+          "s": "más de nueve de",
+          "img": "the man smiling next to ten people icons, nine of them highlighted",
+          "frase": "Nueve de cada diez",
+          "rojo": true
+        },
+        {
+          "s": "Pero ese estudio lo",
+          "img": "the man frowning with crossed arms and a small storm cloud above his head",
+          "obj": "a small storm cloud",
+          "frase": "Primeros días: mal genio",
+          "rojo": false
+        },
+        {
+          "s": "Lo que significa para",
+          "img": "the man smiling on a cloud while a small low potassium warning appears",
+          "frase": "Sentirse bien no basta",
+          "rojo": false
+        },
+        {
+          "s": "Por eso, en los",
+          "img": "the man holding a blood test report next to a small happy face icon crossed out",
+          "frase": "Mandan los análisis",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "Día 7",
+      "titulo_rojo": "DÍA 7",
+      "titulo_negro": "AUTOFAGIA",
+      "circulo": "the man looking through a big magnifying glass at a giant cell with a recycling symbol inside",
+      "escenas": [
+        {
+          "s": "Día siete. Una semana.",
+          "img": "the man crossing off the seventh day on a wall calendar",
+          "frase": "Una semana entera",
+          "rojo": false
+        },
+        {
+          "s": "Hablemos de eso con",
+          "img": "the man looking through a magnifying glass at a cell taking apart old pieces",
+          "obj": "a recycling symbol inside a cell",
+          "frase": "Autofagia: reciclaje celular",
+          "rojo": false
+        },
+        {
+          "s": "Es tan importante que",
+          "img": "the man holding a gold medal and looking at a small yeast cell",
+          "frase": "Premio Nobel, dos mil dieciséis",
+          "rojo": true
+        },
+        {
+          "s": "Y el ayuno es",
+          "img": "the man pointing at a lab mouse next to a petri dish",
+          "obj": "a petri dish",
+          "frase": "Casi todo, en ratones",
+          "rojo": true
+        },
+        {
+          "s": "En personas es muy",
+          "img": "the man scratching his head in front of a microscope with a question mark",
+          "frase": "Difícil medirla en personas",
+          "rojo": false
+        },
+        {
+          "s": "Así que, cuando alguien",
+          "img": "the man holding a stop sign in front of a phone showing a clock and a magic wand",
+          "frase": "Más de lo demostrado",
+          "rojo": true
+        },
+        {
+          "s": "Con el sistema inmune",
+          "img": "the man looking at a small group of round white blood cells with a mouse beside them",
+          "obj": "cartoon white blood cell with a small shield",
+          "frase": "Menos células inflamatorias",
+          "rojo": false
+        },
+        {
+          "s": "Interesante, pero no es",
+          "img": "the man holding a cracked shield",
+          "frase": "A la larga, menos defensas",
+          "rojo": true
+        },
+        {
+          "s": "Lo que significa para",
+          "img": "the man holding a big question mark and a magnifying glass",
+          "frase": "Una pregunta abierta",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "Los riñones",
+      "titulo_rojo": "LOS RIÑONES",
+      "titulo_negro": "A TOPE",
+      "circulo": "the man hugging two big cartoon kidneys with water drops and a salt shaker around them",
+      "escenas": [
+        {
+          "s": "Los riñones. Llevan una",
+          "img": "the man pointing at two big cartoon kidneys working with a small filter",
+          "obj": "a big water jug",
+          "frase": "Ciento cuarenta litros al día",
+          "rojo": true
+        },
+        {
+          "s": "Durante el ayuno cambian",
+          "img": "the man watching two kidneys letting salt crystals go",
+          "frase": "Primero sueltan sodio",
+          "rojo": false
+        },
+        {
+          "s": "Pero pasados unos tres",
+          "img": "the man watching a kidney holding a stop sign and keeping a salt crystal",
+          "obj": "a hormone messenger envelope",
+          "frase": "Luego lo guardan todo",
+          "rojo": false
+        },
+        {
+          "s": "Por eso la báscula ya",
+          "img": "the man watching a kidney with a small sponge cleaning acid drops",
+          "frase": "Neutralizan los ácidos",
+          "rojo": false
+        },
+        {
+          "s": "Y, con los días,",
+          "img": "the man watching a kidney making sugar cubes like a small factory",
+          "obj": "cartoon kidney wearing a chef hat",
+          "frase": "Fabrican azúcar",
+          "rojo": true
+        },
+        {
+          "s": "Ahora, el dato que",
+          "img": "the man looking at small crystals piling up in a blood vessel",
+          "frase": "Sube el ácido úrico",
+          "rojo": false
+        },
+        {
+          "s": "En estudios antiguos con",
+          "img": "the man holding his red, sore big toe with a pained face",
+          "obj": "a foot with a red big toe",
+          "frase": "Riesgo de gota",
+          "rojo": true
+        },
+        {
+          "s": "Y un último peligro",
+          "img": "the man drinking from a huge jug of water with a worried face",
+          "frase": "Demasiada agua también daña",
+          "rojo": false
+        },
+        {
+          "s": "Es la hiponatremia, y",
+          "img": "the man holding a glass where salt dissolves and disappears",
+          "frase": "Hiponatremia: sodio diluido",
+          "rojo": true
+        },
+        {
+          "s": "Lo que significa para",
+          "img": "the man holding a measuring cup of water with a careful face",
+          "frase": "Importa cuánta agua",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "Volver a comer",
+      "titulo_rojo": "VOLVER A COMER",
+      "titulo_negro": "CUIDADO",
+      "circulo": "the man sitting in front of a huge plate of pasta with a yellow warning sign next to it",
+      "escenas": [
+        {
+          "s": "Volver a comer. Y",
+          "img": "the man holding a calendar page with the number eight and a warning sign",
+          "frase": "Lo más delicado: volver",
+          "rojo": false
+        },
+        {
+          "s": "Es el día ocho.",
+          "img": "the man sitting in front of a huge plate of pasta with a fork in his hand",
+          "obj": "a huge plate of spaghetti",
+          "frase": "Un plato enorme de pasta",
+          "rojo": false
+        },
+        {
+          "s": "Tu cuerpo recibe de",
+          "img": "the man watching a gauge labelled insulin shoot up",
+          "frase": "La insulina se dispara",
+          "rojo": true
+        },
+        {
+          "s": "Como estaban bajos después",
+          "img": "the man watching three mineral balls labelled P, K and Mg falling down a slide",
+          "obj": "a vitamin B1 pill",
+          "frase": "Los minerales se desploman",
+          "rojo": false
+        },
+        {
+          "s": "A todo esto se",
+          "img": "the man holding a book titled refeeding with a warning sign on the cover",
+          "frase": "Síndrome de realimentación",
+          "rojo": true
+        },
+        {
+          "s": "Al principio quizá no",
+          "img": "the man sitting on a sofa with puffy feet and holding his chest, tired face",
+          "frase": "Debilidad, hinchazón, falta de aire",
+          "rojo": false
+        },
+        {
+          "s": "Se describió con detalle",
+          "img": "the man looking at an old black and white history book",
+          "obj": "an old history book",
+          "frase": "Descrito tras la Segunda Guerra",
+          "rojo": false
+        },
+        {
+          "s": "Los médicos consideran que",
+          "img": "the man pointing at a calendar with five days circled",
+          "frase": "Más de cinco días: riesgo",
+          "rojo": true
+        },
+        {
+          "s": "Siete días con solo",
+          "img": "the man looking at a calendar with seven crossed days and an arrow to the next days",
+          "frase": "Lo peor llega después",
+          "rojo": false
+        },
+        {
+          "s": "Por eso, en los",
+          "img": "the man in a hospital bed eating a small bowl of soup with a spoon, a blood test tube beside him",
+          "obj": "a small bowl of soup",
+          "frase": "Poco a poco, con análisis",
+          "rojo": false
+        },
+        {
+          "s": "Lo que significa para",
+          "img": "the man pushing away a pizza box and holding a small bowl",
+          "frase": "No es fiesta con pizza",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "La ciencia",
+      "titulo_rojo": "LA CIENCIA",
+      "titulo_negro": "QUÉ DICE",
+      "circulo": "the man reading a big open book next to a microscope and a checklist",
+      "escenas": [
+        {
+          "s": "La ciencia. Después de",
+          "img": "the man reading a big open book next to a microscope",
+          "obj": "a microscope",
+          "frase": "¿Qué sabemos de verdad?",
+          "rojo": false
+        },
+        {
+          "s": "Lo ha hecho durante",
+          "img": "the man holding a checklist with ticks for tiredness, dizziness and headache",
+          "frase": "Efectos leves, con médico",
+          "rojo": false
+        },
+        {
+          "s": "Pero también sabemos que",
+          "img": "the man looking at a small stack of studies with a price tag on top",
+          "frase": "Pocos estudios y pequeños",
+          "rojo": true
+        },
+        {
+          "s": "Y sabemos algo muy",
+          "img": "the man standing on a scale holding a big water drop",
+          "frase": "Ese peso es agua",
+          "rojo": false
+        },
+        {
+          "s": "Y hay cosas que",
+          "img": "the man looking at an empty shelf with a question mark",
+          "obj": "a large question mark",
+          "frase": "No demostrado en sanos",
+          "rojo": true
+        },
+        {
+          "s": "Mucho de lo que",
+          "img": "the man shaking his head at a phone showing a mouse and a smiling influencer face",
+          "frase": "Un testimonio no es prueba",
+          "rojo": false
+        },
+        {
+          "s": "Las revisiones médicas insisten",
+          "img": "the man sitting with a stethoscope and a clipboard on a desk in front of him",
+          "obj": "a stethoscope",
+          "frase": "Siempre con un médico",
+          "rojo": true
+        },
+        {
+          "s": "Y hay personas que",
+          "img": "the man holding a list with icons of a glucose meter, a baby bottle and a pill box",
+          "frase": "Diabetes, embarazo, medicación",
+          "rojo": false
+        },
+        {
+          "s": "si tienes problemas de",
+          "img": "the man holding a cartoon kidney and a heart with a careful face",
+          "frase": "Riñón y trastornos alimentarios",
+          "rojo": true
+        },
+        {
+          "s": "En ese caso, un",
+          "img": "the man holding a stop sign in front of a challenge trophy",
+          "frase": "No es un reto",
+          "rojo": false
+        }
+      ]
+    }
+  ],
+  "cierre": [
+    {
+      "s": "Esto es lo que",
+      "img": "the man talking to a friendly doctor's stethoscope on a table, holding a question mark",
+      "frase": "Habla con un médico",
+      "rojo": true
+    },
+    {
+      "s": "Si te ha gustado,",
+      "img": "the man pressing a big red subscribe button",
+      "obj": "a big red subscribe button",
+      "frase": "Suscríbete",
+      "rojo": false
+    },
+    {
+      "s": "Y te adelanto que",
+      "img": "the man sleeping peacefully on a pillow with a small glowing brain above him",
+      "frase": "Tu cerebro lo nota primero",
+      "rojo": false
+    }
+  ]
+}

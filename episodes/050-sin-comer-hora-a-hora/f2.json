@@ -1,0 +1,816 @@
+{
+  "titulo": "Qué le pasa a tu cuerpo si dejas de comer, hora a hora",
+  "mini": {
+    "negro": "SIN COMER",
+    "rojo": "HORA A HORA"
+  },
+  "puntos": [
+    {
+      "etiqueta": "4 horas",
+      "titulo_rojo": "4 HORAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "sitting at a table, satisfied after a meal, patting his belly, with an empty plate and a fork in front of him",
+      "escenas": [
+        {
+          "s": "Cuatro horas sin comer",
+          "img": "sitting at a table, satisfied, patting his belly, an empty plate and a fork in front of him",
+          "frase": "Aún no lo notas",
+          "rojo": false
+        },
+        {
+          "s": "Durante las primeras horas",
+          "img": "stacking food boxes on shelves in a small storeroom, carrying a crate in his arms",
+          "obj": "a big lever switch turning from green to orange",
+          "frase": "Tu cuerpo, en modo almacén",
+          "rojo": false
+        },
+        {
+          "s": "Empieza por tu estómago",
+          "img": "holding a big cartoon stomach and shining a flashlight inside it",
+          "obj": "a round wall clock",
+          "frase": "Todo empieza en el estómago",
+          "rojo": false
+        },
+        {
+          "s": "consideran normal que a",
+          "img": "pointing at a big gauge on a cartoon stomach whose needle is almost at full",
+          "frase": "El 90 % ya salió",
+          "rojo": true
+        },
+        {
+          "s": "Es decir, a estas",
+          "img": "looking into a nearly empty cartoon stomach shaped like an open bag",
+          "obj": "a piece of food sliding down a twisty tube",
+          "frase": "Estómago casi vacío",
+          "rojo": false
+        },
+        {
+          "s": "Por eso el azúcar",
+          "img": "watching a sugar cube ride a line chart that goes up and then comes back down",
+          "frase": "La glucosa vuelve a bajar",
+          "rojo": false
+        },
+        {
+          "s": "Mientras comías, tu páncreas",
+          "img": "using a golden key to lock food into a cupboard, a cartoon pancreas beside him",
+          "frase": "Insulina: guarda la comida",
+          "rojo": false
+        },
+        {
+          "s": "Ahora la insulina baja",
+          "img": "sitting on a seesaw, a golden key going down on one side and a silver key going up on the other",
+          "frase": "Sube el glucagón",
+          "rojo": true
+        },
+        {
+          "s": "Tu hígado abre su",
+          "img": "opening a pantry door shaped like a cartoon liver, full of sugar jars",
+          "obj": "a cartoon brain receiving a sugar cube",
+          "frase": "El hígado abre la despensa",
+          "rojo": true
+        },
+        {
+          "s": "Lo curioso es que haces",
+          "img": "walking along a path that passes three plates, breakfast, lunch and dinner, shrugging happily",
+          "obj": "a revolving door",
+          "frase": "Varias veces al día",
+          "rojo": false
+        },
+        {
+          "s": "Para ti significa algo",
+          "img": "relaxing in an armchair giving a thumbs up, a big green check mark beside him",
+          "frase": "No es ninguna emergencia",
+          "rojo": false
+        },
+        {
+          "s": "Pero el reloj sigue",
+          "img": "glancing at a ticking alarm clock while touching his belly",
+          "frase": "Ahora habla tu tripa",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "8 horas",
+      "titulo_rojo": "8 HORAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "at his office desk, his belly growling with little rumble lines, looking up at a wall clock",
+      "escenas": [
+        {
+          "s": "Ocho horas. Estás en",
+          "img": "at his office desk, his belly growling with rumble lines, looking at a wall clock",
+          "frase": "Tu tripa ruge",
+          "rojo": false
+        },
+        {
+          "s": "Y lo provoca un",
+          "img": "sweeping the inside of a giant cartoon stomach with a broom and a bucket",
+          "frase": "Un equipo de limpieza",
+          "rojo": false
+        },
+        {
+          "s": "el complejo motor migratorio",
+          "img": "riding a wave that travels along a twisty intestine tube, pushing crumbs ahead of him",
+          "obj": "a small cute cartoon bacteria",
+          "frase": "Complejo motor migratorio",
+          "rojo": true
+        },
+        {
+          "s": "Se repiten en ciclos",
+          "img": "checking a stopwatch while waves roll through a tube beside him",
+          "frase": "Cada hora y media",
+          "rojo": true
+        },
+        {
+          "s": "Como dentro ya no",
+          "img": "listening to a big cartoon stomach with his hand cupped to his ear, gas bubbles and liquid sloshing inside",
+          "frase": "Gas y líquido: ¡ruido!",
+          "rojo": false
+        },
+        {
+          "s": "En cuanto comes, el",
+          "img": "taking a bite of an apple while a switch on a tube turns off",
+          "obj": "a small green blob character with a hungry face",
+          "frase": "Comes y se apaga",
+          "rojo": false
+        },
+        {
+          "s": "Viaja hasta tu cerebro",
+          "img": "watching a small green blob run from his stomach up to a cartoon brain that shows a fork and knife in a speech bubble",
+          "frase": "Es hora de comer",
+          "rojo": false
+        },
+        {
+          "s": "En un estudio de",
+          "img": "looking at a line chart with tall peaks right before three plates of food",
+          "frase": "El doble antes de comer",
+          "rojo": true
+        },
+        {
+          "s": "Y la grelina también",
+          "img": "tying a rope between a green blob and a rumbling cartoon stomach",
+          "frase": "Rugido y hambre, juntos",
+          "rojo": false
+        },
+        {
+          "s": "Lo sorprendente es que la",
+          "img": "pointing at a clock at two o'clock while his stomach lights up",
+          "obj": "a calendar page",
+          "frase": "Sigue tu horario",
+          "rojo": true
+        },
+        {
+          "s": "Para ti significa que el hambre",
+          "img": "pressing the button of a ringing alarm clock with a fork drawn on it",
+          "frase": "Una alarma programada",
+          "rojo": false
+        },
+        {
+          "s": "Tu hígado sigue soltando",
+          "img": "giving a thumbs up next to a cartoon liver pouring sugar cubes from a jar",
+          "frase": "Aún hay energía de sobra",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "12 horas",
+      "titulo_rojo": "12 HORAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "looking at a big cartoon liver next to him that has a half-full battery on it",
+      "escenas": [
+        {
+          "s": "Doce horas. Medio día",
+          "img": "looking at a big cartoon liver next to him with a half-full battery on it",
+          "frase": "Medio día sin comer",
+          "rojo": false
+        },
+        {
+          "s": "Qué pasa ahora dentro",
+          "img": "opening a small pantry inside a cartoon liver with only a few jars left",
+          "frase": "La despensa no es enorme",
+          "rojo": false
+        },
+        {
+          "s": "En un adulto sano",
+          "img": "weighing a small sack of sugar on a kitchen scale, a cartoon liver beside him",
+          "obj": "a big sack of sugar next to a flexed muscle arm",
+          "frase": "Hígado: unos 100 gramos",
+          "rojo": true
+        },
+        {
+          "s": "Pero aquí está la",
+          "img": "trying to take a sugar jar from a flexed cartoon muscle arm that holds it tight and refuses",
+          "frase": "Los músculos no comparten",
+          "rojo": true
+        },
+        {
+          "s": "El único que reparte",
+          "img": "watching a cartoon liver driving a small delivery van that hands out sugar cubes",
+          "obj": "a battery at half charge",
+          "frase": "Solo reparte el hígado",
+          "rojo": false
+        },
+        {
+          "s": "Y tu cuerpo lo",
+          "img": "pressing a big round button on a control panel that starts a small sugar factory beside him",
+          "frase": "Plan B: fabricar azúcar",
+          "rojo": true
+        },
+        {
+          "s": "Tu hígado, y en",
+          "img": "dropping a fat droplet, a small bottle and protein blocks into a funnel that makes sugar cubes",
+          "obj": "two cartoon kidneys",
+          "frase": "Azúcar a partir de piezas",
+          "rojo": false
+        },
+        {
+          "s": "Y lo hace antes",
+          "img": "looking surprised at an early clock while the chimney of a small sugar factory already smokes",
+          "frase": "Empieza muy pronto",
+          "rojo": false
+        },
+        {
+          "s": "En un estudio publicado",
+          "img": "looking at a pie chart split exactly in half, one half made of new sugar cubes",
+          "frase": "La mitad, recién fabricada",
+          "rojo": true
+        },
+        {
+          "s": "Para ti significa que tu cuerpo",
+          "img": "switching on backup engines on a machine while its fuel tank is still half full",
+          "frase": "Motores de repuesto",
+          "rojo": false
+        },
+        {
+          "s": "Por eso, aunque al",
+          "img": "yawning at a breakfast table with a steady flat line chart behind him",
+          "obj": "a coffee mug",
+          "frase": "Azúcar en sangre estable",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "16 horas",
+      "titulo_rojo": "16 HORAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "at night in a dark kitchen, peeking into an open fridge that glows from inside",
+      "escenas": [
+        {
+          "s": "Dieciséis horas. Es de",
+          "img": "at night in a dark kitchen, peeking into an open glowing fridge",
+          "frase": "Abres la nevera",
+          "rojo": false
+        },
+        {
+          "s": "Pero fíjate en una",
+          "img": "surfing small waves on a big hunger line chart, holding his belly",
+          "frase": "El hambre viene en oleadas",
+          "rojo": true
+        },
+        {
+          "s": "No te lo estás",
+          "img": "sitting in a lab chair next to a rack of test tubes, a wall clock above him",
+          "obj": "a small rack of test tubes",
+          "frase": "Un día entero sin comer",
+          "rojo": false
+        },
+        {
+          "s": "Su grelina subía a",
+          "img": "watching a green blob bounce up and down next to a clock and empty plates",
+          "frase": "Sube y baja sola",
+          "rojo": true
+        },
+        {
+          "s": "Sube, llega a un",
+          "img": "sitting in a small boat on tide waves going up and down, holding his belly",
+          "frase": "El hambre tiene mareas",
+          "rojo": false
+        },
+        {
+          "s": "Con la insulina muy",
+          "img": "unlocking a storage box full of yellow fat droplets under a green traffic light",
+          "obj": "yellow fat droplets floating out",
+          "frase": "Lipólisis: sale la grasa",
+          "rojo": true
+        },
+        {
+          "s": "Los ácidos grasos sirven",
+          "img": "feeding yellow fat droplets into a cartoon heart and a flexed muscle like fuel",
+          "obj": "a cartoon liver",
+          "frase": "La grasa como combustible",
+          "rojo": false
+        },
+        {
+          "s": "Por qué hace esto",
+          "img": "dropping a sugar cube into a piggy bank",
+          "frase": "Todo para ahorrar",
+          "rojo": false
+        },
+        {
+          "s": "Y tu cerebro sale",
+          "img": "holding a small cartoon brain that eats from a huge pile of sugar cubes",
+          "frase": "Un quinto de tu energía",
+          "rojo": true
+        },
+        {
+          "s": "Para ti significa que dieciséis",
+          "img": "moving boxes from a sugar truck to a truck loaded with fat droplets",
+          "obj": "a yellow fat droplet",
+          "frase": "Del azúcar a la grasa",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "24 horas",
+      "titulo_rojo": "24 HORAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "exhausted, slumped on a sofa, with a nearly empty red battery floating above him",
+      "escenas": [
+        {
+          "s": "Veinticuatro horas. Un día",
+          "img": "exhausted, slumped on a sofa, a nearly empty red battery floating above him",
+          "frase": "Batería casi en rojo",
+          "rojo": false
+        },
+        {
+          "s": "Hacia las veinticuatro horas",
+          "img": "looking inside an almost empty liver-shaped pantry with one jar left",
+          "frase": "Glucógeno casi agotado",
+          "rojo": true
+        },
+        {
+          "s": "No a todo el",
+          "img": "comparing three pantries of different sizes with a measuring tape",
+          "obj": "a dumbbell",
+          "frase": "Cada cuerpo, a su ritmo",
+          "rojo": false
+        },
+        {
+          "s": "Y entonces qué? Se",
+          "img": "looking worried at a sugar gauge with the needle a little low",
+          "frase": "¿Se baja el azúcar?",
+          "rojo": false
+        },
+        {
+          "s": "Tu glucosa en sangre",
+          "img": "guarding a treasure chest full of sugar cubes with a shield, like a knight",
+          "frase": "Tu cuerpo la defiende",
+          "rojo": true
+        },
+        {
+          "s": "Lo que sí puedes",
+          "img": "rubbing his heavy head and yawning at a desk",
+          "frase": "Cansancio y poca paciencia",
+          "rojo": false
+        },
+        {
+          "s": "Es tu cuerpo diciéndote",
+          "img": "carrying heavy moving boxes, sweating",
+          "obj": "a small moving truck",
+          "frase": "Mudanza de combustible",
+          "rojo": false
+        },
+        {
+          "s": "No te engañes: el",
+          "img": "standing on a bathroom scale, surprised, squeezing water out of a big sponge made of sugar cubes",
+          "obj": "a water droplet",
+          "frase": "Es sobre todo agua",
+          "rojo": true
+        },
+        {
+          "s": "Y en los próximos",
+          "img": "watching water drops and salt crystals float away from him",
+          "frase": "Se van agua y sales",
+          "rojo": false
+        },
+        {
+          "s": "Para ti significa que el primer",
+          "img": "walking through a door into a new unknown landscape, holding a map",
+          "obj": "a compass",
+          "frase": "Estás en territorio nuevo",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "36 horas",
+      "titulo_rojo": "36 HORAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "looking at a yellow fat droplet that burns with a small flame in his open hand",
+      "escenas": [
+        {
+          "s": "Treinta y seis horas",
+          "img": "looking at a yellow fat droplet burning with a small flame in his open hand",
+          "frase": "La grasa arde",
+          "rojo": false
+        },
+        {
+          "s": "Tu cuerpo ya tira",
+          "img": "stoking a small furnace with yellow fat droplets",
+          "obj": "a freshly made sugar cube",
+          "frase": "Azúcar fabricado de nuevo",
+          "rojo": false
+        },
+        {
+          "s": "En aquel estudio de",
+          "img": "looking at a pie chart almost completely filled, holding a sugar cube",
+          "frase": "93 %, recién fabricado",
+          "rojo": true
+        },
+        {
+          "s": "Con qué materiales? Con",
+          "img": "sorting building materials on a table: a fat droplet, a small bottle and protein blocks",
+          "frase": "Grasa, lactato y aminoácidos",
+          "rojo": false
+        },
+        {
+          "s": "Y una parte de",
+          "img": "watching a tiny crane lift a protein brick from his flexed arm muscle",
+          "obj": "a cartoon brain",
+          "frase": "También un poco de músculo",
+          "rojo": true
+        },
+        {
+          "s": "Y tu metabolismo? Mucha",
+          "img": "looking puzzled at a big power switch with a sleeping moon symbol",
+          "obj": "a gauge whose needle goes up",
+          "frase": "¿Entra en modo ahorro?",
+          "rojo": false
+        },
+        {
+          "s": "En un estudio publicado",
+          "img": "looking at a rising gauge next to a thermometer",
+          "obj": "a small flame",
+          "frase": "Gasto en reposo: +14 %",
+          "rojo": true
+        },
+        {
+          "s": "A la vez, la",
+          "img": "holding a ringing alarm bell, eyes wide open, alert",
+          "obj": "a small lightning bolt",
+          "frase": "Noradrenalina: modo alerta",
+          "rojo": false
+        },
+        {
+          "s": "Por eso algunas personas",
+          "img": "standing wide awake with bright eyes, holding a basket and binoculars",
+          "frase": "Despierto… o cansado",
+          "rojo": false
+        },
+        {
+          "s": "Para ti significa que tu cuerpo no",
+          "img": "standing guard with a shield next to a burning fat droplet",
+          "obj": "a cartoon liver",
+          "frase": "Tu cuerpo, en guardia",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "2 días",
+      "titulo_rojo": "2 DÍAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "with glowing blue energy flowing from a small cartoon liver up into his head",
+      "escenas": [
+        {
+          "s": "Dos días. Ahora imagina",
+          "img": "with glowing blue energy flowing from a small cartoon liver up into his head",
+          "frase": "Energía azul: cetonas",
+          "rojo": true
+        },
+        {
+          "s": "Llevas horas quemando grasa",
+          "img": "watching a cartoon liver overflowing with yellow fat droplets on a jammed conveyor belt",
+          "frase": "El hígado no da abasto",
+          "rojo": false
+        },
+        {
+          "s": "Así que hace algo",
+          "img": "turning yellow fat droplets into small glowing blue balls with a hand-cranked machine",
+          "frase": "Fabrica cuerpos cetónicos",
+          "rojo": true
+        },
+        {
+          "s": "Por qué tanta molestia",
+          "img": "pushing a yellow fat droplet against a wall that protects a cartoon brain, but it does not pass",
+          "frase": "La grasa no pasa",
+          "rojo": false
+        },
+        {
+          "s": "Pero las cetonas sí",
+          "img": "watching small glowing blue balls float through the wall into a cartoon brain",
+          "frase": "Las cetonas sí cruzan",
+          "rojo": true
+        },
+        {
+          "s": "Lo curioso es que el",
+          "img": "watching a cartoon liver serve blue balls to other organs on a tray without eating any",
+          "obj": "an open toolbox with one tool missing",
+          "frase": "El hígado no las usa",
+          "rojo": false
+        },
+        {
+          "s": "Cuanto más dura el",
+          "img": "looking at a blue bar chart that rises day by day",
+          "frase": "Más ayuno, más cetonas",
+          "rojo": false
+        },
+        {
+          "s": "En los años sesenta",
+          "img": "reading an old hospital clipboard next to a hospital bed",
+          "obj": "an old black and white photo frame",
+          "frase": "Un estudio en hospital",
+          "rojo": false
+        },
+        {
+          "s": "Al medir lo que",
+          "img": "pointing at a cartoon brain filled with blue balls instead of sugar cubes",
+          "frase": "Cetonas, combustible principal",
+          "rojo": true
+        },
+        {
+          "s": "Para ti significa que tu cerebro",
+          "img": "opening a hidden reserve tank on the side of a cartoon brain",
+          "obj": "a flexed muscle arm with a green check",
+          "frase": "Un depósito de reserva",
+          "rojo": false
+        },
+        {
+          "s": "Eso sí, tener algunas",
+          "img": "holding up a stop hand next to a glowing blue ball",
+          "frase": "Cetosis no es cetoacidosis",
+          "rojo": true
+        },
+        {
+          "s": "Por eso, para ellas",
+          "img": "OBJ: a glucose meter next to a red warning triangle sign",
+          "frase": "Nunca es un experimento",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "3 días",
+      "titulo_rojo": "3 DÍAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "shivering with cold, wrapped in a thick blanket",
+      "escenas": [
+        {
+          "s": "Tres días. Hace frío",
+          "img": "shivering with cold, wrapped in a thick blanket",
+          "frase": "Sientes mucho frío",
+          "rojo": false
+        },
+        {
+          "s": "Esta glándula del cuello",
+          "img": "pointing at a small butterfly-shaped thyroid gland on his neck, then turning a round wall thermostat dial down",
+          "frase": "El termostato baja",
+          "rojo": true
+        },
+        {
+          "s": "En un estudio de",
+          "img": "holding a clipboard next to a calendar showing two and a half days crossed out",
+          "frase": "Sesenta horas sin comer",
+          "rojo": false
+        },
+        {
+          "s": "En todas bajó esa",
+          "img": "watching a bar on a chart drop down",
+          "obj": "a small thermometer going down",
+          "frase": "Baja hasta un 55 %",
+          "rojo": true
+        },
+        {
+          "s": "Además, cuando no comes",
+          "img": "warming his cold hands over a tiny fading campfire",
+          "obj": "a cold blue sock",
+          "frase": "Manos y pies fríos",
+          "rojo": false
+        },
+        {
+          "s": "A estas alturas, tu",
+          "img": "looking at a glucose meter next to a big arrow pointing down",
+          "frase": "Glucosa: un 30 % menos",
+          "rojo": true
+        },
+        {
+          "s": "Y aun así, tu",
+          "img": "smelling his breath in his cupped hand, a fruity smell cloud with a little apple",
+          "obj": "a cartoon brain glowing blue",
+          "frase": "Aliento con olor afrutado",
+          "rojo": false
+        },
+        {
+          "s": "Y es habitual sentir",
+          "img": "sitting tired, holding his head with a headache",
+          "frase": "Debilidad y dolor de cabeza",
+          "rojo": false
+        },
+        {
+          "s": "Ya no se trata",
+          "img": "turning off lights in a little house to save energy",
+          "obj": "a water drop and a salt shaker",
+          "frase": "Gastar lo justo",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "5 días",
+      "titulo_rojo": "5 DÍAS",
+      "titulo_negro": "SIN COMER",
+      "circulo": "sitting on the floor without strength, tired, leaning against a wall",
+      "escenas": [
+        {
+          "s": "Cinco días. Ya no",
+          "img": "sitting on the floor without strength, leaning against a wall",
+          "frase": "Te quedas sin fuerzas",
+          "rojo": false
+        },
+        {
+          "s": "Te sientas en el",
+          "img": "standing up from the floor, dizzy, with swirling stars around his head",
+          "frase": "Todo da vueltas",
+          "rojo": false
+        },
+        {
+          "s": "En los primeros días sin",
+          "img": "watching water drops and salt crystals leave through two cartoon kidneys",
+          "obj": "a glass of water",
+          "frase": "Se van sal y agua",
+          "rojo": false
+        },
+        {
+          "s": "Si tu cuerpo no",
+          "img": "holding onto a chair as he gets up, feeling faint, a cartoon brain with a low battery beside him",
+          "obj": "a blood pressure cuff",
+          "frase": "Hipotensión ortostática",
+          "rojo": true
+        },
+        {
+          "s": "Y no solo se",
+          "img": "holding a salt shaker, a banana and small mineral pills, some slipping out of his hands",
+          "frase": "Sodio, potasio, magnesio y fósforo",
+          "rojo": true
+        },
+        {
+          "s": "los electrolitos que permiten",
+          "img": "watching an electric spark travel along a nerve to a beating cartoon heart",
+          "frase": "Señales para nervios y corazón",
+          "rojo": false
+        },
+        {
+          "s": "Lo engañoso es que",
+          "img": "holding a blood test tube that looks fine while a cartoon cell next to him is nearly empty",
+          "frase": "El análisis puede engañar",
+          "rojo": true
+        },
+        {
+          "s": "Y tus músculos? Cuando",
+          "img": "looking at his arm muscle while a tiny crane lifts a protein brick from it",
+          "obj": "a glowing blue ball pulling a brake lever",
+          "frase": "Se rompe algo de proteína",
+          "rojo": false
+        },
+        {
+          "s": "Hay otro dato que",
+          "img": "reading a thick hospital guideline book at a desk",
+          "obj": "a calendar with five days crossed out",
+          "frase": "Más de cinco días: riesgo",
+          "rojo": true
+        },
+        {
+          "s": "Y recomienda que, en",
+          "img": "serving a small half portion on a plate with a spoon, slowly",
+          "frase": "Volver a comer, despacio",
+          "rojo": false
+        },
+        {
+          "s": "Para ti significa que, a",
+          "img": "holding a huge plate of food next to a warning triangle sign",
+          "frase": "Comer de golpe es peligroso",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "1 semana",
+      "titulo_rojo": "1 SEMANA",
+      "titulo_negro": "SIN COMER",
+      "circulo": "sitting in a doctor's office while a friendly doctor listens to him with a stethoscope",
+      "escenas": [
+        {
+          "s": "Una semana. Si alguien",
+          "img": "sitting in a doctor's office while a friendly doctor listens to him with a stethoscope",
+          "frase": "Toca ir al médico",
+          "rojo": false
+        },
+        {
+          "s": "Y el motivo principal",
+          "img": "looking at a plate of food with a big question mark above it",
+          "frase": "El peligro viene después",
+          "rojo": false
+        },
+        {
+          "s": "Se llama síndrome de",
+          "img": "sitting at a table while a doctor holds up a clipboard next to a plate",
+          "frase": "Síndrome de realimentación",
+          "rojo": true
+        },
+        {
+          "s": "Cuando vuelves a comer",
+          "img": "eating bread and pasta while a golden key shoots up like a rocket",
+          "frase": "La insulina se dispara",
+          "rojo": true
+        },
+        {
+          "s": "Y la insulina, además",
+          "img": "watching a golden key pull small mineral crystals from a red blood stream into a cartoon cell",
+          "frase": "Sales hacia las células",
+          "rojo": false
+        },
+        {
+          "s": "También se gasta muy",
+          "img": "holding an empty vitamin bottle upside down",
+          "frase": "Se agota la tiamina",
+          "rojo": false
+        },
+        {
+          "s": "Y eso puede afectar",
+          "img": "standing next to a cartoon heart, a pair of lungs and a brain, each with a small warning sign",
+          "frase": "Corazón, músculos y cerebro",
+          "rojo": true
+        },
+        {
+          "s": "Es una complicación grave",
+          "img": "sitting in a hospital bed eating from a small bowl with a spoon while a nurse checks a chart",
+          "obj": "a blood test tube",
+          "frase": "Comida poco a poco",
+          "rojo": false
+        },
+        {
+          "s": "El riesgo es mayor",
+          "img": "OBJ: a yellow warning triangle sign next to a small empty plate and a bathroom scale",
+          "frase": "Mayor riesgo en algunos",
+          "rojo": false
+        },
+        {
+          "s": "Lo sorprendente es que esto",
+          "img": "reading an old history book with an old-fashioned picture of a hospital",
+          "frase": "Se describió hace décadas",
+          "rojo": false
+        },
+        {
+          "s": "Así que, después de",
+          "img": "looking at himself thoughtfully in a mirror, a cartoon brain glowing blue beside him",
+          "obj": "a salt shaker and a water drop",
+          "frase": "¿Qué ha cambiado en ti?",
+          "rojo": false
+        },
+        {
+          "s": "Para ti significa que el cuerpo",
+          "img": "standing tired but upright, holding a shield with cracks in it",
+          "frase": "Resistir no es estar bien",
+          "rojo": true
+        }
+      ]
+    }
+  ],
+  "cierre": [
+    {
+      "s": "Todo esto es lo",
+      "img": "holding up his hand in a stop gesture next to a big science book and a small house",
+      "frase": "No es un reto",
+      "rojo": true
+    },
+    {
+      "s": "Cada cuerpo responde de",
+      "img": "talking calmly with a friendly doctor across a desk",
+      "obj": "a stethoscope",
+      "frase": "Habla con tu médico",
+      "rojo": true
+    },
+    {
+      "s": "quienes tienen diabetes, las",
+      "img": "OBJ: a row of simple icons: a glucose meter, a baby bottle, a pill box and a heart with a bandage",
+      "frase": "Ellos, nunca sin supervisión",
+      "rojo": true
+    },
+    {
+      "s": "Si te ha gustado",
+      "img": "waving and pointing at a big red subscribe button with a bell",
+      "obj": "a closed sleepy eye with a small question mark",
+      "frase": "Suscríbete al canal",
+      "rojo": false
+    },
+    {
+      "s": "Una pista: lo haces",
+      "img": "winking with one eye closed, hiding a pillow behind his back",
+      "frase": "Pista: ojos cerrados",
+      "rojo": false
+    }
+  ]
+}

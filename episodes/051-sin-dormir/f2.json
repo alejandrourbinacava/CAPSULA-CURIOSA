@@ -1,0 +1,802 @@
+{
+  "titulo": "Qué le pasa a tu cuerpo si dejas de dormir: de 24 horas a 11 días",
+  "mini": {
+    "negro": "SIN DORMIR",
+    "rojo": "DÍA A DÍA"
+  },
+  "puntos": [
+    {
+      "etiqueta": "16 horas",
+      "titulo_rojo": "16 HORAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man yawning at a desk late at night, holding a coffee mug, a wall clock showing eleven o'clock behind him",
+      "escenas": [
+        {
+          "s": "Dieciséis horas sin dormir",
+          "img": "man stretching and yawning at a desk at night, with a laptop and a wall clock showing eleven o'clock",
+          "frase": "Un día normal",
+          "rojo": false
+        },
+        {
+          "s": "Pero dentro de tu",
+          "img": "man pointing at his own head with a curious face while small dots pile up inside a brain drawing",
+          "obj": "a small round molecule icon",
+          "frase": "Algo se acumula",
+          "rojo": false
+        },
+        {
+          "s": "Es una molécula que",
+          "img": "man looking at a whiteboard with a brain drawing where little dots keep piling up",
+          "frase": "Se llama adenosina",
+          "rojo": true
+        },
+        {
+          "s": "Los científicos lo llaman",
+          "img": "man holding a big glass under a tap that fills it drop by drop, yawning",
+          "obj": "a pressure gauge with the needle rising",
+          "frase": "Presión de sueño",
+          "rojo": true
+        },
+        {
+          "s": "¿Y el café? La",
+          "img": "man drinking from a coffee mug next to a big padlock with a fake key in it",
+          "obj": "a key entering a padlock",
+          "frase": "La cafeína tapa el aviso",
+          "rojo": false
+        },
+        {
+          "s": "No vacía el vaso",
+          "img": "man slumping on the sofa as his coffee mug runs empty, tiredness coming back",
+          "frase": "El cansancio vuelve de golpe",
+          "rojo": false
+        },
+        {
+          "s": "En un estudio australiano",
+          "img": "man doing a reaction test at a computer, pressing a big button, a stopwatch next to him",
+          "obj": "a small stopwatch",
+          "frase": "17 horas despierto",
+          "rojo": true
+        },
+        {
+          "s": "algunas pruebas de reflejos",
+          "img": "man standing next to a balance scale with a clock on one side and a glass of wine on the other, perfectly balanced",
+          "frase": "Como medio gramo de alcohol",
+          "rojo": true
+        },
+        {
+          "s": "Ni una gota de",
+          "img": "man leaving his car keys on the nightstand and sitting on the bed",
+          "frase": "Mejor no conducir",
+          "rojo": false
+        },
+        {
+          "s": "Tu cuerpo te lo",
+          "img": "man walking toward his bed with a pillow under his arm, then stopping and turning back with a mischievous look",
+          "frase": "¿Y si no duermes?",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "24 horas",
+      "titulo_rojo": "24 HORAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man sitting on the edge of an untouched bed at sunrise with sleepy eyes, an alarm clock showing seven next to him",
+      "escenas": [
+        {
+          "s": "Veinticuatro horas. Has pasado",
+          "img": "man sitting on the edge of an untouched bed at sunrise, an alarm clock showing seven",
+          "frase": "Una noche en vela",
+          "rojo": false
+        },
+        {
+          "s": "Lo curioso es que",
+          "img": "man at a window at night with the moon outside, yawning, a clock showing four in the morning",
+          "frase": "Lo peor, de madrugada",
+          "rojo": false
+        },
+        {
+          "s": "¿Por qué? Porque además",
+          "img": "man holding a big alarm clock in one hand and a full glass in the other",
+          "frase": "Tienes un reloj interno",
+          "rojo": false
+        },
+        {
+          "s": "Vive en una zona",
+          "img": "man pointing at a large brain diagram with a tiny clock just above the eyes",
+          "obj": "a tiny clock inside a brain",
+          "frase": "Núcleo supraquiasmático",
+          "rojo": false
+        },
+        {
+          "s": "La luz que entra",
+          "img": "man opening the curtains as morning sunlight shines on his face",
+          "obj": "a bright sun",
+          "frase": "La luz lo ajusta",
+          "rojo": false
+        },
+        {
+          "s": "Ese reloj baja tu",
+          "img": "man wrapped in a blanket at night holding a thermometer, struggling to keep his eyes open",
+          "obj": "a thermometer with a falling arrow",
+          "frase": "Bajan temperatura y alerta",
+          "rojo": false
+        },
+        {
+          "s": "Pero cuando sale el",
+          "img": "man stretching with energy next to a window with a rising sun",
+          "frase": "El segundo aire",
+          "rojo": true
+        },
+        {
+          "s": "En mil novecientos noventa",
+          "img": "man reading a science journal at a table, a calendar showing 1997 on the wall",
+          "obj": "a science journal",
+          "frase": "Un estudio de 1997",
+          "rojo": false
+        },
+        {
+          "s": "Tras veinticuatro horas despierto",
+          "img": "man doing a hand-eye coordination test with a joystick, a wine glass icon on the screen",
+          "frase": "Como un gramo de alcohol",
+          "rojo": true
+        },
+        {
+          "s": "Es el doble del",
+          "img": "man putting his car keys in a bowl and calling a taxi on his phone",
+          "obj": "a warning road sign",
+          "frase": "El doble del límite",
+          "rojo": true
+        },
+        {
+          "s": "Así que, para ti",
+          "img": "man looking in a mirror, smiling confidently while his reflection looks dizzy",
+          "frase": "No siempre lo notas",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "36 horas",
+      "titulo_rojo": "36 HORAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man frowning with a small storm cloud over his head, holding a phone with an angry message bubble",
+      "escenas": [
+        {
+          "s": "Treinta y seis horas",
+          "img": "man frowning with a small storm cloud over his head",
+          "frase": "Todo te afecta más",
+          "rojo": false
+        },
+        {
+          "s": "Un comentario sin importancia",
+          "img": "man reading a message on his phone and getting annoyed",
+          "obj": "a speech bubble",
+          "frase": "Te sienta fatal",
+          "rojo": false
+        },
+        {
+          "s": "En dos mil siete",
+          "img": "man lying in a brain scanner looking at pictures on a small screen",
+          "obj": "a university building",
+          "frase": "Harvard y Berkeley, 2007",
+          "rojo": false
+        },
+        {
+          "s": "Su amígdala, la alarma",
+          "img": "man pointing at a brain drawing with a red alarm bell ringing in the middle",
+          "obj": "a red alarm bell",
+          "frase": "La amígdala se dispara",
+          "rojo": true
+        },
+        {
+          "s": "Según los propios investigadores",
+          "img": "OBJ: a simple bar chart where one red bar is much taller than the other",
+          "frase": "60 % más reactiva",
+          "rojo": true
+        },
+        {
+          "s": "¿Por qué ocurre? Normalmente",
+          "img": "man pressing a brake pedal connected to the front of a brain drawing",
+          "frase": "La corteza hace de freno",
+          "rojo": false
+        },
+        {
+          "s": "Sin dormir, la conexión",
+          "img": "man in a toy car pushing a loose brake pedal, surprised face",
+          "obj": "a broken cable",
+          "frase": "Acelerador sin freno",
+          "rojo": true
+        },
+        {
+          "s": "El mismo grupo estudió",
+          "img": "man trying to put books into a box labelled memory while books fall out",
+          "obj": "a seahorse",
+          "frase": "El hipocampo falla",
+          "rojo": false
+        },
+        {
+          "s": "Es decir, el sueño",
+          "img": "man sleeping with a book on his chest and a light bulb glowing above",
+          "frase": "Dormir prepara para aprender",
+          "rojo": false
+        },
+        {
+          "s": "Si alguna vez has",
+          "img": "man at an exam desk staring at a blank page, scratching his head",
+          "frase": "La mente en blanco",
+          "rojo": false
+        },
+        {
+          "s": "Y por qué estabas",
+          "img": "man putting his phone away before sending a message and taking a deep breath",
+          "frase": "No envíes ese mensaje",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "48 horas",
+      "titulo_rojo": "48 HORAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man nodding off at a table with half-closed eyes, a coffee cup and a small Zzz bubble",
+      "escenas": [
+        {
+          "s": "Cuarenta y ocho horas",
+          "img": "man sitting at a kitchen table at night, a calendar with two moons crossed out",
+          "frase": "Segunda noche en vela",
+          "rojo": false
+        },
+        {
+          "s": "Aparecen los microsueños. Son",
+          "img": "man on a chair with half-closed eyes, his head nodding, a tiny Zzz",
+          "obj": "a light switch turning off",
+          "frase": "Llegan los microsueños",
+          "rojo": true
+        },
+        {
+          "s": "No los controlas, y",
+          "img": "man with open eyes and a small switched-off light bulb above his head",
+          "frase": "Ni te enteras",
+          "rojo": false
+        },
+        {
+          "s": "¿Te ha pasado alguna",
+          "img": "man in a parked car scratching his head, looking at a map with a missing piece of road",
+          "obj": "a road map",
+          "frase": "¿No recuerdas el camino?",
+          "rojo": false
+        },
+        {
+          "s": "Unos segundos así, a",
+          "img": "OBJ: a car speedometer at 100 km/h next to a long dotted road",
+          "frase": "Metros sin nadie atento",
+          "rojo": true
+        },
+        {
+          "s": "Y hay algo traicionero",
+          "img": "man giving a thumbs up next to a broken thermometer",
+          "obj": "a broken thermometer",
+          "frase": "Crees que te acostumbras",
+          "rojo": false
+        },
+        {
+          "s": "Y a las cuarenta",
+          "img": "man rubbing his eyes in a room where the walls look wavy",
+          "frase": "Tus ojos te engañan",
+          "rojo": true
+        },
+        {
+          "s": "Una revisión científica de",
+          "img": "man reading a tall stack of papers",
+          "obj": "a pie chart with nine of ten slices filled",
+          "frase": "Nueve de cada diez estudios",
+          "rojo": true
+        },
+        {
+          "s": "Visión borrosa, ver doble",
+          "img": "man looking at a lamp that appears doubled and blurry",
+          "frase": "Ver doble y borroso",
+          "rojo": false
+        },
+        {
+          "s": "Hoy se considera poco",
+          "img": "man reading a sign on a laboratory door with a red stop hand and 48 h",
+          "obj": "a red stop stamp",
+          "frase": "Límite ético: 48 horas",
+          "rojo": true
+        },
+        {
+          "s": "Así que casi todo",
+          "img": "man opening a dusty archive box full of old papers",
+          "frase": "Estudios antiguos, con cautela",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "72 horas",
+      "titulo_rojo": "72 HORAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man looking surprised at a jacket hanging on a coat rack that looks like a person waving",
+      "escenas": [
+        {
+          "s": "Setenta y dos horas",
+          "img": "man sitting on a sofa, a calendar on the wall with three moons crossed out",
+          "frase": "Tres días sin dormir",
+          "rojo": false
+        },
+        {
+          "s": "Primero llegan las ilusiones",
+          "img": "man startled by a jacket on a coat rack that looks like a person",
+          "obj": "a light switch that looks like a toy doll",
+          "frase": "La chaqueta parece alguien",
+          "rojo": true
+        },
+        {
+          "s": "Después pueden aparecer alucinaciones",
+          "img": "man rubbing his eyes while colorful geometric shapes float in front of him",
+          "frase": "Manchas y formas",
+          "rojo": false
+        },
+        {
+          "s": "Y lo curioso es",
+          "img": "man touching his eye, his ear and his arm",
+          "obj": "icons of an eye, an ear and a hand",
+          "frase": "Vista, oído y tacto",
+          "rojo": true
+        },
+        {
+          "s": "Había quien oía su",
+          "img": "man cupping his ear and turning toward an empty doorway",
+          "frase": "Oír tu nombre",
+          "rojo": false
+        },
+        {
+          "s": "Y hay un caso",
+          "img": "man touching the top of his head where a dotted outline of a hat floats, confused smile",
+          "obj": "a dotted outline of a hat",
+          "frase": "El sombrero imaginario",
+          "rojo": true
+        },
+        {
+          "s": "¿Por qué pasa esto?",
+          "img": "man holding a photo of his room in one hand and a dream cloud in the other, mixing them",
+          "obj": "a dream cloud",
+          "frase": "Realidad y sueño mezclados",
+          "rojo": false
+        },
+        {
+          "s": "Pero los científicos reconocen",
+          "img": "man shrugging next to a brain drawing with a big question mark",
+          "frase": "Aún no se sabe bien",
+          "rojo": false
+        },
+        {
+          "s": "La revisión también describe",
+          "img": "man peeking with suspicion from behind a curtain",
+          "frase": "Ideas extrañas",
+          "rojo": false
+        },
+        {
+          "s": "La buena noticia es",
+          "img": "man sleeping peacefully in bed with a green check mark above",
+          "frase": "Al dormir, se van",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "4 días",
+      "titulo_rojo": "4 DÍAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man in front of an open fridge reaching for a donut and a slice of cake, hand on his rumbling stomach",
+      "escenas": [
+        {
+          "s": "Cuatro días. Hasta ahora",
+          "img": "man holding a very long receipt, looking at it with surprise",
+          "frase": "El cuerpo paga la factura",
+          "rojo": false
+        },
+        {
+          "s": "Tienes dos hormonas que",
+          "img": "man flipping a big switch with two sides: an empty plate and a full plate",
+          "obj": "a two-position switch",
+          "frase": "Grelina y leptina",
+          "rojo": true
+        },
+        {
+          "s": "En un estudio de",
+          "img": "man waking up early next to an alarm clock showing four hours of sleep",
+          "obj": "a bar chart with one bar up and one bar down",
+          "frase": "Grelina: un 28 % más",
+          "rojo": true
+        },
+        {
+          "s": "Los voluntarios tenían más",
+          "img": "man reaching for donuts, cookies and bread on a table",
+          "frase": "Antojo de dulces",
+          "rojo": false
+        },
+        {
+          "s": "Además, cuando duermes poco",
+          "img": "man holding a sugar cube next to a key that does not fit a lock",
+          "obj": "a sugar cube",
+          "frase": "El azúcar, peor controlado",
+          "rojo": false
+        },
+        {
+          "s": "Y luego está tu",
+          "img": "man holding a shield while small cartoon germs bounce off it",
+          "frase": "Tus defensas",
+          "rojo": false
+        },
+        {
+          "s": "En un experimento curioso",
+          "img": "man sitting in a clinic chair receiving nose drops from a dropper",
+          "obj": "a cute cold virus icon",
+          "frase": "Gotas con resfriado",
+          "rojo": false
+        },
+        {
+          "s": "Quienes habían dormido menos",
+          "img": "man sneezing into a tissue next to a bed with a small clock",
+          "frase": "Cuatro veces más resfriados",
+          "rojo": true
+        },
+        {
+          "s": "Ojo con un detalle",
+          "img": "man pointing at a calendar with short nights marked, holding a magnifying glass",
+          "frase": "Noches cortas, no días",
+          "rojo": false
+        },
+        {
+          "s": "Pero todo apunta en",
+          "img": "man sleeping while three dials next to the bed turn: hunger, sugar, defenses",
+          "obj": "three dials",
+          "frase": "Dormir no es perder tiempo",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "5 días",
+      "titulo_rojo": "5 DÍAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man with a broom and a mop cleaning a giant cartoon brain",
+      "escenas": [
+        {
+          "s": "Cinco días. Ahora imagina",
+          "img": "man looking at a brain drawn like a busy little city with trash bags in the streets",
+          "obj": "a small trash bag",
+          "frase": "Tu cerebro genera basura",
+          "rojo": false
+        },
+        {
+          "s": "¿Quién los recoge? En",
+          "img": "man looking through a microscope at a mouse sleeping in a tiny bed",
+          "obj": "a microscope",
+          "frase": "Ratones, Rochester, 2013",
+          "rojo": false
+        },
+        {
+          "s": "mientras dormían, el espacio",
+          "img": "OBJ: brain cells moving apart with arrows between them",
+          "frase": "60 % más de espacio",
+          "rojo": true
+        },
+        {
+          "s": "Por ahí circulaba mejor",
+          "img": "man with a mop watching a stream of water wash small trash out of a brain",
+          "obj": "water drops",
+          "frase": "El sistema glinfático",
+          "rojo": false
+        },
+        {
+          "s": "¿Y en personas? En",
+          "img": "man lying in a scanner machine, a calendar showing 2018",
+          "frase": "Veinte voluntarios, un escáner",
+          "rojo": false
+        },
+        {
+          "s": "tras una sola noche",
+          "img": "man looking at a scan on a screen with small yellow spots in the brain",
+          "obj": "a seahorse",
+          "frase": "Una noche, más amiloide",
+          "rojo": true
+        },
+        {
+          "s": "Cuidado: eso no significa",
+          "img": "man calmly raising one hand next to a big question mark",
+          "frase": "No es una enfermedad",
+          "rojo": false
+        },
+        {
+          "s": "¿Y qué contaban los",
+          "img": "man opening an old book with yellow pages",
+          "frase": "Voluntarios de otra época",
+          "rojo": false
+        },
+        {
+          "s": "Y una sensación muy",
+          "img": "man looking at a melting clock and a calendar full of question marks",
+          "obj": "a melting clock",
+          "frase": "El tiempo, un lío",
+          "rojo": true
+        },
+        {
+          "s": "Es lo que los",
+          "img": "man standing next to a faint dotted copy of himself",
+          "frase": "Verse desde fuera",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "7 días",
+      "titulo_rojo": "7 DÍAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man crossing off the seventh day on a wall calendar with a marker, wide awake eyes",
+      "escenas": [
+        {
+          "s": "Siete días. Una semana",
+          "img": "man crossing off the seventh day on a wall calendar",
+          "frase": "Una semana entera",
+          "rojo": false
+        },
+        {
+          "s": "Se llamaba Randy Gardner",
+          "img": "man holding an old newspaper with a headline and a photo, year 1963",
+          "obj": "a postcard of a palm tree",
+          "frase": "Randy Gardner, 17 años",
+          "rojo": true
+        },
+        {
+          "s": "decidió batir el récord",
+          "img": "man at a school science fair table with a poster, a notebook and a small trophy",
+          "frase": "Un proyecto de ciencias",
+          "rojo": false
+        },
+        {
+          "s": "Poco después se unió",
+          "img": "man looking at a lab coat and a stethoscope on a chair",
+          "obj": "a stethoscope",
+          "frase": "Stanford y la Marina",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué le fue pasando?",
+          "img": "man holding two masks, a happy one and a sad one, switching them",
+          "frase": "Humor, concentración, memoria",
+          "rojo": false
+        },
+        {
+          "s": "También momentos de desconfianza",
+          "img": "man surprised in front of a street sign that looks like a person waving",
+          "obj": "a street sign",
+          "frase": "Una señal, una persona",
+          "rojo": true
+        },
+        {
+          "s": "En esa misma década",
+          "img": "man looking at four empty beds in a hospital research room",
+          "frase": "205 horas despiertos",
+          "rojo": true
+        },
+        {
+          "s": "Sus informes describen algo",
+          "img": "man reading medical reports on a clipboard",
+          "obj": "a clipboard",
+          "frase": "Síntomas parecidos",
+          "rojo": false
+        },
+        {
+          "s": "Van apareciendo por capas",
+          "img": "man stacking colored layers like a cake",
+          "frase": "Síntomas por capas",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué significa esto para",
+          "img": "man shaking his head next to a calendar, refusing a 'getting used to it' sign",
+          "frase": "No te acostumbras",
+          "rojo": true
+        },
+        {
+          "s": "La presión de sueño",
+          "img": "man holding a huge overflowing glass, looking longingly at a bed",
+          "frase": "Solo dormir la vacía",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "9 días",
+      "titulo_rojo": "9 DÍAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man playing a pinball machine with flashing lights, smiling with tired eyes",
+      "escenas": [
+        {
+          "s": "Nueve días. Y aquí",
+          "img": "man looking surprised at a calendar with nine days crossed out",
+          "frase": "Un giro curioso",
+          "rojo": false
+        },
+        {
+          "s": "Dement contó que, en",
+          "img": "man playing a pinball machine with flashing lights, then scratching his head",
+          "obj": "a silver pinball",
+          "frase": "Ganaba al pinball",
+          "rojo": true
+        },
+        {
+          "s": "Sin un registro continuo",
+          "img": "man next to a brain wave machine with its cable unplugged",
+          "obj": "an unplugged cable",
+          "frase": "Sin registro del cerebro",
+          "rojo": false
+        },
+        {
+          "s": "De hecho, los microsueños",
+          "img": "man with open eyes and a tiny moon blinking above his head",
+          "frase": "Despierto por fuera",
+          "rojo": false
+        },
+        {
+          "s": "Un solo caso no",
+          "img": "man holding a single puzzle piece in front of a big empty puzzle",
+          "frase": "Un caso no basta",
+          "rojo": false
+        },
+        {
+          "s": "El libro Guinness de",
+          "img": "man closing a big record book with a red stamp on it",
+          "obj": "a red stamp",
+          "frase": "Ya no se aceptan récords",
+          "rojo": true
+        },
+        {
+          "s": "hoy se considera que",
+          "img": "man reading a thick rulebook at a desk, nodding",
+          "frase": "Más de dos noches, no",
+          "rojo": false
+        },
+        {
+          "s": "Piensa en todo lo",
+          "img": "man pointing at a board with icons of a brain, an alarm bell, a shield and an eye",
+          "frase": "Jugar con la salud",
+          "rojo": false
+        },
+        {
+          "s": "Lo que hoy sabemos",
+          "img": "man dusting off an old file box from the 1960s",
+          "obj": "an old file box",
+          "frase": "Casos para no repetir",
+          "rojo": false
+        },
+        {
+          "s": "Y aun así, queda",
+          "img": "man looking at his bed with a question mark above it",
+          "frase": "¿Y al volver a dormir?",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "11 días",
+      "titulo_rojo": "11 DÍAS",
+      "titulo_negro": "SIN DORMIR",
+      "circulo": "man sleeping peacefully in bed hugging a pillow, a calendar with eleven crossed days on the wall",
+      "escenas": [
+        {
+          "s": "Once días. En concreto",
+          "img": "man crossing a finish line ribbon holding a big sign with 264 h",
+          "frase": "264 horas despierto",
+          "rojo": true
+        },
+        {
+          "s": "En una de las",
+          "img": "man counting on his fingers in front of a chalkboard, stopping at 65 and scratching his head",
+          "obj": "a chalkboard with 100 - 7",
+          "frase": "Se paró en el 65",
+          "rojo": true
+        },
+        {
+          "s": "Cuando le preguntaron por",
+          "img": "man sitting at a press conference table with microphones",
+          "obj": "microphones",
+          "frase": "Olvidó qué hacía",
+          "rojo": false
+        },
+        {
+          "s": "Después se fue a",
+          "img": "man sleeping deeply in bed next to a clock",
+          "frase": "Casi quince horas durmiendo",
+          "rojo": true
+        },
+        {
+          "s": "Le faltaban más de",
+          "img": "man looking at a long receipt of lost hours, shrugging",
+          "frase": "No se recupera igual",
+          "rojo": false
+        },
+        {
+          "s": "Tu cerebro no devuelve",
+          "img": "man sorting boxes, putting the most important one first",
+          "frase": "Primero, lo urgente",
+          "rojo": false
+        },
+        {
+          "s": "En los estudios de",
+          "img": "man sleeping with a deep blue slow wave drawn above the bed",
+          "obj": "a slow wave line",
+          "frase": "Primero, sueño profundo",
+          "rojo": true
+        },
+        {
+          "s": "y la fase de",
+          "img": "man sleeping and smiling with a colorful dream bubble above him",
+          "frase": "Después, la fase REM",
+          "rojo": false
+        },
+        {
+          "s": "En la mayoría de",
+          "img": "man waking up rested, stretching next to a sunny window",
+          "frase": "Los síntomas se van",
+          "rojo": false
+        },
+        {
+          "s": "¿Y Gardner? Durante mucho",
+          "img": "man reading an old newspaper interview with a cup of tea",
+          "obj": "an old newspaper",
+          "frase": "Años después, insomnio",
+          "rojo": false
+        },
+        {
+          "s": "Es imposible saber si",
+          "img": "man next to a balance scale with a question mark",
+          "frase": "No es una hazaña",
+          "rojo": false
+        },
+        {
+          "s": "Para ti, la lección",
+          "img": "man hugging a pillow, smiling, with an empty glass, a brain and a shield around him",
+          "frase": "Dormir vacía el vaso",
+          "rojo": false
+        }
+      ]
+    }
+  ],
+  "cierre": [
+    {
+      "s": "Todo esto es lo",
+      "img": "man holding a trophy with a big red cross over it",
+      "frase": "No es un reto",
+      "rojo": true
+    },
+    {
+      "s": "Si tienes sueño, no",
+      "img": "man parked at a rest area, resting with his eyes closed in the car seat",
+      "frase": "Con sueño, no conduzcas",
+      "rojo": true
+    },
+    {
+      "s": "Y si te cuesta",
+      "img": "man talking with a friendly doctor in a consultation room",
+      "frase": "Habla con un médico",
+      "rojo": false
+    },
+    {
+      "s": "Si te ha gustado",
+      "img": "man pressing a big red subscribe button",
+      "frase": "Suscríbete al canal",
+      "rojo": false
+    },
+    {
+      "s": "Y te adelanto algo",
+      "img": "man sleeping under a blanket while small gears and sparkles move around him",
+      "frase": "No está tan quieto",
+      "rojo": false
+    }
+  ]
+}

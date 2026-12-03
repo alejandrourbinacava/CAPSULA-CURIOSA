@@ -10,6 +10,7 @@ out/*
 !out/commit_ep.sh
 !out/GUIA_ESCENAS.md
 !out/BRIEF_EPISODIO.md
+!out/BRIEF_F2.md
 !out/_fix_templates.py
 !out/clipcheck.py
 !out/blackcheck.py
@@ -47,3 +48,8 @@ public/media/
 
 # generado por 02s en cada render (no versionar: provoca carreras entre renders paralelos)
 public/active/scenes.json
+public/active/f2.json
+
+public/f2lib/_cache/
+public/f2lib/*/voz.mp3
+episodes/*/_raw.mp3

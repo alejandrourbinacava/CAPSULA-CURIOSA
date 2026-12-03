@@ -1,0 +1,825 @@
+{
+  "titulo": "Tu cuerpo en cada década, de los 30 a los 90",
+  "mini": {
+    "negro": "TU CUERPO",
+    "rojo": "CADA DÉCADA"
+  },
+  "puntos": [
+    {
+      "etiqueta": "30 años",
+      "titulo_rojo": "30 AÑOS",
+      "titulo_negro": "HUESOS AL MÁXIMO",
+      "circulo": "the man at about 30 years old, young and fit, proudly holding a big strong white bone over his shoulder like a trophy, standing on top of a small green hill",
+      "escenas": [
+        {
+          "s": "Treinta años Por fuera",
+          "img": "the man at about 30 years old, young and fit, standing proudly on top of a small green hill, planting a little red flag",
+          "frase": "En la cima",
+          "rojo": false
+        },
+        {
+          "s": "Según la Clínica Mayo",
+          "img": "the man at about 30 years old, young and fit, holding up a big X-ray of a strong thick bone and smiling",
+          "frase": "Pico de masa ósea",
+          "rojo": true,
+          "obj": "a simple bar chart where the tallest bar is highlighted with a star"
+        },
+        {
+          "s": "Y por qué justo",
+          "img": "the man at about 30 years old, young and fit, tapping a big friendly cartoon bone that has small sparkles around it, curious",
+          "frase": "El hueso está vivo",
+          "rojo": false
+        },
+        {
+          "s": "Unas células van retirando",
+          "img": "OBJ: tiny cute cartoon worker cells wearing hard hats, repairing a big bone like a road crew with little shovels and bricks",
+          "frase": "Se destruye y se reconstruye",
+          "rojo": false
+        },
+        {
+          "s": "Y aquí viene lo",
+          "img": "the man at about 30 years old, young and fit, pointing at a friendly cartoon skeleton standing next to him",
+          "frase": "Esqueleto nuevo cada 10 años",
+          "rojo": true,
+          "obj": "a wall calendar with circular renewal arrows around it"
+        },
+        {
+          "s": "A partir de ahora",
+          "img": "the man at about 30 years old, young and fit, holding a balance scale with a bone on each side, one side slightly lower",
+          "frase": "La balanza cambia",
+          "rojo": false
+        },
+        {
+          "s": "Con tus músculos pasa",
+          "img": "the man at about 30 years old, young and fit, flexing his arm proudly in front of a mirror",
+          "frase": "Músculos en su mejor momento",
+          "rojo": false,
+          "obj": "a red flexed arm muscle icon"
+        },
+        {
+          "s": "Pero esto no es",
+          "img": "the man at about 30 years old, young and fit, dropping a small bone-shaped coin into a big pink piggy bank",
+          "frase": "Una cuenta de ahorro",
+          "rojo": false,
+          "obj": "a small dumbbell"
+        },
+        {
+          "s": "Y lo mejor es",
+          "img": "the man at about 30 years old, young and fit, happily climbing a staircase carrying a grocery bag",
+          "frase": "Caminar, subir escaleras",
+          "rojo": false,
+          "obj": "a pair of walking shoes"
+        },
+        {
+          "s": "Empieza la parte del",
+          "img": "the man at about 30 years old, young and fit, walking happily along a winding path that continues toward a sunny horizon",
+          "frase": "Lo diario cuenta más",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "35 años",
+      "titulo_rojo": "35 AÑOS",
+      "titulo_negro": "TU METABOLISMO",
+      "circulo": "the man at about 35 years old, holding a lantern with a bright warm flame inside, a bathroom scale at his feet, relaxed",
+      "escenas": [
+        {
+          "s": "Treinta y cinco años",
+          "img": "the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet",
+          "frase": "¿Se frena el metabolismo?",
+          "rojo": false
+        },
+        {
+          "s": "Pues la ciencia dice",
+          "img": "the man at about 35 years old, holding open a big science magazine with a surprised face",
+          "frase": "La ciencia dice otra cosa",
+          "rojo": false
+        },
+        {
+          "s": "Midieron cuánta energía gastaban",
+          "img": "the man at about 35 years old, standing next to a big world globe surrounded by many tiny people of all ages, from babies to grandparents",
+          "frase": "Más de 6.400 personas",
+          "rojo": true,
+          "obj": "a world globe with many small colored pins"
+        },
+        {
+          "s": "Y no lo calcularon",
+          "img": "the man at about 35 years old, drinking a glass of water while holding a small sample tube in the other hand",
+          "frase": "Medido con agua marcada",
+          "rojo": false
+        },
+        {
+          "s": "El resultado Si tienes",
+          "img": "the man at about 35 years old, pointing at a big line chart with a long flat line in the middle",
+          "frase": "Estable de 20 a 60",
+          "rojo": true,
+          "obj": "a simple line chart with a long flat plateau and a gentle drop at the very end"
+        },
+        {
+          "s": "Entonces por qué tanta",
+          "img": "the man at about 35 years old, standing on a bathroom scale, scratching his head, puzzled",
+          "frase": "¿Por qué cuesta más?",
+          "rojo": false
+        },
+        {
+          "s": "Los investigadores apuntan a",
+          "img": "the man at about 35 years old, sitting at an office desk in front of a laptop, stretching his tired back",
+          "frase": "Nos movemos menos",
+          "rojo": false,
+          "obj": "a comfy sofa with a TV remote on it"
+        },
+        {
+          "s": "Y hay algo más",
+          "img": "the man at about 35 years old, looking at his own arm muscle through a big magnifying glass",
+          "frase": "Tus músculos",
+          "rojo": false
+        },
+        {
+          "s": "y según una revisión",
+          "img": "the man at about 35 years old, watching a big sand hourglass whose sand grains are tiny red muscle shapes, calm",
+          "frase": "3-8 % por década",
+          "rojo": true,
+          "obj": "a simple bar chart with bars getting slightly shorter"
+        },
+        {
+          "s": "Y sabes quién tiene",
+          "img": "the man at about 35 years old, holding a happy one-year-old baby who is waving its arms full of energy",
+          "frase": "Bebés: 50 % más rápido",
+          "rojo": true,
+          "obj": "a baby bottle with a small yellow lightning bolt"
+        },
+        {
+          "s": "Así que la idea",
+          "img": "the man at about 35 years old, patting the shiny engine of an open car hood, smiling and confident",
+          "frase": "Tu motor no está roto",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "40 años",
+      "titulo_rojo": "40 AÑOS",
+      "titulo_negro": "VISTA CANSADA",
+      "circulo": "the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it, reading glasses resting on his head",
+      "escenas": [
+        {
+          "s": "Cuarenta años Un día",
+          "img": "the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it",
+          "frase": "Estiras el brazo",
+          "rojo": false
+        },
+        {
+          "s": "Bienvenido a la presbicia",
+          "img": "the man at about 40 years old, first faint lines on his forehead, rubbing his tired eyes while holding an open book",
+          "frase": "Presbicia: vista cansada",
+          "rojo": true
+        },
+        {
+          "s": "Para enfocar algo cercano",
+          "img": "the man at about 40 years old, first faint lines on his forehead, turning the focus ring of a big camera lens, concentrating",
+          "frase": "El cristalino enfoca",
+          "rojo": false,
+          "obj": "a cartoon eye lens changing from flat to round with a small arrow"
+        },
+        {
+          "s": "De joven ese cristalino",
+          "img": "the man at about 40 years old, first faint lines on his forehead, squeezing a soft colorful gummy candy between his fingers, amused",
+          "frase": "Flexible como una gominola",
+          "rojo": false,
+          "obj": "a book with blurry lines of writing"
+        },
+        {
+          "s": "Muchas personas empiezan a",
+          "img": "the man at about 40 years old, first faint lines on his forehead, standing next to an eye chart on a stand, pointing at it",
+          "frase": "Le llega a todos",
+          "rojo": true,
+          "obj": "a pair of reading glasses"
+        },
+        {
+          "s": "Da igual si has",
+          "img": "the man at about 40 years old, first faint lines on his forehead, reading calmly on a sofa with a relaxed shrug and a smile",
+          "frase": "No es una enfermedad",
+          "rojo": false,
+          "obj": "a green check mark"
+        },
+        {
+          "s": "Y hay otro cambio",
+          "img": "OBJ: a big friendly cartoon eye with a small pupil and little arrows pointing inward",
+          "frase": "La pupila se encoge",
+          "rojo": false
+        },
+        {
+          "s": "Según MedlinePlus a los",
+          "img": "the man at about 40 years old, first faint lines on his forehead, reading a newspaper under a bright desk lamp",
+          "frase": "A los 60, un tercio",
+          "rojo": true,
+          "obj": "a glowing light bulb"
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 40 years old, first faint lines on his forehead, holding a book far away from his face and nodding knowingly",
+          "frase": "No es imaginación",
+          "rojo": false
+        },
+        {
+          "s": "Una revisión de la",
+          "img": "the man at about 40 years old, first faint lines on his forehead, trying on reading glasses in front of a mirror, happy with the result",
+          "frase": "Unas gafas de cerca",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "45 años",
+      "titulo_rojo": "45 AÑOS",
+      "titulo_negro": "PIEL Y CANAS",
+      "circulo": "the man at about 45 years old, a few grey hairs at the temples, looking at himself in a hand mirror and smiling, a small cartoon sun in the corner",
+      "escenas": [
+        {
+          "s": "Cuarenta y cinco años Te",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling",
+          "frase": "Marcas nuevas en el espejo",
+          "rojo": false
+        },
+        {
+          "s": "Debajo de la superficie",
+          "img": "OBJ: a friendly cartoon cross-section of skin layers with springy fibers inside like a mattress",
+          "frase": "Colágeno y elastina",
+          "rojo": false,
+          "obj": "a coiled metal spring"
+        },
+        {
+          "s": "Con los años la",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, holding a thin sheet of paper up to the light next to a thick folded blanket",
+          "frase": "Piel más fina",
+          "rojo": false
+        },
+        {
+          "s": "Pero aquí está el",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, squinting under a big bright sun, holding a sun hat",
+          "frase": "El sol envejece más",
+          "rojo": true,
+          "obj": "a big smiling cartoon sun with rays"
+        },
+        {
+          "s": "Compara la piel del",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, comparing the back of his hand with the inside of his forearm",
+          "frase": "Compara dos zonas",
+          "rojo": false,
+          "obj": "a bottle of sunscreen"
+        },
+        {
+          "s": "Y las canas Cada",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, looking at a single grey hair through a magnifying glass",
+          "frase": "¿Y las canas?",
+          "rojo": false
+        },
+        {
+          "s": "Con el tiempo esos",
+          "img": "OBJ: a cute cartoon hair follicle with a little paint bucket that is running out of brown paint",
+          "frase": "Menos melanina",
+          "rojo": false
+        },
+        {
+          "s": "Las canas suelen empezar",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, pointing at his grey temples in a mirror",
+          "frase": "Depende de tus genes",
+          "rojo": false,
+          "obj": "a colorful DNA double helix"
+        },
+        {
+          "s": "De hecho MedlinePlus aclara",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, shaking his head kindly at a jar of vitamin pills on a table",
+          "frase": "Ningún suplemento las frena",
+          "rojo": true
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 45 years old, a few grey hairs at the temples, smiling confidently and touching his grey temples",
+          "frase": "Marcas del tiempo",
+          "rojo": false,
+          "obj": "a small golden medal"
+        }
+      ]
+    },
+    {
+      "etiqueta": "50 años",
+      "titulo_rojo": "50 AÑOS",
+      "titulo_negro": "HORMONAS",
+      "circulo": "the man at about 50 years old, a bit of grey hair at the temples, holding a wall calendar in one hand and a sand hourglass in the other, calm",
+      "escenas": [
+        {
+          "s": "Cincuenta años Llega uno",
+          "img": "the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful",
+          "frase": "Un gran cambio",
+          "rojo": false
+        },
+        {
+          "s": "Según el Instituto Nacional",
+          "img": "OBJ: a friendly wall calendar decorated with a flower and a simple female symbol, next to a sand hourglass",
+          "frase": "Menopausia hacia los 52",
+          "rojo": true
+        },
+        {
+          "s": "Se considera que ha",
+          "img": "OBJ: a wall calendar where twelve months are gently crossed off with check marks",
+          "frase": "12 meses sin regla",
+          "rojo": false,
+          "obj": "a simple friendly medical icon of the female reproductive organs with a few small hormone drops fading away"
+        },
+        {
+          "s": "Durante esos años de",
+          "img": "OBJ: a folding hand fan next to a thermometer with small heat waves",
+          "frase": "Sofocos y sudores",
+          "rojo": false
+        },
+        {
+          "s": "Cada cuerpo lo vive",
+          "img": "the man at about 50 years old, a bit of grey hair at the temples, walking in a park next to a smiling woman of the same age, both relaxed",
+          "frase": "Cada cuerpo, a su manera",
+          "rojo": false,
+          "obj": "a small pink flower"
+        },
+        {
+          "s": "Hay un dato importante",
+          "img": "OBJ: a friendly cartoon bone next to a small downward arrow and a calendar",
+          "frase": "Hasta 25 % de hueso",
+          "rojo": true
+        },
+        {
+          "s": "Por eso los médicos",
+          "img": "the man at about 50 years old, a bit of grey hair at the temples, looking with interest at a bone density scan on a screen",
+          "frase": "Atención a los huesos",
+          "rojo": false
+        },
+        {
+          "s": "Y si eres hombre",
+          "img": "the man at about 50 years old, a bit of grey hair at the temples, pointing at himself with a curious face",
+          "frase": "¿Y los hombres?",
+          "rojo": false
+        },
+        {
+          "s": "Pero la Clínica Mayo",
+          "img": "the man at about 50 years old, a bit of grey hair at the temples, walking down a very gentle ramp instead of a steep step, relaxed",
+          "frase": "No hay corte brusco",
+          "rojo": false
+        },
+        {
+          "s": "La testosterona baja poco",
+          "img": "OBJ: a simple line chart with a long gentle downward slope",
+          "frase": "1 % al año",
+          "rojo": true
+        },
+        {
+          "s": "Y la mayoría de",
+          "img": "the man at about 50 years old, a bit of grey hair at the temples, giving a thumbs up next to a gauge with the needle in the green zone",
+          "frase": "Casi siempre, normal",
+          "rojo": false
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 50 years old, a bit of grey hair at the temples, talking calmly with a friendly doctor in a white coat",
+          "frase": "Habla con un profesional",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "55 años",
+      "titulo_rojo": "55 AÑOS",
+      "titulo_negro": "TU CORAZÓN",
+      "circulo": "the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, a blood pressure cuff on his arm",
+      "escenas": [
+        {
+          "s": "Cincuenta y cinco años",
+          "img": "the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling",
+          "frase": "Medio siglo latiendo",
+          "rojo": false
+        },
+        {
+          "s": "Según la Clínica Cleveland",
+          "img": "OBJ: a big red cartoon heart with small motion lines, beating",
+          "frase": "100.000 latidos al día",
+          "rojo": true,
+          "obj": "a big calculator"
+        },
+        {
+          "s": "Uno de los cambios",
+          "img": "the man at about 55 years old, salt-and-pepper hair, bending a garden hose with both hands, curious",
+          "frase": "Arterias más rígidas",
+          "rojo": false,
+          "obj": "a stiff old garden hose"
+        },
+        {
+          "s": "Y qué pasa cuando",
+          "img": "OBJ: a cartoon blood vessel tube with a round pressure gauge attached",
+          "frase": "La presión sube",
+          "rojo": true
+        },
+        {
+          "s": "Por eso según el",
+          "img": "the man at about 55 years old, salt-and-pepper hair, sitting calmly with a blood pressure cuff on his arm",
+          "frase": "Más frecuente con la edad",
+          "rojo": false
+        },
+        {
+          "s": "Y aquí viene lo",
+          "img": "the man at about 55 years old, salt-and-pepper hair, smiling and feeling fine, unaware of a small quiet blood pressure monitor behind him",
+          "frase": "No duele, no avisa",
+          "rojo": false
+        },
+        {
+          "s": "La Organización Mundial de",
+          "img": "OBJ: a world globe with many small people figures around it, some with question marks",
+          "frase": "La mitad no lo sabe",
+          "rojo": true
+        },
+        {
+          "s": "Con el tiempo esa",
+          "img": "OBJ: four friendly icons in a row: a heart, a brain, an eye and a kidney",
+          "frase": "Corazón, cerebro, riñones",
+          "rojo": false
+        },
+        {
+          "s": "Otro cambio normal tu",
+          "img": "the man at about 55 years old, salt-and-pepper hair, jogging slowly in a park, a bit out of breath but happy",
+          "frase": "Menos picos de esfuerzo",
+          "rojo": false,
+          "obj": "a speedometer whose needle stops before the top"
+        },
+        {
+          "s": "Tu motor sigue funcionando",
+          "img": "the man at about 55 years old, salt-and-pepper hair, driving a small red car calmly on a country road",
+          "frase": "Límite de velocidad más bajo",
+          "rojo": false,
+          "obj": "a round road sign with a blank white center and red border"
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 55 years old, salt-and-pepper hair, checking his blood pressure at home with a small monitor, relaxed",
+          "frase": "Conoce tu tensión",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "60 años",
+      "titulo_rojo": "60 AÑOS",
+      "titulo_negro": "MÁS DESPACIO",
+      "circulo": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, in cozy pajamas, yawning next to a bed and an alarm clock, holding one knee",
+      "escenas": [
+        {
+          "s": "Sesenta años Recuerdas el",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile",
+          "frase": "Ahora sí, el motor baja",
+          "rojo": false,
+          "obj": "a car tachometer with the needle moving down"
+        },
+        {
+          "s": "A partir de los",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, pointing at a line chart that gently drops at the end",
+          "frase": "7 % menos por década",
+          "rojo": true
+        },
+        {
+          "s": "Hacia los noventa una",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, sitting at a table with a slightly smaller plate of food, content",
+          "frase": "Una cuarta parte menos",
+          "rojo": false,
+          "obj": "a pie chart with one quarter missing"
+        },
+        {
+          "s": "Y no se explica",
+          "img": "OBJ: cute cartoon cells with sleepy faces working slowly",
+          "frase": "Células más tranquilas",
+          "rojo": false
+        },
+        {
+          "s": "También cambia tu sueño",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, sitting on the edge of a cozy bed next to an alarm clock",
+          "frase": "Cambia tu sueño",
+          "rojo": false
+        },
+        {
+          "s": "Pero el Instituto Nacional",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, sleeping peacefully under a blanket",
+          "frase": "7 a 9 horas",
+          "rojo": true,
+          "obj": "a round alarm clock"
+        },
+        {
+          "s": "El reloj interno tiende",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, yawning early in the evening next to a window with a sunset",
+          "frase": "Dormir antes, despertar antes",
+          "rojo": false,
+          "obj": "a rising sun"
+        },
+        {
+          "s": "Y el tiempo que",
+          "img": "OBJ: a simple sleep chart with gentle waves, the deepest wave shorter",
+          "frase": "Menos sueño profundo",
+          "rojo": false
+        },
+        {
+          "s": "Y luego están tus",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, getting up from a chair and holding one knee, gently",
+          "frase": "Tus articulaciones",
+          "rojo": false,
+          "obj": "a cartoon knee joint with smooth shiny cartilage like ice"
+        },
+        {
+          "s": "Con los años se",
+          "img": "OBJ: a cartoon knee joint where the smooth cartilage looks a bit worn",
+          "frase": "Cartílago desgastado",
+          "rojo": false
+        },
+        {
+          "s": "La Organización Mundial de",
+          "img": "OBJ: a crowd of small friendly older people figures, some holding their knees",
+          "frase": "Más de 500 millones",
+          "rojo": true
+        },
+        {
+          "s": "Lo curioso es que",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, doing gentle knee bends next to a chair",
+          "frase": "Se nutre al moverte",
+          "rojo": false,
+          "obj": "a small blue water drop"
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 60 years old, mostly grey hair, a few gentle wrinkles, walking happily in a park with a water bottle",
+          "frase": "Parte normal de los 60",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "70 años",
+      "titulo_rojo": "70 AÑOS",
+      "titulo_negro": "OÍDO Y DEFENSAS",
+      "circulo": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, cupping one ear to listen, holding a small round shield in the other hand",
+      "escenas": [
+        {
+          "s": "Setenta años Estás en",
+          "img": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear",
+          "frase": "Cuesta seguir la charla",
+          "rojo": false
+        },
+        {
+          "s": "Es una de las",
+          "img": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, cupping his ear toward some sound waves",
+          "frase": "Presbiacusia",
+          "rojo": true
+        },
+        {
+          "s": "Dentro de tu oído",
+          "img": "OBJ: a cute cartoon spiral cochlea shaped like a snail shell with tiny hair cells inside",
+          "frase": "La cóclea",
+          "rojo": false
+        },
+        {
+          "s": "El problema es que",
+          "img": "OBJ: a row of tiny cartoon hair cells like a little lawn, with a few gaps",
+          "frase": "No se regeneran",
+          "rojo": true
+        },
+        {
+          "s": "Y las primeras en",
+          "img": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, listening to a small bird singing high notes while a friend talks and the words look scribbly, unsure",
+          "frase": "Primero, los agudos",
+          "rojo": false,
+          "obj": "a small whistle with high-pitched sound lines"
+        },
+        {
+          "s": "Según el Instituto Nacional",
+          "img": "OBJ: three simple older people figures in a row, one of them with a small ear icon above",
+          "frase": "1 de cada 3",
+          "rojo": true
+        },
+        {
+          "s": "y casi la mitad",
+          "img": "OBJ: two simple older people figures side by side, one of them with a small ear icon above",
+          "frase": "Casi la mitad, pasados 75",
+          "rojo": false
+        },
+        {
+          "s": "Y hay otro cambio",
+          "img": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, holding a round shield, with small cute cartoon defender cells beside him",
+          "frase": "Tu sistema inmune",
+          "rojo": false
+        },
+        {
+          "s": "El timo un órgano",
+          "img": "OBJ: a small cute thymus organ icon resting just above a simple cartoon heart",
+          "frase": "El timo se encoge",
+          "rojo": false
+        },
+        {
+          "s": "Con la edad según",
+          "img": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, holding his shield a bit low while small cartoon germs float at a distance",
+          "frase": "Defensas más lentas",
+          "rojo": false,
+          "obj": "a small vaccine vial"
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, laughing with friends, wearing a small hearing aid",
+          "frase": "Oír es conectar",
+          "rojo": false,
+          "obj": "a small behind-the-ear hearing aid"
+        },
+        {
+          "s": "Y por eso las",
+          "img": "the man at about 70 years old, white-grey hair, kind wrinkles, lively, holding a small vaccination card and smiling at a pharmacy counter",
+          "frase": "Vacunas para mayores",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "80 años",
+      "titulo_rojo": "80 AÑOS",
+      "titulo_negro": "TU CEREBRO",
+      "circulo": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in one hand and an open book in the other",
+      "escenas": [
+        {
+          "s": "Ochenta años Llegamos al",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling",
+          "frase": "Buenas noticias",
+          "rojo": false
+        },
+        {
+          "s": "Es verdad que algunas",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, playing chess slowly, thinking with a hand on his chin",
+          "frase": "Procesa más despacio",
+          "rojo": false,
+          "obj": "a small cartoon snail"
+        },
+        {
+          "s": "Según el Instituto Nacional",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, trying to remember a word, a thought bubble with a missing puzzle piece above his head",
+          "frase": "Esa palabra que no sale",
+          "rojo": false,
+          "obj": "a single puzzle piece"
+        },
+        {
+          "s": "Muchos estudios muestran que",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, reading a thick dictionary with great pleasure",
+          "frase": "Más vocabulario",
+          "rojo": true,
+          "obj": "an open dictionary with small sparkles"
+        },
+        {
+          "s": "Un estudio de dos",
+          "img": "OBJ: a simple line chart that keeps rising and peaks late on the right",
+          "frase": "Mejora hasta los 70",
+          "rojo": false
+        },
+        {
+          "s": "A eso se suma",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, telling a story to two young people who listen with interest",
+          "frase": "Una vida de experiencia",
+          "rojo": false,
+          "obj": "a tall stack of books"
+        },
+        {
+          "s": "Y hay más Tu",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, learning to play a guitar with concentration",
+          "frase": "Plasticidad",
+          "rojo": false,
+          "obj": "a cartoon brain with glowing new connection lines"
+        },
+        {
+          "s": "Un dato importante la",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, sitting calmly with a clear blue sky thought bubble above his head",
+          "frase": "La demencia no es inevitable",
+          "rojo": true
+        },
+        {
+          "s": "Muchísimas personas llegan a",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, doing a jigsaw puzzle at a table with two friends his age, laughing",
+          "frase": "Mente clara a los 80",
+          "rojo": false
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 80 years old, white hair, friendly wrinkles, bright eyes, finding his lost keys under a sofa cushion and laughing",
+          "frase": "Una máquina de aprender",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "90 años",
+      "titulo_rojo": "90 AÑOS",
+      "titulo_negro": "LO QUE AYUDA",
+      "circulo": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, smiling and lifting a small dumbbell while two friends cheer beside him",
+      "escenas": [
+        {
+          "s": "Noventa años Cada vez",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him",
+          "frase": "Cada vez más",
+          "rojo": false
+        },
+        {
+          "s": "La Organización Mundial de",
+          "img": "OBJ: a world globe surrounded by many happy older people figures",
+          "frase": "426 millones en 2050",
+          "rojo": true
+        },
+        {
+          "s": "Y la gran pregunta",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, thinking with a big question mark above his head",
+          "frase": "¿Qué ayuda de verdad?",
+          "rojo": false
+        },
+        {
+          "s": "Pero la ciencia señala",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, holding up two fingers and smiling",
+          "frase": "Dos claves",
+          "rojo": false
+        },
+        {
+          "s": "La primera es moverse",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, doing leg extensions on a simple gym machine while a friendly coach watches",
+          "frase": "Primera: moverse",
+          "rojo": false,
+          "obj": "a pair of sneakers"
+        },
+        {
+          "s": "En solo ocho semanas",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, flexing his arm proudly with a big smile",
+          "frase": "+174 % de fuerza",
+          "rojo": true,
+          "obj": "a bar chart where one bar is almost three times taller than the other"
+        },
+        {
+          "s": "Era un grupo pequeño",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, lifting a small dumbbell, happy",
+          "frase": "A cualquier edad",
+          "rojo": false,
+          "obj": "a red flexed arm muscle icon"
+        },
+        {
+          "s": "Por eso la Organización",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, balancing on one foot next to a chair, arms out, calm",
+          "frase": "Fuerza y equilibrio",
+          "rojo": false
+        },
+        {
+          "s": "La segunda es la",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, laughing with friends on a park bench",
+          "frase": "Segunda: la gente",
+          "rojo": false
+        },
+        {
+          "s": "encontró que quienes tenían",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, hugging his family, everyone smiling",
+          "frase": "50 % más de supervivencia",
+          "rojo": true,
+          "obj": "a heart made of small connected people figures"
+        },
+        {
+          "s": "Sus autores compararon el",
+          "img": "OBJ: a balance scale with a group of friends on one side and a crossed-out cigarette on the other",
+          "frase": "Comparable al tabaco",
+          "rojo": false
+        },
+        {
+          "s": "Familia amigos vecinos una",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, chatting with a neighbor on a park bench, sharing a laugh",
+          "frase": "Todo eso cuenta",
+          "rojo": false
+        },
+        {
+          "s": "Qué significa para ti",
+          "img": "the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, standing tall in the sunshine, smiling and waving",
+          "frase": "Envejecer no es apagarse",
+          "rojo": true
+        }
+      ]
+    }
+  ],
+  "cierre": [
+    {
+      "s": "Recuerda que todo esto",
+      "img": "OBJ: a row of different friendly people of many ages and body types, all smiling",
+      "frase": "Cada cuerpo es distinto",
+      "rojo": false
+    },
+    {
+      "s": "Si tienes cualquier duda",
+      "img": "the man at about 40 years old talking calmly with a friendly doctor in a white coat",
+      "frase": "Ante dudas, tu médico",
+      "rojo": true
+    },
+    {
+      "s": "Si te ha gustado",
+      "img": "the man at about 30 years old pointing at a big red round button, a moon and a bed behind him",
+      "frase": "Suscríbete",
+      "rojo": false
+    }
+  ]
+}

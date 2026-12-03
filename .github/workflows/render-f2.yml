@@ -1,0 +1,98 @@
+name: Renderizar vídeo FORMATO NUEVO (dic-2026)
+
+on:
+  workflow_dispatch:
+    inputs:
+      episodio:
+        description: "Carpeta del episodio (ej. episodes/050-sin-comer-hora-a-hora). Debe tener f2.json, audio.mp3, words.json y sus dibujos en public/f2lib/<slug>/"
+        type: string
+        required: true
+
+permissions:
+  contents: write
+
+jobs:
+  render:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 300
+    steps:
+      - name: Checkout
+        uses: actions/checkout@v4
+
+      - name: Node 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: 20
+
+      - name: Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: "3.11"
+
+      - name: Dependencias del sistema (ffmpeg + libs del Chrome de Remotion)
+        timeout-minutes: 10
+        env:
+          DEBIAN_FRONTEND: noninteractive
+        run: |
+          curl -fsSL -o /tmp/ffmpeg.tar.xz https://github.com/BtbN/FFmpeg-Builds/releases/download/latest/ffmpeg-master-latest-linux64-gpl.tar.xz
+          mkdir -p /tmp/ff && tar xf /tmp/ffmpeg.tar.xz -C /tmp/ff --strip-components=1
+          sudo cp /tmp/ff/bin/ffmpeg /tmp/ff/bin/ffprobe /usr/local/bin/
+          APT_OPTS="-o Acquire::http::Timeout=20 -o Acquire::https::Timeout=20 -o DPkg::Lock::Timeout=90"
+          sudo rm -f /etc/apt/sources.list.d/*msft* /etc/apt/sources.list.d/microsoft* 2>/dev/null || true
+          sudo timeout 120 apt-get update $APT_OPTS || echo "apt update omitido"
+          sudo timeout 200 apt-get install -y --no-install-recommends $APT_OPTS \
+            libnss3 libdbus-1-3 libatk1.0-0 libgbm-dev libasound2 \
+            libxrandr2 libxkbcommon0 libxfixes3 libxcomposite1 libxdamage1 \
+            libatk-bridge2.0-0 libpango-1.0-0 libcairo2 libcups2 || echo "libs via apt omitido"
+
+      - name: Dependencias (npm + Pillow)
+        run: |
+          npm install
+          pip install --disable-pip-version-check pillow
+
+      - name: Episodio
+        id: ep
+        run: |
+          EP="${{ inputs.episodio }}"; EP="${EP%/}"
+          [ -f "$EP/f2.json" ] || { echo "Falta $EP/f2.json"; exit 1; }
+          echo "dir=$EP" >> $GITHUB_OUTPUT
+
+      - name: 1) Compilar la línea de tiempo (f2.json + voz)
+        run: node scripts/f2-compile.mjs "${{ steps.ep.outputs.dir }}" | tee /tmp/compile.log; ! grep -q "faltan imágenes" /tmp/compile.log
+
+      - name: Ficheros activos de reserva (el bundle importa scenes.json y f2.json)
+        run: |
+          mkdir -p public/active
+          [ -f public/active/scenes.json ] || echo '{"meta":{"audio":"","duration":1,"fps":30,"width":1920,"height":1080,"title":""},"elements":[]}' > public/active/scenes.json
+          [ -f public/active/f2.json ] || echo '{"slug":"x","title":"","V":0,"duration":1,"audio":"","music":"","grids":[],"points":[],"scenes":[]}' > public/active/f2.json
+
+      - name: 2) Renderizar (Remotion · Formato2, con voz, música y efectos)
+        run: npx remotion render src/index.ts Formato2 out/VIDEO_FINAL.mp4 --concurrency=2 --crf=16 --jpeg-quality=95
+
+      - name: 3) Nombrar el vídeo con su título
+        id: named
+        run: |
+          SAFE=$(node -p "(require('./public/active/f2.json').title||'video').normalize('NFD').replace(/[̀-ͯ]/g,'').replace(/[^A-Za-z0-9]+/g,'_').replace(/^_+|_+$/g,'')")
+          cp out/VIDEO_FINAL.mp4 "out/$SAFE.mp4"; cp "${{ steps.ep.outputs.dir }}/miniatura.jpg" out/miniatura.jpg || true
+          echo "file=out/$SAFE.mp4" >> $GITHUB_OUTPUT
+          echo "title=$(node -p "require('./public/active/f2.json').title")" >> $GITHUB_OUTPUT
+
+      - name: 4) Subir como artifact
+        continue-on-error: true
+        uses: actions/upload-artifact@v4
+        with:
+          name: video-${{ github.run_number }}
+          path: |
+            ${{ steps.named.outputs.file }}
+            out/miniatura.jpg
+          retention-days: 90
+
+      - name: 5) Release permanente
+        uses: softprops/action-gh-release@v2
+        with:
+          tag_name: video-f2-${{ github.run_number }}
+          name: "🎬 ${{ steps.named.outputs.title }}"
+          body: "Vídeo del formato nuevo (dic-2026). Descarga el MP4 y la miniatura abajo."
+          files: |
+            ${{ steps.named.outputs.file }}
+            out/miniatura.jpg

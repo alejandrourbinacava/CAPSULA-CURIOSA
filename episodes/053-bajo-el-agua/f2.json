@@ -1,0 +1,810 @@
+{
+  "titulo": "Qué le pasa a tu cuerpo cada minuto bajo el agua",
+  "mini": {
+    "negro": "BAJO EL AGUA",
+    "rojo": "MINUTO A MINUTO"
+  },
+  "puntos": [
+    {
+      "etiqueta": "10 segundos",
+      "titulo_rojo": "10 SEGUNDOS",
+      "titulo_negro": "BAJO EL AGUA",
+      "circulo": "the man wearing swim goggles putting his face into calm pool water, small bubbles, a stopwatch on the pool edge",
+      "escenas": [
+        {
+          "s": "Diez segundos. Has cogido",
+          "img": "the man in a swimming pool wearing swim goggles, taking a deep breath and putting his face into the water",
+          "frase": "La cara bajo el agua",
+          "rojo": false
+        },
+        {
+          "s": "En tu cara hay",
+          "img": "the man touching his cheek and nose, a glowing yellow nerve line drawn across his face",
+          "obj": "a cartoon brain with a small lightning bolt",
+          "frase": "El nervio trigémino",
+          "rojo": false
+        },
+        {
+          "s": "Cuando nota agua, sobre",
+          "img": "the man splashing cold water on his face from a blue basin with ice cubes floating in it",
+          "frase": "Reflejo de inmersión",
+          "rojo": true,
+          "obj": "a cute cartoon brain pressing a big round button with a wave symbol"
+        },
+        {
+          "s": "Es una respuesta automática",
+          "img": "the man swimming underwater with goggles beside a friendly seal and a dolphin",
+          "obj": "a small friendly whale",
+          "frase": "Como focas y ballenas",
+          "rojo": false
+        },
+        {
+          "s": "Frenar tu corazón.",
+          "img": "the man holding a big cartoon heart with a speedometer dial pointing to slow",
+          "obj": "a heartbeat line getting slower",
+          "frase": "Tu corazón frena",
+          "rojo": true
+        },
+        {
+          "s": "Este reflejo se describió",
+          "img": "the man reading an old leather book with a quill pen and an antique scroll on a desk",
+          "frase": "Conocido desde 1786",
+          "rojo": false
+        },
+        {
+          "s": "Tiene un objetivo muy",
+          "img": "the man putting a blue oxygen bubble into a piggy bank",
+          "obj": "big cartoon lungs full of air",
+          "frase": "Objetivo: ahorrar oxígeno",
+          "rojo": true
+        },
+        {
+          "s": "Esa es toda tu",
+          "img": "the man in the pool pointing at three small jars: lungs, a blood drop and a muscle",
+          "frase": "Tu única reserva",
+          "rojo": false
+        },
+        {
+          "s": "Así que tu cuerpo",
+          "img": "the man on a hiking trail pouring water from a canteen into tiny cups",
+          "frase": "Racionar la reserva",
+          "rojo": false
+        },
+        {
+          "s": "Basta con mojar la",
+          "img": "the man lying on a lab bed with his face in a bowl of cold water, a heart monitor beside him",
+          "obj": "a scientist clipboard",
+          "frase": "Basta con mojar la cara",
+          "rojo": true
+        },
+        {
+          "s": "Para ti, esto significa",
+          "img": "the man underwater with goggles giving a thumbs up next to a small yellow submarine",
+          "frase": "Modo submarino de serie",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "30 segundos",
+      "titulo_rojo": "30 SEGUNDOS",
+      "titulo_negro": "SUBE EL CO2",
+      "circulo": "the man underwater with goggles, cheeks puffed, one hand on his chest, grey bubbles labeled CO2 rising around him",
+      "escenas": [
+        {
+          "s": "Treinta segundos. Empiezas a",
+          "img": "the man underwater with goggles, cheeks puffed, one hand on his chest",
+          "frase": "Primeras ganas de respirar",
+          "rojo": false
+        },
+        {
+          "s": "Y aquí viene la",
+          "img": "the man underwater shrugging next to a big oxygen gauge that still reads full",
+          "obj": "a fuel gauge pointing to full",
+          "frase": "No te falta oxígeno",
+          "rojo": true
+        },
+        {
+          "s": "Lo que está subiendo",
+          "img": "the man underwater watching grey CO2 bubbles pile up around him",
+          "frase": "Sube el dióxido de carbono",
+          "rojo": true,
+          "obj": "a cute cartoon cell with a tiny chimney puffing grey smoke"
+        },
+        {
+          "s": "Normalmente lo expulsas cada",
+          "img": "the man sitting on the pool edge breathing out a big cloud of air",
+          "obj": "a closed door with a lock",
+          "frase": "Solo sale al soltar aire",
+          "rojo": false
+        },
+        {
+          "s": "Así que se va",
+          "img": "OBJ: a blood vessel tube slowly filling with grey bubbles, a lemon next to it",
+          "frase": "Sangre algo más ácida",
+          "rojo": false
+        },
+        {
+          "s": "En la base de",
+          "img": "the man pointing at the back of his head where a small sensor glows on the brainstem",
+          "frase": "Sensores que gritan: ¡respira!",
+          "rojo": false,
+          "obj": "a ringing alarm bell"
+        },
+        {
+          "s": "Tu cuerpo, de hecho,",
+          "img": "the man holding a balance scale with a tiny cloud of air on one side and a big grey bubble on the other",
+          "frase": "Hasta 160 veces más",
+          "rojo": false
+        },
+        {
+          "s": "Y hay un dato",
+          "img": "OBJ: a cartoon brain sending a constant stream of small arrows toward a pair of lungs",
+          "frase": "La orden nunca se apaga",
+          "rojo": true
+        },
+        {
+          "s": "Tú no apagas la",
+          "img": "the man pressing his back against a wooden door that bulges as if pushed from the other side",
+          "frase": "Solo la frenas",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué significa para ti? Que las",
+          "img": "the man pointing at a round gauge with a grey bubble on its dial",
+          "obj": "a crossed-out blue oxygen bubble",
+          "frase": "Mide CO2, no oxígeno",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "1 minuto",
+      "titulo_rojo": "1 MINUTO",
+      "titulo_negro": "EL PULSO BAJA",
+      "circulo": "the man underwater with goggles next to a big cartoon heart beating slowly, a heartbeat line going down",
+      "escenas": [
+        {
+          "s": "Un minuto. Para mucha",
+          "img": "the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute",
+          "frase": "Entre 30 y 90 segundos",
+          "rojo": true,
+          "obj": "a small map of Australia with a pin"
+        },
+        {
+          "s": "Depende de cuánto aire",
+          "img": "the man sitting calmly at the pool edge with eyes closed, relaxed, taking a slow breath",
+          "frase": "Influye la calma",
+          "rojo": false
+        },
+        {
+          "s": "Tu corazón ya late",
+          "img": "the man underwater with goggles beside a big cartoon heart beating slowly",
+          "obj": "a heart rate monitor screen",
+          "frase": "Late más despacio",
+          "rojo": false
+        },
+        {
+          "s": "En algunos estudios con",
+          "img": "OBJ: a heart rate chart with a line dropping about one third",
+          "frase": "Hasta un tercio menos",
+          "rojo": true
+        },
+        {
+          "s": "Y a la vez",
+          "img": "the man looking at his hands while thin blood vessels narrow like garden hoses being squeezed",
+          "frase": "Los vasos se estrechan",
+          "rojo": false
+        },
+        {
+          "s": "Es la vasoconstricción periférica.",
+          "img": "OBJ: a simple body outline with red arrows moving blood from arms and legs toward the heart and brain",
+          "frase": "Vasoconstricción periférica",
+          "rojo": true
+        },
+        {
+          "s": "Tus brazos y tus",
+          "img": "the man underwater with relaxed arms and legs, a glowing brain icon over his head",
+          "frase": "Primero, el cerebro",
+          "rojo": false
+        },
+        {
+          "s": "Imagina una ciudad que",
+          "img": "OBJ: a small city at night with the outer street lights off and a hospital fully lit",
+          "frase": "Apagar las afueras",
+          "rojo": false
+        },
+        {
+          "s": "Eso es lo que",
+          "img": "the man with a blood pressure cuff on his arm, the gauge rising a little",
+          "frase": "Sube un poco la tensión",
+          "rojo": false
+        },
+        {
+          "s": "Y el corazón, al",
+          "img": "the man holding a small engine with a low fuel use dial",
+          "obj": "a sleepy slow cartoon heart",
+          "frase": "Menos gasto, más ahorro",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué significa para ti? Que si",
+          "img": "the man sitting on a beach with swim goggles on his forehead, looking at his cold fingers with small snowflakes around them",
+          "frase": "Dedos fríos, sangre al centro",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "90 segundos",
+      "titulo_rojo": "90 SEGUNDOS",
+      "titulo_negro": "EL DIAFRAGMA",
+      "circulo": "the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach",
+      "escenas": [
+        {
+          "s": "Noventa segundos. Ahora sí",
+          "img": "the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach",
+          "frase": "Tirones en la barriga",
+          "rojo": false
+        },
+        {
+          "s": "Son contracciones de tu",
+          "img": "OBJ: a cartoon dome-shaped diaphragm muscle under a pair of lungs, bouncing",
+          "frase": "Contracciones del diafragma",
+          "rojo": true
+        },
+        {
+          "s": "Los fisiólogos llaman a",
+          "img": "the man underwater with goggles next to a road sign with an exclamation mark",
+          "frase": "El punto de ruptura",
+          "rojo": false
+        },
+        {
+          "s": "En un estudio publicado",
+          "img": "the man lying on a lab bed with his face in a bowl of cold water while a laptop shows graphs",
+          "obj": "a stopwatch",
+          "frase": "Voluntarios sin experiencia",
+          "rojo": false
+        },
+        {
+          "s": "De media, esas contracciones",
+          "img": "OBJ: two stopwatches, one at one and a half minutes and one just under two minutes",
+          "frase": "Hacia el minuto y medio",
+          "rojo": true
+        },
+        {
+          "s": "¿Por qué aparecen? Porque",
+          "img": "the man underwater while grey bubbles grow bigger around him and a brain icon sends arrows",
+          "frase": "El CO2 empuja fuerte",
+          "rojo": false
+        },
+        {
+          "s": "Algunos investigadores creen que",
+          "img": "the man looking through a magnifying glass at a drawing of a diaphragm",
+          "obj": "a big question mark",
+          "frase": "Aún se investiga",
+          "rojo": false
+        },
+        {
+          "s": "Pero aquí está lo",
+          "img": "the man reading a science journal at the pool edge, a lightbulb above his head",
+          "frase": "Un freno automático",
+          "rojo": false
+        },
+        {
+          "s": "Hay un mecanismo involuntario",
+          "img": "the man coming up out of the pool water and taking a big breath, a protective shield icon over his chest",
+          "frase": "Te obliga a respirar",
+          "rojo": true
+        },
+        {
+          "s": "Tu cuerpo tiene un",
+          "img": "the man standing at the pool edge holding a shield with a check mark",
+          "frase": "Un seguro que se engaña",
+          "rojo": false,
+          "obj": "a yellow warning triangle"
+        },
+        {
+          "s": "Para ti, esto significa",
+          "img": "the man sitting on the pool edge with a towel, breathing calmly, a small alarm bell beside him",
+          "obj": "a green check mark",
+          "frase": "Hazle caso a la alarma",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "2 minutos",
+      "titulo_rojo": "2 MINUTOS",
+      "titulo_negro": "EL BAZO",
+      "circulo": "the man in a pool holding a cartoon spleen that squeezes out red blood cells like a sponge",
+      "escenas": [
+        {
+          "s": "Dos minutos. A partir",
+          "img": "the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge",
+          "obj": "a safety buoy",
+          "frase": "Solo apneístas entrenados",
+          "rojo": true
+        },
+        {
+          "s": "Y en su cuerpo",
+          "img": "the man surprised, pointing at his left side where a small cartoon spleen appears",
+          "frase": "El bazo se encoge",
+          "rojo": true
+        },
+        {
+          "s": "El bazo es un",
+          "img": "OBJ: a cartoon spleen the size of a fist next to a few ribs",
+          "frase": "Del tamaño de un puño",
+          "rojo": false
+        },
+        {
+          "s": "Entre otras cosas, guarda",
+          "img": "the man opening a small cupboard full of red blood cells",
+          "frase": "Reserva de glóbulos rojos",
+          "rojo": false
+        },
+        {
+          "s": "Durante una apnea, como",
+          "img": "OBJ: a cartoon spleen squeezing red blood cells into a blood vessel like a sponge",
+          "frase": "Exprime la reserva",
+          "rojo": false,
+          "obj": "a small spare oxygen bottle"
+        },
+        {
+          "s": "En un estudio clásico,",
+          "img": "the man lying with his face in a basin of cold water next to a test tube of blood",
+          "obj": "a bar chart going up a little",
+          "frase": "Hemoglobina: +3 %",
+          "rojo": true
+        },
+        {
+          "s": "En cambio, en voluntarios",
+          "img": "OBJ: a dashed spleen outline with a red cross",
+          "frase": "Sin bazo, no ocurre",
+          "rojo": false
+        },
+        {
+          "s": "Ahora, el dato que",
+          "img": "the man in a small wooden boat on a turquoise sea near stilt houses, holding a fishing net",
+          "frase": "Los nómadas del mar",
+          "rojo": false
+        },
+        {
+          "s": "Un estudio publicado en",
+          "img": "OBJ: two cartoon spleens side by side, one much bigger than the other",
+          "frase": "Bazo un 50 % mayor",
+          "rojo": true
+        },
+        {
+          "s": "Y detectó una variante",
+          "img": "the man holding up a colorful DNA double helix",
+          "frase": "Una huella genética",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué significa para ti? Que tienes",
+          "img": "the man patting his left side next to a small fuel tank icon",
+          "obj": "a small fuel tank",
+          "frase": "Un depósito pequeño",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "3 minutos",
+      "titulo_rojo": "3 MINUTOS",
+      "titulo_negro": "MENOS OXÍGENO",
+      "circulo": "the man sitting at the pool edge with goggles looking at a pulse oximeter on his finger, a falling arrow next to it",
+      "escenas": [
+        {
+          "s": "Tres minutos. Ahora sí,",
+          "img": "the man floating calmly face down in a pool while a big oxygen gauge beside him drops",
+          "frase": "Hipoxemia: baja el oxígeno",
+          "rojo": true,
+          "obj": "a red blood drop with only a few blue bubbles"
+        },
+        {
+          "s": "Con un pulsioxímetro, ese",
+          "img": "the man sitting at the pool edge looking at a pulse oximeter clipped to his finger",
+          "obj": "a small screen showing 98",
+          "frase": "Normal: de 95 a 100",
+          "rojo": false
+        },
+        {
+          "s": "Y aquí está la",
+          "img": "the man scratching his head between a blue O2 bubble and a grey CO2 bubble",
+          "frase": "¿Por qué vigila el CO2?",
+          "rojo": false
+        },
+        {
+          "s": "Tu cuerpo también tiene",
+          "img": "the man touching the side of his neck where a small sensor glows",
+          "frase": "Sensores en el cuello",
+          "rojo": false
+        },
+        {
+          "s": "En la vida normal,",
+          "img": "OBJ: two alarm clocks, a grey one ringing early and a blue one still silent",
+          "frase": "El CO2 avisa antes",
+          "rojo": true
+        },
+        {
+          "s": "El problema aparece cuando",
+          "img": "the man at the pool edge breathing very fast with a big red X over the scene",
+          "obj": "a yellow warning triangle",
+          "frase": "Hiperventilar: peligro",
+          "rojo": true
+        },
+        {
+          "s": "Hiperventilar baja el dióxido",
+          "img": "OBJ: an alarm clock with its bell muffled under a pillow",
+          "frase": "Alarma tarde, oxígeno igual",
+          "rojo": false,
+          "obj": "a glass of water already full"
+        },
+        {
+          "s": "Resultado: el oxígeno se",
+          "img": "OBJ: an empty oxygen gauge with a warning sign and a lifebuoy",
+          "frase": "Blackout: desmayo sin aviso",
+          "rojo": true
+        },
+        {
+          "s": "En un estudio de",
+          "img": "the man at a desk looking at a chart where one line ends lower than the other",
+          "frase": "Más tiempo, menos oxígeno",
+          "rojo": false
+        },
+        {
+          "s": "En el estado de",
+          "img": "the man reading a report beside a pool with an empty lifeguard chair",
+          "obj": "a lifebuoy",
+          "frase": "Ocurrió en piscinas",
+          "rojo": false
+        },
+        {
+          "s": "Por eso, escucha bien:",
+          "img": "the man at the pool edge raising one hand in a stop gesture, a crossed-out fast-breathing icon beside him",
+          "frase": "Nunca hiperventiles",
+          "rojo": true
+        },
+        {
+          "s": "Nunca practiques apnea solo,",
+          "img": "the man at the pool edge next to a buddy, both giving the OK hand sign",
+          "obj": "a whistle",
+          "frase": "Nunca practiques apnea solo",
+          "rojo": true
+        },
+        {
+          "s": "Y si te interesa",
+          "img": "the man in a freediving class in a pool with an instructor holding a clipboard",
+          "frase": "Con formación y supervisión",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "4 minutos",
+      "titulo_rojo": "4 MINUTOS",
+      "titulo_negro": "EL CEREBRO",
+      "circulo": "the man underwater with goggles, a big glowing cartoon brain above his head receiving blue oxygen bubbles",
+      "escenas": [
+        {
+          "s": "Cuatro minutos. Toda la",
+          "img": "the man underwater with goggles, a big glowing cartoon brain above his head",
+          "frase": "Todo apunta al cerebro",
+          "rojo": true
+        },
+        {
+          "s": "Pesa más o menos",
+          "img": "the man holding a balance scale with a small brain on one side and a big pile of blue oxygen bubbles on the other",
+          "frase": "20 % del oxígeno",
+          "rojo": true
+        },
+        {
+          "s": "Es el órgano más",
+          "img": "OBJ: a cartoon brain plugged into a power cable, with an empty battery next to it",
+          "frase": "Sin reservas propias",
+          "rojo": false
+        },
+        {
+          "s": "Una revisión científica sobre el",
+          "img": "the man reading a science journal with a heart and a brain drawn on the cover",
+          "obj": "a protective shield",
+          "frase": "Proteger cerebro y corazón",
+          "rojo": false
+        },
+        {
+          "s": "El corazón más lento,",
+          "img": "OBJ: a heart, a spleen and two limbs with arrows all pointing to a central brain",
+          "frase": "Todo suma para el cerebro",
+          "rojo": false
+        },
+        {
+          "s": "En un estudio con",
+          "img": "the man floating calmly face down in a pool with a pulse oximeter on his finger",
+          "obj": "a small screen showing 75",
+          "frase": "Saturación: 75 %",
+          "rojo": true
+        },
+        {
+          "s": "Ojo con esto: la",
+          "img": "OBJ: a blood vessel with red cells still flowing and carrying small blue oxygen bubbles",
+          "frase": "La sangre sigue circulando",
+          "rojo": false
+        },
+        {
+          "s": "Pero las células del",
+          "img": "the man reading a big medical book open on a brain diagram",
+          "frase": "Neuronas muy sensibles",
+          "rojo": false
+        },
+        {
+          "s": "Y cuando el oxígeno",
+          "img": "OBJ: a cartoon brain with a light switch turning off and a warning sign",
+          "frase": "Se pierde la consciencia",
+          "rojo": true
+        },
+        {
+          "s": "Por eso, en las",
+          "img": "the man floating face down in a competition pool while a safety diver beside him watches closely with one hand ready",
+          "obj": "a judge with a clipboard",
+          "frase": "Siempre alguien vigilando",
+          "rojo": true
+        },
+        {
+          "s": "¿Qué significa para ti? Que tu",
+          "img": "the man pointing at his head with a small crown above a brain icon",
+          "frase": "Tu cerebro manda",
+          "rojo": false
+        }
+      ]
+    },
+    {
+      "etiqueta": "5 minutos",
+      "titulo_rojo": "5 MINUTOS",
+      "titulo_negro": "APNEÍSTAS",
+      "circulo": "the man floating calmly face down in a pool with goggles while a safety diver next to him gives the OK hand sign",
+      "escenas": [
+        {
+          "s": "Cinco minutos. Para la",
+          "img": "the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch",
+          "frase": "Solo con entrenamiento",
+          "rojo": true
+        },
+        {
+          "s": "¿Qué tiene su cuerpo",
+          "img": "the man meditating calmly underwater while grey bubbles float around him",
+          "frase": "Tolera mejor el CO2",
+          "rojo": false
+        },
+        {
+          "s": "Segundo, su reflejo de",
+          "img": "OBJ: a heart rate chart with a line dropping in two steps",
+          "frase": "El pulso, en dos fases",
+          "rojo": true,
+          "obj": "a tablet comparing two heart rate charts"
+        },
+        {
+          "s": "Tercero, sus pulmones.",
+          "img": "the man stretching his chest while big cartoon lungs inflate like balloons",
+          "obj": "a measuring tape",
+          "frase": "Pulmones con más aire",
+          "rojo": false
+        },
+        {
+          "s": "Moverse gasta oxígeno, y",
+          "img": "the man floating face down totally relaxed in a pool, a small green leaf icon beside him",
+          "frase": "Quieto y relajado",
+          "rojo": false
+        },
+        {
+          "s": "Una revisión publicada en",
+          "img": "the man reading a scientific journal with a warning icon on the cover",
+          "frase": "Un dato muy serio",
+          "rojo": true
+        },
+        {
+          "s": "No en los campeones",
+          "img": "the man at a competition pool with a judge holding a white card and a safety diver in the water",
+          "obj": "a white card",
+          "frase": "Jueces y seguridad",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué significa para ti? Que estos",
+          "img": "the man training in a pool with a buddy, a calendar full of check marks at the edge",
+          "frase": "Años de entrenamiento",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "10 minutos",
+      "titulo_rojo": "10 MINUTOS",
+      "titulo_negro": "RÉCORDS",
+      "circulo": "the man in a pool holding a gold medal and a stopwatch, a friendly whale swimming behind him",
+      "escenas": [
+        {
+          "s": "Diez minutos. Aquí entramos",
+          "img": "the man standing on a podium beside a pool holding a trophy",
+          "frase": "Récord: 11 min 35 s",
+          "rojo": true,
+          "obj": "a giant stopwatch"
+        },
+        {
+          "s": "Lo logró el francés",
+          "img": "the man holding a French flag and a German flag beside a stopwatch",
+          "obj": "a silver medal",
+          "frase": "Femenino: 9 min 22 s",
+          "rojo": false
+        },
+        {
+          "s": "Son personas que llevan",
+          "img": "the man standing at a dashed line drawn on the floor with a limit sign",
+          "frase": "Cerca del límite humano",
+          "rojo": false
+        },
+        {
+          "s": "¿Y cómo lo hacen?",
+          "img": "the man floating calmly surrounded by a lungs icon, a slow heart icon and a green leaf icon",
+          "frase": "Todo llevado al extremo",
+          "rojo": false
+        },
+        {
+          "s": "Ahora compáralo con los",
+          "img": "the man swimming with goggles next to a big friendly beaked whale",
+          "obj": "a clock",
+          "frase": "Una ballena: 222 minutos",
+          "rojo": true
+        },
+        {
+          "s": "Más de tres horas",
+          "img": "OBJ: a cartoon whale next to a big clock showing more than three and a half hours",
+          "frase": "Más de tres horas",
+          "rojo": false
+        },
+        {
+          "s": "¿Qué significa para ti? Que el",
+          "img": "the man swimming between a whale and a seal, all three with the same small heart icon",
+          "frase": "El mismo reflejo",
+          "rojo": false
+        },
+        {
+          "s": "Lo que cambia es",
+          "img": "the man standing at the edge of a big old map pointing at its border",
+          "obj": "a compass",
+          "frase": "El borde del mapa",
+          "rojo": true
+        }
+      ]
+    },
+    {
+      "etiqueta": "29 minutos",
+      "titulo_rojo": "29 MINUTOS",
+      "titulo_negro": "CON OXÍGENO",
+      "circulo": "the man in a pool next to a green oxygen tank with a mask and a giant stopwatch",
+      "escenas": [
+        {
+          "s": "Veintinueve minutos. Este es",
+          "img": "the man in a pool next to a giant stopwatch",
+          "frase": "Récord: 29 minutos",
+          "rojo": true
+        },
+        {
+          "s": "Lo consiguió el croata",
+          "img": "OBJ: a small coastal town by the sea with a trophy in front",
+          "frase": "Croacia, junio de 2025",
+          "rojo": false
+        },
+        {
+          "s": "Superó en casi cinco",
+          "img": "the man looking at two stopwatches side by side, one with a longer bar",
+          "frase": "Casi cinco minutos más",
+          "rojo": false
+        },
+        {
+          "s": "Pero hay un detalle",
+          "img": "the man at the pool edge breathing from a mask connected to a green oxygen tank",
+          "frase": "Antes, oxígeno puro",
+          "rojo": true
+        },
+        {
+          "s": "El aire normal tiene",
+          "img": "OBJ: two pairs of lungs side by side, one with few blue dots and one packed full of blue dots",
+          "frase": "Mucha más reserva",
+          "rojo": false
+        },
+        {
+          "s": "Por eso este récord",
+          "img": "the man holding two different trophies, one with a small oxygen tank icon",
+          "obj": "a green oxygen tank",
+          "frase": "Otra categoría distinta",
+          "rojo": false
+        },
+        {
+          "s": "¿Y el dióxido de",
+          "img": "the man underwater with goggles while grey bubbles slowly build up around him",
+          "frase": "El CO2 sigue subiendo",
+          "rojo": true
+        },
+        {
+          "s": "Así que, en un",
+          "img": "OBJ: a cartoon diaphragm muscle with small zigzag twitch lines next to a grey bubble with an alarm bell",
+          "frase": "El rival: el CO2",
+          "rojo": false
+        },
+        {
+          "s": "Maričić contó que, pasados",
+          "img": "the man floating calmly in a pool with a small smile, a clock beside him",
+          "frase": "Después, más fácil",
+          "rojo": false
+        },
+        {
+          "s": "Lo hizo en una",
+          "img": "the man floating face down in a pool while judges with clipboards and a safety diver watch",
+          "obj": "a judge clipboard",
+          "frase": "Rodeado de jueces",
+          "rojo": false
+        },
+        {
+          "s": "Y aun así no",
+          "img": "the man looking at a green oxygen tank with a yellow warning sign on it",
+          "frase": "También tiene riesgos",
+          "rojo": true
+        },
+        {
+          "s": "¿Qué significa para ti? Que este",
+          "img": "the man applauding in front of a trophy inside a glass display case",
+          "frase": "Admirar, no imitar",
+          "rojo": true
+        }
+      ]
+    }
+  ],
+  "cierre": [
+    {
+      "s": "Y ahora, lo más",
+      "img": "the man standing at the pool edge holding a lifebuoy, looking at the viewer",
+      "frase": "Lo más importante",
+      "rojo": true
+    },
+    {
+      "s": "La Organización Mundial de",
+      "img": "OBJ: a world globe with a lifebuoy around it",
+      "frase": "Prevenir el ahogamiento",
+      "rojo": false
+    },
+    {
+      "s": "Así que quédate con",
+      "img": "the man at the pool edge next to a buddy, both giving the OK hand sign",
+      "frase": "Nunca practiques apnea solo",
+      "rojo": true
+    },
+    {
+      "s": "Nunca hiperventiles antes de",
+      "img": "the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon",
+      "frase": "Nunca hiperventiles",
+      "rojo": true
+    },
+    {
+      "s": "Y si te atrae",
+      "img": "the man in a pool class with an instructor holding a clipboard",
+      "obj": "a certificate",
+      "frase": "Con instructores titulados",
+      "rojo": false
+    },
+    {
+      "s": "Si tienes algún problema",
+      "img": "the man talking with a friendly doctor who holds a stethoscope",
+      "frase": "Si dudas, al médico",
+      "rojo": false
+    },
+    {
+      "s": "Si te ha gustado,",
+      "img": "the man waving at the viewer next to a cozy bed with a moon and stars",
+      "frase": "Próximo: cada noche",
+      "rojo": false
+    }
+  ]
+}
