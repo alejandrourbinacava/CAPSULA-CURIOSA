@@ -323,7 +323,7 @@
         },
         {
           "s": "Se considera que ha",
-          "img": "OBJ: a wall calendar where twelve months are gently crossed off with check marks",
+          "img": "OBJ: a wall calendar page with a simple grid of twelve blank squares, every square with a big green check mark, compact square composition, absolutely no words",
           "frase": "12 meses sin regla",
           "rojo": false,
           "obj": "a simple friendly medical icon of the female reproductive organs with a few small hormone drops fading away"
@@ -437,7 +437,7 @@
         },
         {
           "s": "Con el tiempo esa",
-          "img": "OBJ: four friendly icons in a row: a heart, a brain, an eye and a kidney",
+          "img": "OBJ: four friendly cartoon icons arranged in a 2 by 2 square: a red heart, a pink brain, a blue eye and a kidney, compact square composition",
           "frase": "Corazón, cerebro, riñones",
           "rojo": false
         },
@@ -517,7 +517,7 @@
         },
         {
           "s": "Y el tiempo que",
-          "img": "OBJ: a simple sleep chart with gentle waves, the deepest wave shorter",
+          "img": "OBJ: a small sleeping moon above a simple chart with three gentle blue waves, the last wave clearly shallower, compact square composition",
           "frase": "Menos sueño profundo",
           "rojo": false
         },
@@ -581,7 +581,7 @@
         },
         {
           "s": "El problema es que",
-          "img": "OBJ: a row of tiny cartoon hair cells like a little lawn, with a few gaps",
+          "img": "OBJ: a big cartoon inner ear spiral (cochlea) covered in tiny hair cells like a little lawn, with a few bare gaps, compact square composition",
           "frase": "No se regeneran",
           "rojo": true
         },
@@ -805,7 +805,7 @@
   "cierre": [
     {
       "s": "Recuerda que todo esto",
-      "img": "OBJ: a row of different friendly people of many ages and body types, all smiling",
+      "img": "OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition",
       "frase": "Cada cuerpo es distinto",
       "rojo": false
     },
