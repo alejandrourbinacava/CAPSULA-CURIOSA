@@ -10,7 +10,7 @@ const { fontFamily: MONT } = loadMont("normal", { weights: ["900"] });
 const { fontFamily: HAND } = loadFredoka("normal", { weights: ["600"] });
 const RED = "#EE2B37", INK = "#111111", FPS = 30;
 const V = 2.8; // la voz empieza tras la cuadrícula
-export const F2_DURATION = 30.6;
+export const F2_DURATION = 26.6;
 const f = (s: number) => Math.round(s * FPS);
 
 // aparición con rebote y salida con fundido
@@ -72,43 +72,49 @@ const Sfx: React.FC<{ at: number[]; src: string; vol: number }> = ({ at, src, vo
 
 export const Formato2Prueba: React.FC = () => {
   const frame = useCurrentFrame();
-  const P1 = [V, 25.0], P2 = [26.4, F2_DURATION];
-  const push = interpolate(frame, [f(P1[0]), f(P1[1])], [1, 1.04], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
-  const pops = [V + 1.8, V + 6.3, V + 9.4, V + 12.8, V + 17.0, P2[0] + 0.2];
+  const T = (t: number) => V + t;            // tiempos de la voz (words.json) → tiempo del vídeo
+  const E1 = T(18.4), P2 = T(19.6), END = F2_DURATION;
+  const push = interpolate(frame, [f(V), f(E1)], [1, 1.035], { extrapolateLeft: "clamp", extrapolateRight: "clamp" });
+  const cuts = [T(0), T(2.98), T(5.05), T(7.8), T(10.45), T(14.05)];
+  const SC = { y: 240, h: 790 };              // escena: persona + objetos, ~73 % del alto
   return <AbsoluteFill style={{ background: "#ffffff" }}>
     <Sequence from={f(V)}><Audio src={staticFile("f2/voz.mp3")} /></Sequence>
     <Audio src={staticFile("music/eternal-hope.mp3")} volume={0.07} />
-    <Sfx at={[1.95, 24.95, 25.8]} src="voz/whoosh.wav" vol={0.35} />
-    <Sfx at={pops} src="voz/pop.wav" vol={0.3} />
+    <Sfx at={[1.95, E1 - 0.05, P2 - 0.6]} src="voz/whoosh.wav" vol={0.35} />
+    <Sfx at={[...cuts.slice(1), P2 + 0.1]} src="voz/pop.wav" vol={0.3} />
 
-    <Grid src="f2/grid.png" tin={0} tout={2.8} cx={199} cy={362} />
+    <Grid src="f2/grid.png" tin={0} tout={V} cx={199} cy={362} />
     {/* ===== Punto 1 · 4 horas ===== */}
     <AbsoluteFill style={{ transform: `scale(${push})`, transformOrigin: "50% 60%" }}>
-      <Pic src="f2/p1.png" tin={V} tout={V + 12.6} x={90} y={250} h={790} />
-      <Pic src="f2/p2.png" tin={V + 12.6} tout={P1[1]} x={70} y={250} h={790} />
-      {/* A: cambio de modo */}
-      <Pic src="f2/o1.png" tin={V + 1.8} tout={V + 6.1} x={880} y={380} w={760} float />
-      <Phrase text="Por dentro, cambia de modo" tin={V + 1.8} tout={V + 6.1} cx={1260} y={860} size={70} w={900} />
-      {/* B: estómago y azúcar */}
-      <Pic src="f2/o2.png" tin={V + 6.3} tout={V + 12.6} x={700} y={300} h={520} float />
-      <Phrase text="Estómago casi vacío" tin={V + 6.3} tout={V + 12.6} cx={880} y={850} />
-      <Pic src="f2/o3.png" tin={V + 9.4} tout={V + 12.6} x={1180} y={430} w={640} />
-      <Phrase text="El azúcar en sangre baja" tin={V + 9.4} tout={V + 12.6} cx={1500} y={850} color={RED} />
-      {/* C: hígado y glucógeno */}
-      <Pic src="f2/o4.png" tin={V + 12.8} tout={P1[1]} x={600} y={300} w={680} />
-      <Phrase text="Tu hígado abre su despensa" tin={V + 12.8} tout={P1[1]} cx={930} y={860} />
-      <Arrow tin={V + 16.6} tout={P1[1]} x1={1250} y1={420} x2={1430} y2={470} />
-      <Pic src="f2/o5.png" tin={V + 17.0} tout={P1[1]} x={1440} y={320} h={500} />
-      <Phrase text="Glucógeno: reserva de azúcar" tin={V + 17.0} tout={P1[1]} cx={1610} y={830} color={RED} w={480} size={58} />
-    </AbsoluteFill>
-    <Title red="4 HORAS" black="SIN COMER" tin={V} tout={P1[1]} />
-    <Corner src="f2/icon01.png" tin={V} tout={P1[1]} />
+      <Pic src="f2/s1.png" tin={cuts[0]} tout={cuts[1]} x={130} y={SC.y} h={SC.h} />
+      <Phrase text="Aún no lo notas" tin={T(1.46)} tout={cuts[1]} cx={1420} y={480} size={86} w={760} />
 
-    <Grid src="f2/grid_hi2.png" tin={P1[1]} tout={P2[0]} cx={579} cy={362} />
+      <Pic src="f2/s2.png" tin={cuts[1]} tout={cuts[2]} x={110} y={SC.y} h={SC.h} />
+      <Phrase text="Por dentro, cambia de modo" tin={cuts[1]} tout={cuts[2]} cx={1430} y={460} size={86} w={760} />
+
+      <Pic src="f2/s3.png" tin={cuts[2]} tout={cuts[3]} x={150} y={SC.y} h={SC.h} />
+      <Pic src="f2/o2.png" tin={cuts[2] + 0.4} tout={cuts[3]} x={560} y={330} h={560} float />
+      <Phrase text="Estómago casi vacío" tin={cuts[2]} tout={cuts[3]} cx={1460} y={500} size={86} w={720} />
+
+      <Pic src="f2/s4.png" tin={cuts[3]} tout={cuts[4]} x={150} y={SC.y} h={SC.h} />
+      <Pic src="f2/o3.png" tin={cuts[3] + 0.3} tout={cuts[4]} x={560} y={470} w={560} />
+      <Phrase text="El azúcar en sangre baja" tin={cuts[3]} tout={cuts[4]} cx={1490} y={470} size={86} w={680} color={RED} />
+
+      <Pic src="f2/s5.png" tin={cuts[4]} tout={cuts[5]} x={90} y={SC.y} h={SC.h} />
+      <Phrase text="Tu hígado abre su despensa" tin={T(12.32)} tout={cuts[5]} cx={1480} y={470} size={86} w={700} />
+
+      <Pic src="f2/s6.png" tin={cuts[5]} tout={E1} x={170} y={SC.y} h={SC.h} />
+      <Pic src="f2/o4.png" tin={cuts[5] + 0.3} tout={E1} x={520} y={360} w={560} />
+      <Phrase text="Glucógeno: reserva de azúcar" tin={T(14.1)} tout={E1} cx={1500} y={470} size={84} w={660} color={RED} />
+    </AbsoluteFill>
+    <Title red="4 HORAS" black="SIN COMER" tin={V} tout={E1} />
+    <Corner src="f2/icon01.png" tin={V} tout={E1} />
+
+    <Grid src="f2/grid_hi2.png" tin={E1} tout={P2} cx={579} cy={362} />
     {/* ===== Punto 2 · 8 horas ===== */}
-    <Title red="8 HORAS" black="SIN COMER" tin={P2[0]} tout={P2[1] + 1} />
-    <Corner src="f2/icon02.png" tin={P2[0]} tout={P2[1] + 1} />
-    <Pic src="f2/p3.png" tin={P2[0]} tout={P2[1] + 1} x={140} y={240} h={800} />
-    <Phrase text="Tu estómago empieza a rugir" tin={P2[0] + 0.3} tout={P2[1] + 1} cx={1220} y={560} size={84} w={1200} />
+    <Title red="8 HORAS" black="SIN COMER" tin={P2} tout={END + 1} />
+    <Corner src="f2/icon02.png" tin={P2} tout={END + 1} />
+    <Pic src="f2/s7.png" tin={P2} tout={END + 1} x={110} y={SC.y} h={SC.h} />
+    <Phrase text="Tu estómago empieza a rugir" tin={T(19.66)} tout={END + 1} cx={1440} y={470} size={86} w={760} />
   </AbsoluteFill>;
 };

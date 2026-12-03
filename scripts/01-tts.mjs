@@ -37,13 +37,16 @@ if (fs.existsSync(audio) && !process.env.FORCE_TTS) {
   console.log("♻️  audio.mp3 ya existe -> se REUTILIZA la voz (0 gasto).");
 } else {
   let url, ok = false;
-  for (let a = 1; a <= 3 && !ok; a++) { try { url = await tts(clean); await dl(url, path.join(dir, "_raw.mp3")); ok = true; } catch (e) { console.log(`reintento ${a}: ${(e.message || "").slice(0, 60)}`); await sleep(5000); } }
+  // Formato dic-2026: voz C = ElevenLabs v4 vía ai33 (TTS_PROVIDER=ai33 salta genaipro, que usa otro modelo)
+  const viaAi33 = (process.env.TTS_PROVIDER || "ai33") === "ai33";
+  for (let a = 1; a <= 3 && !ok && !viaAi33; a++) { try { url = await tts(clean); await dl(url, path.join(dir, "_raw.mp3")); ok = true; } catch (e) { console.log(`reintento ${a}: ${(e.message || "").slice(0, 60)}`); await sleep(5000); } }
   if (!ok && envKey("AI33_API_KEY")) {   // RESPALDO (2026-10-22): genaipro sin saldo → misma voz Tony vía ai33.pro
-    console.log("↪️  genaipro falló → probando ai33.pro (misma voz Tony)");
+    console.log(viaAi33 ? "🎙️  ai33.pro · voz Tony · " + (process.env.TTS_MODEL || "eleven_v4") : "↪️  genaipro falló → probando ai33.pro (misma voz Tony)");
     const AI33 = envKey("AI33_API_KEY"), B2 = "https://api.ai33.pro/v3", H2 = { "xi-api-key": AI33 };
     for (let a = 1; a <= 2 && !ok; a++) {
       try {
-        const fd = new FormData(); fd.append("text", clean); fd.append("voice_id", "elevenlabs_" + VOICE_ID); fd.append("speed", String(SPEED)); fd.append("with_transcript", "false");
+        const fd = new FormData(); fd.append("text", clean); fd.append("voice_id", "elevenlabs_" + VOICE_ID); fd.append("speed", String(+(process.env.TTS_SPEED || 1.08))); fd.append("with_transcript", "false");
+        fd.append("model_id", process.env.TTS_MODEL || "eleven_v4"); fd.append("voice_settings", JSON.stringify({ stability: 0.35, similarity_boost: 0.8, style: 0.4, use_speaker_boost: true }));
         const r = await fetch(`${B2}/text-to-speech`, { method: "POST", headers: H2, body: fd }); const t = await r.text(); if (!r.ok) throw new Error(t);
         const id = pick(JSON.parse(t), ["task_id", "id", "data.task_id", "data.id"]); if (!id) throw new Error(t);
         let u = null;
