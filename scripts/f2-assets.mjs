@@ -2,7 +2,7 @@
 //   · círculos (10): fondo de color apagado a sangre, cuadrados → public/f2lib/<slug>/circle_XX.webp
 //   · escenas (img) y objetos sueltos (obj): fondo blanco → transparente (whitekey) → recorte → public/f2lib/<slug>/<id>.webp
 //   Caché por texto del prompt (no se vuelve a pagar una imagen ya hecha). Paralelo moderado.
-// Uso: node scripts/f2-assets.mjs episodes/<slug> [--solo-circulos]
+// Uso: node scripts/f2-assets.mjs episodes/<slug> [--solo-circulos] [--rehacer s016,circle_01,...]  (rehacer = nueva tirada, sin caché)
 import fs from "node:fs"; import path from "node:path"; import crypto from "node:crypto"; import { execFileSync } from "node:child_process";
 const dir = process.argv[2]; const onlyCircles = process.argv.includes("--solo-circulos");
 const slug = path.basename(dir); const plan = JSON.parse(fs.readFileSync(path.join(dir, "f2.json"), "utf8"));
@@ -53,6 +53,8 @@ if (!onlyCircles) {
       prompt: `${s.obj}. ${STYLE} Isolated on a plain pure white background, no shadow, no text, no letters, no numbers.` });
   });
 }
+const ri = process.argv.indexOf("--rehacer"); const redo = new Set(ri > 0 ? process.argv[ri + 1].split(",") : []);
+for (const j of jobs) if (redo.has(path.basename(j.out, ".webp"))) { fs.rmSync(j.out, { force: true }); j.fresh = true; }
 const todo = jobs.filter(j => !fs.existsSync(j.out));
 console.log(`f2-assets ${slug}: ${jobs.length} imágenes, ${todo.length} por generar (~${todo.reduce((a, j) => a + (j.ref ? 750 : 550), 0)} créditos)`);
 let done = 0, fail = 0; const PAR = +(process.env.F2_PAR || 6);
@@ -60,8 +62,8 @@ await Promise.all(Array.from({ length: PAR }, async () => {
   while (todo.length) {
     const j = todo.shift(); const key = crypto.createHash("md5").update(j.prompt + j.ratio).digest("hex"); const cached = path.join(CACHE, key + ".png");
     try {
-      const png = fs.existsSync(cached) ? fs.readFileSync(cached) : await ai33(j.prompt, j.ratio, j.ref);
-      if (!fs.existsSync(cached)) fs.writeFileSync(cached, png);
+      const png = fs.existsSync(cached) && !j.fresh ? fs.readFileSync(cached) : await ai33(j.prompt, j.ratio, j.ref);
+      fs.writeFileSync(cached, png);
       finish(png, j.out, j.transparent); done++; if (done % 10 === 0) console.log(`  ${done} hechas`);
     } catch (e) { fail++; console.log(`  ✗ ${path.basename(j.out)}: ${e.message}`); }
   }
