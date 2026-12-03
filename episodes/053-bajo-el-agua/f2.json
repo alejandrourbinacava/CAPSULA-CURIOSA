@@ -120,7 +120,7 @@
         },
         {
           "s": "Así que se va",
-          "img": "OBJ: a blood vessel tube slowly filling with grey bubbles, a lemon next to it",
+          "img": "OBJ: a short thick cartoon blood vessel filled with grey bubbles, a lemon next to it, compact square composition",
           "frase": "Sangre algo más ácida",
           "rojo": false
         },
@@ -139,7 +139,7 @@
         },
         {
           "s": "Y hay un dato",
-          "img": "OBJ: a cartoon brain sending a constant stream of small arrows toward a pair of lungs",
+          "img": "OBJ: a cartoon brain above a pair of lungs, a few curved arrows going from the brain down to the lungs, compact square composition",
           "frase": "La orden nunca se apaga",
           "rojo": true
         },
@@ -431,7 +431,7 @@
         },
         {
           "s": "El problema aparece cuando",
-          "img": "the man at the pool edge breathing very fast with a big red X over the scene",
+          "img": "the man at the pool edge breathing very fast with puffed cheeks, next to a big red prohibition sign on a post",
           "obj": "a yellow warning triangle",
           "frase": "Hiperventilar: peligro",
           "rojo": true
@@ -529,7 +529,7 @@
         },
         {
           "s": "Ojo con esto: la",
-          "img": "OBJ: a blood vessel with red cells still flowing and carrying small blue oxygen bubbles",
+          "img": "OBJ: a short thick cartoon blood vessel with red blood cells flowing and small blue oxygen bubbles, compact square composition",
           "frase": "La sangre sigue circulando",
           "rojo": false
         },
@@ -564,7 +564,7 @@
       "etiqueta": "5 minutos",
       "titulo_rojo": "5 MINUTOS",
       "titulo_negro": "APNEÍSTAS",
-      "circulo": "the man floating calmly face down in a pool with goggles while a safety diver next to him gives the OK hand sign",
+      "circulo": "the man with goggles standing upright in chest-deep pool water, smiling and giving the OK hand sign, next to a safety diver who also gives the OK sign",
       "escenas": [
         {
           "s": "Cinco minutos. Para la",
@@ -653,7 +653,7 @@
         },
         {
           "s": "Ahora compáralo con los",
-          "img": "the man swimming with goggles next to a big friendly beaked whale",
+          "img": "the man swimming with goggles right next to a friendly beaked whale, both close together, compact composition",
           "obj": "a clock",
           "frase": "Una ballena: 222 minutos",
           "rojo": true
@@ -693,7 +693,7 @@
         },
         {
           "s": "Lo consiguió el croata",
-          "img": "OBJ: a small coastal town by the sea with a trophy in front",
+          "img": "OBJ: a small coastal town with a harbour and a big golden trophy in front, compact square composition",
           "frase": "Croacia, junio de 2025",
           "rojo": false
         },
