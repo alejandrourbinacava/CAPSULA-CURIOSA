@@ -13,6 +13,7 @@ import { AutoVideo, TOTAL as TOTAL_AUTO } from "./AutoVideo";
 import { AutoThumb } from "./AutoThumb";
 import { makeSceneVideo } from "./scenes/SceneVideo";
 import testScenes from "../public/active/scenes.json";
+import { Formato2Prueba, F2_DURATION } from "./Formato2Prueba";
 import { makeShortClip, SHORT_TAIL, type ShortProps } from "./ShortClip";
 
 const SceneTest = makeSceneVideo(testScenes as any);
@@ -21,6 +22,7 @@ const ShortTest = makeShortClip(SceneTest);
 export const RemotionRoot: React.FC = () => {
   return (
     <>
+      <Composition id="Formato2Prueba" component={Formato2Prueba} durationInFrames={Math.ceil(F2_DURATION * 30)} fps={30} width={1920} height={1080} />
       <Composition
         id="Short"
         component={ShortTest}

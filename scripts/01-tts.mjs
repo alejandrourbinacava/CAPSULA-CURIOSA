@@ -6,7 +6,7 @@ import { execSync } from "node:child_process";
 
 const dir = process.argv[2] || "episodes/test-cpu";
 // Voz "Tony" de ElevenLabs a través de genaipro.io. Mismo timbre del canal. (ai33 retirado: se quedaba sin saldo)
-const VOICE_ID = "851ejYcv2BoNPjrkw93G", SPEED = 1.05, MODEL = "eleven_multilingual_v2";
+const VOICE_ID = "851ejYcv2BoNPjrkw93G", SPEED = +(process.env.TTS_SPEED || 1.05), MODEL = "eleven_multilingual_v2";
 const BASE = "https://genaipro.io/api/v1";
 function envKey(n) { if (process.env[n]) return process.env[n].trim(); const p = ".env"; if (fs.existsSync(p)) { const m = fs.readFileSync(p, "utf8").match(new RegExp(n + "\\s*=\\s*(.+)")); if (m) return m[1].trim().replace(/^["']|["']$/g, ""); } return null; }
 const GEN = envKey("GENAIPRO_API_KEY");
