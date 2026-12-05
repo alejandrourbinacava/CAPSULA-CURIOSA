@@ -1,0 +1,3441 @@
+{
+ "stickers": {
+  "vaso_agua": "a cartoon clear glass full of fresh water with a light blue tint",
+  "gota_agua": "a single cartoon blue water drop, glossy and round",
+  "sal": "a cartoon white salt shaker with a few salt grains around it",
+  "higado": "a cartoon human liver organ, reddish brown, simple and friendly",
+  "musculo": "a cartoon flexed arm showing a strong bicep muscle",
+  "rinon": "a cartoon human kidney organ, bean shaped, pinkish red",
+  "corazon": "a cartoon anatomical human heart, red, simple and friendly",
+  "cerebro": "a cartoon pink human brain, simple and friendly",
+  "pulmones": "a cartoon pair of human lungs, pink, simple shapes",
+  "azucar": "a cartoon white sugar cube with sparkles",
+  "grasa": "a cartoon yellow drop of fat, round and shiny",
+  "bateria_baja": "a cartoon battery with a single red bar, almost empty",
+  "calendario": "a cartoon wall calendar with spiral binding showing a grid of blank squares, one square circled with a thick red ring",
+  "despertador": "a cartoon red twin bell alarm clock",
+  "esponja": "a plain rectangular yellow kitchen sponge with small holes, no face, no eyes, a few water droplets around it",
+  "platano": "a cartoon ripe yellow banana",
+  "rayo": "a cartoon bright yellow lightning bolt",
+  "aviso": "a cartoon yellow triangular warning sign with an exclamation mark",
+  "lupa": "a cartoon magnifying glass with a wooden handle",
+  "cama": "a cartoon single bed with a white pillow and a blue blanket",
+  "raton_lab": "a cartoon small white laboratory mouse with pink ears",
+  "escudo": "a cartoon blue defensive shield with a white cross",
+  "celula": "a cartoon round human cell with a purple nucleus",
+  "pastillas": "a cartoon open pill bottle with a few white and orange pills",
+  "tubo_analisis": "a cartoon laboratory test tube with a red cap, half filled with dark red liquid",
+  "inodoro": "a cartoon white toilet bowl with the lid open",
+  "flecha_abajo": "a cartoon thick red arrow pointing down, like a falling chart",
+  "flecha_arriba": "a cartoon thick green arrow pointing up, like a rising chart",
+  "fruta": "a cartoon juicy red apple and a slice of watermelon together"
+ },
+ "shots": [
+  {
+   "i": 0,
+   "L": "big",
+   "t": "DÍA 1",
+   "w": "uno",
+   "stk": "k:vaso_agua"
+  },
+  {
+   "i": 1,
+   "L": "full",
+   "q": "pouring milk into coffee cup",
+   "v": true,
+   "lab": {
+    "t": "NI UN CAFÉ",
+    "w": "café",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "leche"
+   }
+  },
+  {
+   "i": 2,
+   "L": "hero",
+   "img": "s001",
+   "lab": {
+    "t": "MENOS AGUA",
+    "w": "menos",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:gota_agua"
+   ],
+   "stkw": "agua"
+  },
+  {
+   "i": 3,
+   "L": "q",
+   "img": "s002",
+   "lab": {
+    "t": "¿Cómo puede ser?",
+    "w": "cómo"
+   }
+  },
+  {
+   "i": 4,
+   "L": "card",
+   "q": "fresh vegetables splashed with water",
+   "v": true,
+   "lab": {
+    "t": "TAMBIÉN ES AGUA",
+    "w": "agua",
+    "st": "pill"
+   },
+   "stk": "o002",
+   "stkw": "sopa"
+  },
+  {
+   "i": 5,
+   "L": "stat",
+   "num": {
+    "to": 1,
+    "suf": "/5",
+    "w": "quinta"
+   },
+   "lab": {
+    "t": "llega con la comida",
+    "w": "comida",
+    "st": "plain"
+   },
+   "img": "s003"
+  },
+  {
+   "i": 6,
+   "L": "full",
+   "q": "filling glass of water from tap",
+   "v": true,
+   "lab": {
+    "t": "UNA FUENTE MENOS",
+    "w": "fuente",
+    "st": "stamp"
+   },
+   "stk": "k:vaso_agua",
+   "stkw": "vaso"
+  },
+  {
+   "i": 7,
+   "L": "card",
+   "q": "salt shaker on dinner table",
+   "v": false,
+   "lab": {
+    "t": "Algo más se va",
+    "w": "otra",
+    "st": "pill"
+   },
+   "stk": "k:sal",
+   "stkw": "cosa"
+  },
+  {
+   "i": 8,
+   "L": "hero",
+   "img": "s005",
+   "lab": {
+    "t": "LA SAL",
+    "w": "sal",
+    "st": "stamp"
+   },
+   "stk": [
+    "o005",
+    "k:comida_marcada"
+   ],
+   "stkw": "sodio",
+   "stkw2": "comes"
+  },
+  {
+   "i": 9,
+   "L": "full",
+   "q": "water running from kitchen faucet",
+   "v": true,
+   "lab": {
+    "t": "EL GRIFO: CASI NADA",
+    "w": "grifo",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "apenas"
+   }
+  },
+  {
+   "i": 10,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:azucar",
+     "t": "GLUCÓGENO",
+     "w": "glucógeno"
+    },
+    {
+     "r": "k:higado",
+     "t": "HÍGADO",
+     "w": "hígado"
+    },
+    {
+     "r": "k:musculo",
+     "t": "MÚSCULOS",
+     "w": "músculos"
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "L": "hero",
+   "img": "s007",
+   "lab": {
+    "t": "LA INSULINA BAJA",
+    "w": "insulina",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:flecha_abajo"
+   ],
+   "stkw": "baja"
+  },
+  {
+   "i": 12,
+   "L": "card",
+   "q": "sugar cubes pile closeup",
+   "v": false,
+   "lab": {
+    "t": "GUARDA AZÚCAR",
+    "w": "azúcar",
+    "st": "pill"
+   },
+   "stk": "k:almacen",
+   "stkw": "guardar"
+  },
+  {
+   "i": 13,
+   "L": "full",
+   "q": "doctor pointing at kidney model",
+   "v": false,
+   "lab": {
+    "t": "RETIENE SODIO",
+    "w": "retener",
+    "st": "stamp"
+   },
+   "stk": "k:sal",
+   "stkw": "sodio"
+  },
+  {
+   "i": 14,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:flecha_abajo",
+     "t": "INSULINA BAJA",
+     "w": "baja"
+    },
+    {
+     "r": "k:rinon",
+     "t": "SUELTAN SODIO",
+     "w": "sueltan"
+    },
+    {
+     "r": "k:gota_agua",
+     "t": "SALE AGUA",
+     "w": "agua"
+    }
+   ]
+  },
+  {
+   "i": 15,
+   "L": "card",
+   "q": "scientist looking into microscope",
+   "v": true,
+   "lab": {
+    "t": "UNA EXPLICACIÓN",
+    "w": "explicaciones",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "científicos"
+  },
+  {
+   "i": 16,
+   "L": "hero",
+   "img": "s009",
+   "lab": {
+    "t": "MÁS AL BAÑO",
+    "w": "baño",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:inodoro"
+   ],
+   "stkw": "resultado"
+  },
+  {
+   "i": 17,
+   "L": "full",
+   "q": "man opening bathroom door",
+   "v": true,
+   "lab": {
+    "t": "YA PIERDES LÍQUIDO",
+    "w": "líquido",
+    "st": "pill"
+   },
+   "stk": "k:gota_agua",
+   "stkw": "soltando"
+  },
+  {
+   "i": 18,
+   "L": "full",
+   "q": "man checking watch at lunchtime",
+   "v": true,
+   "lab": {
+    "t": "HAMBRE A SU HORA",
+    "w": "hambre",
+    "st": "stamp"
+   },
+   "stk": "k:despertador",
+   "stkw": "horas"
+  },
+  {
+   "i": 19,
+   "L": "hero",
+   "img": "s010",
+   "lab": {
+    "t": "ESTÓMAGO CON HORARIO",
+    "w": "horario",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:estomago",
+    "k:cronometro"
+   ],
+   "stkw": "estómago",
+   "stkw2": "cabeza"
+  },
+  {
+   "i": 20,
+   "L": "card",
+   "q": "doctor explaining to patient in office",
+   "v": true,
+   "lab": {
+    "t": "TRES CAUSAS",
+    "w": "tres",
+    "st": "pill"
+   },
+   "stk": "k:azucar",
+   "stkw": "azúcar"
+  },
+  {
+   "i": 21,
+   "L": "list",
+   "img": "s011",
+   "items": [
+    {
+     "t": "Deshidratación",
+     "w": "deshidratación",
+     "mk": "check"
+    },
+    {
+     "t": "Sin cafeína",
+     "w": "cafeína",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 22,
+   "L": "q",
+   "img": "s012",
+   "lab": {
+    "t": "¿Qué significa para ti?",
+    "w": "significa"
+   }
+  },
+  {
+   "i": 23,
+   "L": "full",
+   "q": "glass of water and salt spoon",
+   "v": false,
+   "lab": {
+    "t": "AGUA Y SAL",
+    "w": "agua",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 24,
+   "L": "big",
+   "t": "DÍA 2",
+   "w": "dos",
+   "stk": "o013"
+  },
+  {
+   "i": 25,
+   "L": "full",
+   "q": "feet stepping on bathroom scale",
+   "v": true,
+   "lab": {
+    "t": "LA BÁSCULA",
+    "w": "báscula",
+    "st": "pill"
+   },
+   "stk": "k:flecha_abajo",
+   "stkw": "crees"
+  },
+  {
+   "i": 26,
+   "L": "hero",
+   "img": "s013",
+   "lab": {
+    "t": "¡HA BAJADO!",
+    "w": "bajado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:flecha_abajo"
+   ],
+   "stkw": "bastante"
+  },
+  {
+   "i": 27,
+   "L": "duo",
+   "q": "woman eating salad lunch",
+   "v": true,
+   "q2": "glass of water on empty table",
+   "v2": false,
+   "w2": "ayuno",
+   "lab": {
+    "t": "DIETA",
+    "w": "dieta"
+   },
+   "lab2": {
+    "t": "AYUNO: MÁS DEPRISA"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 28,
+   "L": "q",
+   "img": "s014",
+   "lab": {
+    "t": "¿Es grasa?",
+    "w": "grasa"
+   }
+  },
+  {
+   "i": 29,
+   "L": "full",
+   "q": "water drops splashing slow motion",
+   "v": true,
+   "lab": {
+    "t": "SOBRE TODO AGUA",
+    "w": "agua",
+    "st": "stamp"
+   },
+   "stk": "k:azucar",
+   "stkw": "glucógeno"
+  },
+  {
+   "i": 30,
+   "L": "hero",
+   "img": "s015",
+   "lab": {
+    "t": "EMPAPADO",
+    "w": "empapado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:gota_agua"
+   ],
+   "stkw": "gramo"
+  },
+  {
+   "i": 31,
+   "L": "stat",
+   "num": {
+    "from": 3,
+    "to": 4,
+    "pre": "3 o ",
+    "suf": " g",
+    "w": "cuatro"
+   },
+   "lab": {
+    "t": "de agua por gramo",
+    "w": "agua",
+    "st": "plain"
+   },
+   "img": "s016"
+  },
+  {
+   "i": 32,
+   "L": "full",
+   "q": "hands squeezing wet sponge",
+   "v": true,
+   "lab": {
+    "t": "COMO UNA ESPONJA",
+    "w": "esponja",
+    "st": "stamp"
+   },
+   "stk": "k:higado",
+   "stkw": "hígado"
+  },
+  {
+   "i": 33,
+   "L": "card",
+   "q": "athlete flexing arm muscle",
+   "v": true,
+   "lab": {
+    "t": "SE ESCURRE",
+    "w": "escurre",
+    "st": "pill"
+   },
+   "stk": "k:esponja",
+   "stkw": "esponja"
+  },
+  {
+   "i": 34,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:inodoro",
+     "t": "SALE AGUA",
+     "w": "sale"
+    },
+    {
+     "r": "k:platano",
+     "t": "Y POTASIO",
+     "w": "potasio"
+    }
+   ]
+  },
+  {
+   "i": 35,
+   "L": "hero",
+   "img": "s017",
+   "lab": {
+    "t": "LA GRASA SE USA",
+    "w": "grasa",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:grasa"
+   ],
+   "stkw": "usando"
+  },
+  {
+   "i": 36,
+   "L": "full",
+   "q": "snail crawling slowly",
+   "v": true,
+   "lab": {
+    "t": "PERO DESPACIO",
+    "w": "despacio",
+    "st": "stamp"
+   },
+   "stk": "o017",
+   "stkw": "reserva"
+  },
+  {
+   "i": 37,
+   "L": "hero",
+   "img": "s018",
+   "lab": {
+    "t": "LA BÁSCULA ENGAÑA",
+    "w": "engaña",
+    "st": "stamp"
+   },
+   "stk": [
+    "o013"
+   ],
+   "stkw": "báscula"
+  },
+  {
+   "i": 38,
+   "L": "card",
+   "q": "urine test strip lab",
+   "v": false,
+   "lab": {
+    "t": "OTRA PISTA",
+    "w": "pista",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "orina"
+  },
+  {
+   "i": 39,
+   "L": "hero",
+   "img": "s019",
+   "lab": {
+    "t": "MÁS OSCURA",
+    "w": "oscura",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:gota_agua"
+   ],
+   "stkw": "líquido"
+  },
+  {
+   "i": 40,
+   "L": "full",
+   "q": "thirsty man drinking water bottle",
+   "v": true,
+   "lab": {
+    "t": "VAS JUSTO DE AGUA",
+    "w": "justo",
+    "st": "pill"
+   },
+   "stk": "k:aviso",
+   "stkw": "señal"
+  },
+  {
+   "i": 41,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:cubiertos",
+     "t": "VUELVES A COMER",
+     "w": "comer"
+    },
+    {
+     "r": "k:azucar",
+     "t": "GLUCÓGENO",
+     "w": "glucógeno"
+    },
+    {
+     "r": "k:gota_agua",
+     "t": "VUELVE EL AGUA",
+     "w": "agua"
+    }
+   ]
+  },
+  {
+   "i": 42,
+   "L": "full",
+   "q": "woman weighing herself on scale",
+   "v": true,
+   "lab": {
+    "t": "EL PESO REGRESA",
+    "w": "regresa",
+    "st": "stamp"
+   },
+   "stk": "k:flecha_arriba",
+   "stkw": "peso"
+  },
+  {
+   "i": 43,
+   "L": "card",
+   "q": "chemistry lab flasks colorful",
+   "v": false,
+   "lab": {
+    "t": "ES QUÍMICA",
+    "w": "química",
+    "st": "stamp"
+   },
+   "stk": "s021",
+   "stkw": "investigadores"
+  },
+  {
+   "i": 44,
+   "L": "big",
+   "t": "PESO FÁCIL: ILUSIÓN",
+   "w": "fácil",
+   "stk": "o013"
+  },
+  {
+   "i": 45,
+   "L": "vs",
+   "a": {
+    "r": "k:gota_agua",
+    "t": "KILOS DE AGUA",
+    "w": "kilos"
+   },
+   "b": {
+    "r": "k:grasa",
+    "t": "LOS QUE PREOCUPAN",
+    "w": "preocupan"
+   },
+   "mid": "≠"
+  },
+  {
+   "i": 46,
+   "L": "full",
+   "q": "glass being refilled with water",
+   "v": true,
+   "lab": {
+    "t": "EL AGUA VUELVE",
+    "w": "vuelve",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 47,
+   "L": "big",
+   "t": "DÍA 3",
+   "w": "tres",
+   "stk": "k:cama"
+  },
+  {
+   "i": 48,
+   "L": "full",
+   "q": "man getting out of bed morning",
+   "v": true,
+   "lab": {
+    "t": "TODO DA VUELTAS",
+    "w": "vueltas",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 49,
+   "L": "hero",
+   "img": "s024",
+   "lab": {
+    "t": "A LA PARED",
+    "w": "pared",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:aviso"
+   ],
+   "stkw": "puntitos"
+  },
+  {
+   "i": 50,
+   "L": "card",
+   "q": "dizzy woman holding her head",
+   "v": true,
+   "lab": {
+    "t": "MUY COMÚN",
+    "w": "comunes",
+    "st": "pill"
+   },
+   "stk": "k:vaso_agua",
+   "stkw": "agua"
+  },
+  {
+   "i": 51,
+   "L": "stat",
+   "num": {
+    "to": 800,
+    "pre": "casi ",
+    "w": "ochocientos"
+   },
+   "lab": {
+    "t": "ayunos revisados",
+    "w": "revisión",
+    "st": "plain"
+   },
+   "img": "s025"
+  },
+  {
+   "i": 52,
+   "L": "full",
+   "q": "woman feeling faint sitting down",
+   "v": true,
+   "lab": {
+    "t": "MÁS DE 1 DE CADA 4",
+    "w": "cuatro",
+    "st": "stamp"
+   },
+   "stk": "o025",
+   "stkw": "personas"
+  },
+  {
+   "i": 53,
+   "L": "q",
+   "img": "s026",
+   "lab": {
+    "t": "¿Por qué pasa?",
+    "w": "pasa"
+   }
+  },
+  {
+   "i": 54,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:sal",
+     "t": "MENOS SODIO",
+     "w": "sodio"
+    },
+    {
+     "r": "k:gota_agua",
+     "t": "MENOS LÍQUIDO",
+     "w": "líquido"
+    }
+   ]
+  },
+  {
+   "i": 55,
+   "L": "card",
+   "q": "nurse measuring blood pressure arm",
+   "v": true,
+   "lab": {
+    "t": "MENOS PRESIÓN",
+    "w": "presión",
+    "st": "stamp"
+   },
+   "stk": "o027",
+   "stkw": "menos"
+  },
+  {
+   "i": 56,
+   "L": "hero",
+   "img": "s027",
+   "lab": {
+    "t": "HACIA LAS PIERNAS",
+    "w": "piernas",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:flecha_abajo"
+   ],
+   "stkw": "gravedad"
+  },
+  {
+   "i": 57,
+   "L": "full",
+   "q": "human heart anatomical model",
+   "v": false,
+   "lab": {
+    "t": "LO CORRIGE EN 1 SEGUNDO",
+    "w": "corrige",
+    "st": "pill"
+   },
+   "stk": "k:cronometro",
+   "stkw": "segundo"
+  },
+  {
+   "i": 58,
+   "L": "hero",
+   "img": "s028",
+   "lab": {
+    "t": "MENOS SANGRE AL CEREBRO",
+    "w": "sangre",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro"
+   ],
+   "stkw": "cerebro"
+  },
+  {
+   "i": 59,
+   "L": "card",
+   "q": "doctor writing on clipboard",
+   "v": false,
+   "lab": {
+    "t": "HIPOTENSIÓN ORTOSTÁTICA",
+    "w": "hipotensión",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "médicos"
+  },
+  {
+   "i": 60,
+   "L": "list",
+   "img": "s029",
+   "items": [
+    {
+     "t": "Calor",
+     "w": "calor",
+     "mk": "cross"
+    },
+    {
+     "t": "Ducha caliente",
+     "w": "ducha",
+     "mk": "cross"
+    },
+    {
+     "t": "Levantarse de golpe",
+     "w": "golpe",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "L": "full",
+   "q": "mineral salt crystals closeup",
+   "v": false,
+   "lab": {
+    "t": "TRES MINERALES",
+    "w": "minerales",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 62,
+   "L": "list",
+   "img": "s030",
+   "items": [
+    {
+     "t": "Sodio",
+     "w": "sodio",
+     "mk": "check"
+    },
+    {
+     "t": "Potasio",
+     "w": "potasio",
+     "mk": "check"
+    },
+    {
+     "t": "Magnesio",
+     "w": "magnesio",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 63,
+   "L": "full",
+   "q": "electricity sparks dark background",
+   "v": true,
+   "lab": {
+    "t": "ELECTROLITOS",
+    "w": "electrolitos",
+    "st": "stamp"
+   },
+   "stk": "o031",
+   "stkw": "eléctrica"
+  },
+  {
+   "i": 64,
+   "L": "hero",
+   "img": "s031",
+   "lab": {
+    "t": "EL SODIO GUARDA AGUA",
+    "w": "controla",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:sal",
+    "k:gota_agua"
+   ],
+   "stkw": "sodio",
+   "stkw2": "agua"
+  },
+  {
+   "i": 65,
+   "L": "card",
+   "q": "runner stretching leg muscles",
+   "v": false,
+   "lab": {
+    "t": "NERVIOS Y MÚSCULOS",
+    "w": "nervios",
+    "st": "pill"
+   },
+   "stk": "k:musculo",
+   "stkw": "músculos"
+  },
+  {
+   "i": 66,
+   "L": "full",
+   "q": "empty plate with fork and knife",
+   "v": false,
+   "lab": {
+    "t": "NADA LOS REPONE",
+    "w": "reponga",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "nada"
+   }
+  },
+  {
+   "i": 67,
+   "L": "hero",
+   "img": "s032",
+   "lab": {
+    "t": "CALAMBRES",
+    "w": "calambres",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:rayo"
+   ],
+   "stkw": "piernas"
+  },
+  {
+   "i": 68,
+   "L": "full",
+   "q": "tired man sitting on edge of bed",
+   "v": true,
+   "lab": {
+    "t": "NO ES BUENA SEÑAL",
+    "w": "señal",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "funcionando"
+   }
+  },
+  {
+   "i": 69,
+   "L": "list",
+   "img": "s033",
+   "items": [
+    {
+     "t": "Falta volumen",
+     "w": "volumen",
+     "mk": "cross"
+    },
+    {
+     "t": "Faltan sales",
+     "w": "sales",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 70,
+   "L": "card",
+   "q": "man holding onto stair railing",
+   "v": true,
+   "lab": {
+    "t": "OJO CON LAS CAÍDAS",
+    "w": "caída",
+    "st": "pill"
+   },
+   "stk": "k:aviso",
+   "stkw": "daño"
+  },
+  {
+   "i": 71,
+   "L": "big",
+   "t": "DÍA 4",
+   "w": "cuatro",
+   "stk": "o035"
+  },
+  {
+   "i": 72,
+   "L": "full",
+   "q": "woman making disgusted face",
+   "v": true,
+   "lab": {
+    "t": "CARA RARA",
+    "w": "cara",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 73,
+   "L": "hero",
+   "img": "s035",
+   "lab": {
+    "t": "ALIENTO AFRUTADO",
+    "w": "afrutado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:fruta"
+   ],
+   "stkw": "dulzón"
+  },
+  {
+   "i": 74,
+   "L": "card",
+   "q": "woman removing nail polish with cotton",
+   "v": false,
+   "lab": {
+    "t": "A QUITAESMALTE",
+    "w": "quitaesmalte",
+    "st": "stamp"
+   },
+   "stk": "o035",
+   "stkw": "huele"
+  },
+  {
+   "i": 75,
+   "L": "full",
+   "q": "man brushing teeth in mirror",
+   "v": true,
+   "lab": {
+    "t": "NO SON LOS DIENTES",
+    "w": "olvidado",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "dientes"
+   }
+  },
+  {
+   "i": 76,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:grasa",
+     "t": "GRASA",
+     "w": "grasa"
+    },
+    {
+     "r": "k:higado",
+     "t": "HÍGADO",
+     "w": "hígado"
+    },
+    {
+     "r": "k:rayo",
+     "t": "MOLÉCULAS",
+     "w": "moléculas"
+    }
+   ]
+  },
+  {
+   "i": 77,
+   "L": "hero",
+   "img": "s036",
+   "lab": {
+    "t": "CUERPOS CETÓNICOS",
+    "w": "cetónicos",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro",
+    "k:musculo"
+   ],
+   "stkw": "cerebro",
+   "stkw2": "músculos"
+  },
+  {
+   "i": 78,
+   "L": "card",
+   "q": "brain 3d animation glowing",
+   "v": true,
+   "lab": {
+    "t": "CASI SOLO AZÚCAR",
+    "w": "azúcar",
+    "st": "pill"
+   },
+   "stk": "o037",
+   "stkw": "cerebro"
+  },
+  {
+   "i": 79,
+   "L": "full",
+   "q": "calendar pages flipping",
+   "v": true,
+   "lab": {
+    "t": "VARIAS SEMANAS",
+    "w": "semanas",
+    "st": "pill"
+   },
+   "stk": "k:rayo",
+   "stkw": "energía"
+  },
+  {
+   "i": 80,
+   "L": "stat",
+   "num": {
+    "to": 2,
+    "suf": "/3",
+    "w": "dos"
+   },
+   "lab": {
+    "t": "de lo que necesita",
+    "w": "necesita",
+    "st": "plain"
+   },
+   "img": "s038"
+  },
+  {
+   "i": 81,
+   "L": "card",
+   "q": "chemistry flask bubbling reaction",
+   "v": true,
+   "lab": {
+    "t": "ACETONA",
+    "w": "acetona",
+    "st": "stamp"
+   },
+   "stk": "s039",
+   "stkw": "rompe"
+  },
+  {
+   "i": 82,
+   "L": "hero",
+   "img": "s039",
+   "lab": {
+    "t": "LA DEL QUITAESMALTE",
+    "w": "quitaesmalte",
+    "st": "stamp"
+   },
+   "stk": [
+    "o035"
+   ],
+   "stkw": "sustancia"
+  },
+  {
+   "i": 83,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:tubo_analisis",
+     "t": "SANGRE",
+     "w": "sangre"
+    },
+    {
+     "r": "k:pulmones",
+     "t": "PULMONES",
+     "w": "pulmones"
+    }
+   ]
+  },
+  {
+   "i": 84,
+   "L": "full",
+   "q": "woman exhaling breath cold air",
+   "v": true,
+   "lab": {
+    "t": "SALE AL RESPIRAR",
+    "w": "respirar",
+    "st": "stamp"
+   },
+   "stk": "k:lupa",
+   "stkw": "curioso"
+  },
+  {
+   "i": 85,
+   "L": "card",
+   "q": "old doctor examining patient vintage",
+   "v": false,
+   "lab": {
+    "t": "OLÍAN EL ALIENTO",
+    "w": "oliendo",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "médicos"
+  },
+  {
+   "i": 86,
+   "L": "hero",
+   "img": "s041",
+   "lab": {
+    "t": "MEDIDOR DE ALIENTO",
+    "w": "aparatos",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:pulmones"
+   ],
+   "stkw": "aliento"
+  },
+  {
+   "i": 87,
+   "L": "full",
+   "q": "dry mouth thirsty woman",
+   "v": true,
+   "lab": {
+    "t": "MENOS SALIVA",
+    "w": "saliva",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "masticas"
+   }
+  },
+  {
+   "i": 88,
+   "L": "hero",
+   "img": "s042",
+   "lab": {
+    "t": "BOCA SECA",
+    "w": "seca",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:vaso_agua"
+   ],
+   "stkw": "olor"
+  },
+  {
+   "i": 89,
+   "L": "full",
+   "q": "doctor looking serious at camera",
+   "v": true,
+   "lab": {
+    "t": "ALGO IMPORTANTE",
+    "w": "importante",
+    "st": "stamp"
+   },
+   "stk": "k:aviso",
+   "stkw": "olor"
+  },
+  {
+   "i": 90,
+   "L": "hero",
+   "img": "s043",
+   "lab": {
+    "t": "SON ÁCIDOS",
+    "w": "ácidos",
+    "st": "stamp"
+   },
+   "stk": [
+    "o043"
+   ],
+   "stkw": "raya",
+   "mk": {
+    "type": "check",
+    "w": "sana"
+   }
+  },
+  {
+   "i": 91,
+   "L": "card",
+   "q": "blood glucose meter finger",
+   "v": false,
+   "lab": {
+    "t": "DIABETES TIPO 1",
+    "w": "diabetes",
+    "st": "pill"
+   },
+   "stk": "k:azucar",
+   "stkw": "uno"
+  },
+  {
+   "i": 92,
+   "L": "hero",
+   "img": "s044",
+   "lab": {
+    "t": "CETOACIDOSIS",
+    "w": "cetoacidosis",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:flecha_arriba"
+   ],
+   "stkw": "acumularse"
+  },
+  {
+   "i": 93,
+   "L": "full",
+   "q": "ambulance with flashing lights on street",
+   "v": true,
+   "lab": {
+    "t": "URGENCIA MÉDICA",
+    "w": "urgencia",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 94,
+   "L": "card",
+   "q": "doctor and patient consultation",
+   "v": true,
+   "lab": {
+    "t": "NUNCA POR TU CUENTA",
+    "w": "nunca",
+    "st": "stamp"
+   },
+   "stk": "k:medico",
+   "stkw": "ayuno",
+   "mk": {
+    "type": "cross",
+    "w": "cuenta"
+   }
+  },
+  {
+   "i": 95,
+   "L": "vs",
+   "a": {
+    "r": "k:azucar",
+    "t": "ANTES: AZÚCAR",
+    "w": "cambiado"
+   },
+   "b": {
+    "r": "k:grasa",
+    "t": "AHORA: CETONAS",
+    "w": "combustible"
+   },
+   "mid": "→"
+  },
+  {
+   "i": 96,
+   "L": "full",
+   "q": "colorful molecules animation",
+   "v": true,
+   "lab": {
+    "t": "QUÍMICA, NO SUCIEDAD",
+    "w": "química",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "suciedad"
+   }
+  },
+  {
+   "i": 97,
+   "L": "big",
+   "t": "DÍA 5",
+   "w": "cinco",
+   "stk": "k:corazon"
+  },
+  {
+   "i": 98,
+   "L": "full",
+   "q": "doctor listening heart stethoscope",
+   "v": true,
+   "lab": {
+    "t": "SIGUE LATIENDO",
+    "w": "latiendo",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 99,
+   "L": "hero",
+   "img": "s047",
+   "lab": {
+    "t": "DESCARGA ELÉCTRICA",
+    "w": "descarga",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:rayo"
+   ],
+   "stkw": "eléctrica"
+  },
+  {
+   "i": 100,
+   "L": "card",
+   "q": "electric current light trails",
+   "v": true,
+   "lab": {
+    "t": "DEPENDE DE MINERALES",
+    "w": "minerales",
+    "st": "pill"
+   },
+   "stk": "o047",
+   "stkw": "electricidad"
+  },
+  {
+   "i": 101,
+   "L": "list",
+   "img": "s048",
+   "items": [
+    {
+     "t": "Potasio",
+     "w": "potasio",
+     "mk": "check"
+    },
+    {
+     "t": "Magnesio",
+     "w": "magnesio",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 102,
+   "L": "full",
+   "q": "ecg paper printout closeup",
+   "v": false,
+   "lab": {
+    "t": "PIERDE EL RITMO",
+    "w": "ritmo",
+    "st": "stamp"
+   },
+   "stk": "k:platano",
+   "stkw": "potasio"
+  },
+  {
+   "i": 103,
+   "L": "card",
+   "q": "spinach leaves and almonds bowl",
+   "v": false,
+   "lab": {
+    "t": "Magnesio: igual",
+    "w": "magnesio",
+    "st": "pill"
+   },
+   "stk": "k:corazon",
+   "stkw": "parecido"
+  },
+  {
+   "i": 104,
+   "L": "stat",
+   "num": {
+    "to": 5,
+    "suf": " días",
+    "w": "cinco"
+   },
+   "lab": {
+    "t": "sin reponerlos",
+    "w": "reponga",
+    "st": "plain"
+   },
+   "img": "s049"
+  },
+  {
+   "i": 105,
+   "L": "full",
+   "q": "doctor holding test tube to light",
+   "v": false,
+   "lab": {
+    "t": "OTRO MINERAL",
+    "w": "mineral",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "vigilan"
+  },
+  {
+   "i": 106,
+   "L": "hero",
+   "img": "s050",
+   "lab": {
+    "t": "FÓSFORO",
+    "w": "fósforo",
+    "st": "stamp"
+   },
+   "stk": [
+    "o050"
+   ],
+   "stkw": "nombre"
+  },
+  {
+   "i": 107,
+   "L": "stat",
+   "num": {
+    "to": 9,
+    "pre": "1 de cada ",
+    "w": "nueve"
+   },
+   "lab": {
+    "t": "personas lo notó",
+    "w": "personas",
+    "st": "plain"
+   },
+   "img": "s051"
+  },
+  {
+   "i": 108,
+   "L": "full",
+   "q": "worried man touching his chest",
+   "v": true,
+   "lab": {
+    "t": "PALPITACIONES",
+    "w": "palpitaciones",
+    "st": "stamp"
+   },
+   "stk": "k:corazon",
+   "stkw": "corazón"
+  },
+  {
+   "i": 109,
+   "L": "card",
+   "q": "modern clinic hallway",
+   "v": false,
+   "lab": {
+    "t": "LA SORPRESA",
+    "w": "sorprende",
+    "st": "stamp"
+   },
+   "stk": "s052",
+   "stkw": "clínicas"
+  },
+  {
+   "i": 110,
+   "L": "stat",
+   "num": {
+    "to": 174,
+    "w": "ciento"
+   },
+   "lab": {
+    "t": "personas",
+    "w": "personas",
+    "st": "plain"
+   },
+   "img": "s053"
+  },
+  {
+   "i": 111,
+   "L": "full",
+   "q": "nurse checking patient in hospital bed",
+   "v": true,
+   "lab": {
+    "t": "10 DÍAS VIGILADOS",
+    "w": "diez",
+    "st": "stamp"
+   },
+   "stk": "k:calendario",
+   "stkw": "días"
+  },
+  {
+   "i": 112,
+   "L": "card",
+   "q": "doctor wrapping blood pressure cuff",
+   "v": false,
+   "lab": {
+    "t": "TENSIÓN MÁS BAJA",
+    "w": "tensión",
+    "st": "pill"
+   },
+   "stk": "k:flecha_abajo",
+   "stkw": "debajo",
+   "mk": {
+    "type": "check",
+    "w": "límite"
+   }
+  },
+  {
+   "i": 113,
+   "L": "q",
+   "img": "s054",
+   "lab": {
+    "t": "¿Suena genial?",
+    "w": "genial"
+   }
+  },
+  {
+   "i": 114,
+   "L": "full",
+   "q": "hospital ward patients beds",
+   "v": true,
+   "lab": {
+    "t": "INGRESADOS",
+    "w": "ingresados",
+    "st": "stamp"
+   },
+   "stk": "k:medico",
+   "stkw": "médicos"
+  },
+  {
+   "i": 115,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:pastillas",
+     "t": "MEDICACIÓN",
+     "w": "medicación"
+    },
+    {
+     "r": "k:vaso_agua",
+     "t": "+ AYUNO",
+     "w": "ayuno"
+    }
+   ]
+  },
+  {
+   "i": 116,
+   "L": "hero",
+   "img": "s055",
+   "lab": {
+    "t": "BAJA DEMASIADO",
+    "w": "demasiado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:aviso"
+   ],
+   "stkw": "mareos"
+  },
+  {
+   "i": 117,
+   "L": "card",
+   "q": "small stack of papers on desk",
+   "v": false,
+   "lab": {
+    "t": "ESTUDIOS PEQUEÑOS",
+    "w": "pequeños",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "estudios"
+  },
+  {
+   "i": 118,
+   "L": "hero",
+   "img": "s056",
+   "lab": {
+    "t": "LOS HACEN LAS CLÍNICAS",
+    "w": "clínicas",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:medico"
+   ],
+   "stkw": "ofrecen"
+  },
+  {
+   "i": 119,
+   "L": "full",
+   "q": "tightrope walker balance",
+   "v": true,
+   "lab": {
+    "t": "EQUILIBRIO FINO",
+    "w": "equilibrio",
+    "st": "stamp"
+   },
+   "stk": "k:corazon",
+   "stkw": "corazón"
+  },
+  {
+   "i": 120,
+   "L": "card",
+   "q": "lab technician blood sample tubes",
+   "v": true,
+   "lab": {
+    "t": "SOLO CON ANÁLISIS",
+    "w": "análisis",
+    "st": "pill"
+   },
+   "stk": "k:tubo_analisis",
+   "stkw": "vigilar"
+  },
+  {
+   "i": 121,
+   "L": "big",
+   "t": "DÍA 6",
+   "w": "seis",
+   "stk": "k:despertador"
+  },
+  {
+   "i": 122,
+   "L": "full",
+   "q": "man awake in bed at night",
+   "v": true,
+   "lab": {
+    "t": "3 DE LA MAÑANA",
+    "w": "tres",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 123,
+   "L": "vs",
+   "a": {
+    "r": "k:cama",
+    "t": "SIN SUEÑO",
+    "w": "sueño"
+   },
+   "b": {
+    "r": "k:bateria_baja",
+    "t": "AGOTADO",
+    "w": "agotado"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 124,
+   "L": "full",
+   "q": "exhausted woman yawning at desk",
+   "v": true,
+   "lab": {
+    "t": "CASI LA MITAD",
+    "w": "mitad",
+    "st": "stamp"
+   },
+   "stk": "o059",
+   "stkw": "cansada"
+  },
+  {
+   "i": 125,
+   "L": "stat",
+   "num": {
+    "to": 3,
+    "pre": "1 de cada ",
+    "w": "tres"
+   },
+   "lab": {
+    "t": "durmió mal",
+    "w": "dormir",
+    "st": "plain"
+   },
+   "img": "s059"
+  },
+  {
+   "i": 126,
+   "L": "card",
+   "q": "woman with headache holding temples",
+   "v": false,
+   "lab": {
+    "t": "NÁUSEAS Y DOLOR",
+    "w": "náuseas",
+    "st": "pill"
+   },
+   "stk": "k:cerebro",
+   "stkw": "cabeza"
+  },
+  {
+   "i": 127,
+   "L": "q",
+   "img": "s060",
+   "lab": {
+    "t": "¿Por qué no duermes?",
+    "w": "duermes"
+   }
+  },
+  {
+   "i": 128,
+   "L": "hero",
+   "img": "s061",
+   "lab": {
+    "t": "HORMONAS DE ALERTA",
+    "w": "alerta",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:flecha_arriba"
+   ],
+   "stkw": "sube"
+  },
+  {
+   "i": 129,
+   "L": "full",
+   "q": "man thinking hand on chin",
+   "v": false,
+   "lab": {
+    "t": "TIENE SENTIDO",
+    "w": "sentido",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 130,
+   "L": "card",
+   "q": "man searching kitchen cupboard at night",
+   "v": true,
+   "lab": {
+    "t": "DESPIERTO Y BUSCANDO",
+    "w": "despierto",
+    "st": "stamp"
+   },
+   "stk": "s062",
+   "stkw": "buscarla"
+  },
+  {
+   "i": 131,
+   "L": "big",
+   "t": "LO MÁS CURIOSO",
+   "w": "curioso",
+   "stk": "k:lupa"
+  },
+  {
+   "i": 132,
+   "L": "hero",
+   "img": "s063",
+   "lab": {
+    "t": "CASI SIN HAMBRE",
+    "w": "hambre",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cubiertos"
+   ],
+   "stkw": "primeros",
+   "mk": {
+    "type": "check",
+    "w": "desaparece"
+   }
+  },
+  {
+   "i": 133,
+   "L": "full",
+   "q": "stomach 3d medical animation",
+   "v": true,
+   "lab": {
+    "t": "GRELINA",
+    "w": "grelina",
+    "st": "stamp"
+   },
+   "stk": "k:estomago",
+   "stkw": "hambre"
+  },
+  {
+   "i": 134,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:flecha_arriba",
+     "t": "SUBE",
+     "w": "sube"
+    },
+    {
+     "r": "k:despertador",
+     "t": "A TU HORA",
+     "w": "horas"
+    },
+    {
+     "r": "k:flecha_abajo",
+     "t": "BAJA",
+     "w": "bajar"
+    }
+   ]
+  },
+  {
+   "i": 135,
+   "L": "full",
+   "q": "ocean waves rolling slow motion",
+   "v": true,
+   "lab": {
+    "t": "EL HAMBRE VA POR OLAS",
+    "w": "olas",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 136,
+   "L": "stat",
+   "num": {
+    "to": 1400,
+    "pre": "+",
+    "w": "mil"
+   },
+   "lab": {
+    "t": "estudio alemán",
+    "w": "alemán",
+    "st": "plain"
+   },
+   "img": "s065"
+  },
+  {
+   "i": 137,
+   "L": "duo",
+   "q": "cup of hot broth",
+   "v": true,
+   "q2": "small glass of orange juice",
+   "v2": false,
+   "w2": "zumo",
+   "lab": {
+    "t": "CALDO",
+    "w": "caldo"
+   },
+   "lab2": {
+    "t": "ZUMO"
+   },
+   "mid": "+"
+  },
+  {
+   "i": 138,
+   "L": "stat",
+   "num": {
+    "to": 9,
+    "pre": "+",
+    "suf": " de 10",
+    "w": "nueve"
+   },
+   "lab": {
+    "t": "sin hambre",
+    "w": "hambre",
+    "st": "plain"
+   },
+   "img": "s067"
+  },
+  {
+   "i": 139,
+   "L": "full",
+   "q": "smiling woman drinking tea",
+   "v": true,
+   "lab": {
+    "t": "MEJOR HUMOR",
+    "w": "humor",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "mejor"
+   }
+  },
+  {
+   "i": 140,
+   "L": "list",
+   "img": "s068",
+   "items": [
+    {
+     "t": "Lo hizo la clínica",
+     "w": "clínica",
+     "mk": "cross"
+    },
+    {
+     "t": "No solo agua",
+     "w": "agua",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 141,
+   "L": "card",
+   "q": "frustrated man crossing arms",
+   "v": false,
+   "lab": {
+    "t": "DÍAS 1 Y 2",
+    "w": "primer",
+    "st": "pill"
+   },
+   "stk": "k:calendario",
+   "stkw": "segundo"
+  },
+  {
+   "i": 142,
+   "L": "full",
+   "q": "irritated woman sighing at office",
+   "v": true,
+   "lab": {
+    "t": "MAL GENIO",
+    "w": "genio",
+    "st": "stamp"
+   },
+   "stk": "o068",
+   "stkw": "irritabilidad"
+  },
+  {
+   "i": 143,
+   "L": "hero",
+   "img": "s069",
+   "lab": {
+    "t": "NO ES BUENA GUÍA",
+    "w": "guía",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro"
+   ],
+   "stkw": "sientes"
+  },
+  {
+   "i": 144,
+   "L": "card",
+   "q": "man smiling eyes closed sunshine",
+   "v": false,
+   "lab": {
+    "t": "Potasio bajo",
+    "w": "potasio",
+    "st": "pill"
+   },
+   "stk": "k:platano",
+   "stkw": "bajo"
+  },
+  {
+   "i": 145,
+   "L": "full",
+   "q": "tired man lying on couch",
+   "v": true,
+   "lab": {
+    "t": "FATAL, SIN NADA GRAVE",
+    "w": "fatal",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 146,
+   "L": "vs",
+   "a": {
+    "r": "k:tubo_analisis",
+    "t": "ANÁLISIS",
+    "w": "análisis"
+   },
+   "b": {
+    "r": "k:cerebro",
+    "t": "SENSACIONES",
+    "w": "sensaciones"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 147,
+   "L": "big",
+   "t": "DÍA 7",
+   "w": "siete",
+   "stk": "k:calendario"
+  },
+  {
+   "i": 148,
+   "L": "full",
+   "q": "crossing off days on calendar",
+   "v": true,
+   "lab": {
+    "t": "UNA SEMANA",
+    "w": "semana",
+    "st": "stamp"
+   },
+   "stk": "k:celula",
+   "stkw": "células"
+  },
+  {
+   "i": 149,
+   "L": "hero",
+   "img": "s072",
+   "lab": {
+    "t": "CON CUIDADO",
+    "w": "cuidado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "hablemos"
+  },
+  {
+   "i": 150,
+   "L": "card",
+   "q": "cells under microscope animation",
+   "v": true,
+   "lab": {
+    "t": "AUTOFAGIA",
+    "w": "autofagia",
+    "st": "stamp"
+   },
+   "stk": "o072",
+   "stkw": "comerse"
+  },
+  {
+   "i": 151,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:celula",
+     "t": "DESMONTA",
+     "w": "desmontan"
+    },
+    {
+     "r": "k:cajas",
+     "t": "PIEZAS VIEJAS",
+     "w": "piezas"
+    },
+    {
+     "r": "o072",
+     "t": "RECICLA",
+     "w": "reciclan"
+    }
+   ]
+  },
+  {
+   "i": 152,
+   "L": "full",
+   "q": "gold medal closeup",
+   "v": false,
+   "lab": {
+    "t": "PREMIO NOBEL 2016",
+    "w": "Nobel",
+    "st": "stamp"
+   },
+   "stk": "s073",
+   "stkw": "Ohsumi"
+  },
+  {
+   "i": 153,
+   "L": "card",
+   "q": "bread dough rising yeast",
+   "v": true,
+   "lab": {
+    "t": "EN LEVADURAS",
+    "w": "levaduras",
+    "st": "pill"
+   },
+   "stk": "k:rayo",
+   "stkw": "potentes"
+  },
+  {
+   "i": 154,
+   "L": "hero",
+   "img": "s073",
+   "lab": {
+    "t": "EL PROBLEMA",
+    "w": "problema",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "sabemos"
+  },
+  {
+   "i": 155,
+   "L": "list",
+   "img": "s074",
+   "items": [
+    {
+     "t": "Células",
+     "w": "células",
+     "mk": "check"
+    },
+    {
+     "t": "Laboratorio",
+     "w": "laboratorio",
+     "mk": "check"
+    },
+    {
+     "t": "Ratones",
+     "w": "ratones",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 156,
+   "L": "full",
+   "q": "scientist in lab coat thinking",
+   "v": true,
+   "lab": {
+    "t": "MUY DIFÍCIL DE MEDIR",
+    "w": "difícil",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "personas"
+   }
+  },
+  {
+   "i": 157,
+   "L": "card",
+   "q": "blood sample tubes in rack",
+   "v": false,
+   "lab": {
+    "t": "SEÑALES EN LA SANGRE",
+    "w": "señales",
+    "st": "pill"
+   },
+   "stk": "k:tubo_analisis",
+   "stkw": "sangre"
+  },
+  {
+   "i": 158,
+   "L": "hero",
+   "img": "s075",
+   "lab": {
+    "t": "AÚN NO FIABLES",
+    "w": "fiables",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "señales",
+   "mk": {
+    "type": "cross",
+    "w": "todavía"
+   }
+  },
+  {
+   "i": 159,
+   "L": "full",
+   "q": "young woman filming herself smartphone",
+   "v": true,
+   "lab": {
+    "t": "¿A UNA HORA EXACTA?",
+    "w": "hora",
+    "st": "pill"
+   },
+   "stk": "k:cronometro",
+   "stkw": "exacta"
+  },
+  {
+   "i": 160,
+   "L": "hero",
+   "img": "s076",
+   "lab": {
+    "t": "NO DEMOSTRADO",
+    "w": "demostrado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:aviso"
+   ],
+   "stkw": "diciendo",
+   "mk": {
+    "type": "cross",
+    "w": "ciencia"
+   }
+  },
+  {
+   "i": 161,
+   "L": "card",
+   "q": "white blood cells 3d animation",
+   "v": true,
+   "lab": {
+    "t": "SISTEMA INMUNE",
+    "w": "inmune",
+    "st": "pill"
+   },
+   "stk": "k:escudo",
+   "stkw": "sistema"
+  },
+  {
+   "i": 162,
+   "L": "hero",
+   "img": "s077",
+   "lab": {
+    "t": "2019: EN RATONES",
+    "w": "ratones",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:raton_lab"
+   ],
+   "stkw": "estudio"
+  },
+  {
+   "i": 163,
+   "L": "full",
+   "q": "microscope view blood cells",
+   "v": true,
+   "lab": {
+    "t": "BAJAN GLÓBULOS BLANCOS",
+    "w": "glóbulos",
+    "st": "pill"
+   },
+   "stk": "o077",
+   "stkw": "inflamación"
+  },
+  {
+   "i": 164,
+   "L": "hero",
+   "img": "s078",
+   "lab": {
+    "t": "NO ES LO MISMO",
+    "w": "mismo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:escudo"
+   ],
+   "stkw": "protege"
+  },
+  {
+   "i": 165,
+   "L": "full",
+   "q": "empty fridge",
+   "v": false,
+   "lab": {
+    "t": "OCURRE LO CONTRARIO",
+    "w": "contrario",
+    "st": "stamp"
+   },
+   "stk": "k:calendario",
+   "stkw": "alarga"
+  },
+  {
+   "i": 166,
+   "L": "card",
+   "q": "sick man blowing nose under blanket",
+   "v": false,
+   "lab": {
+    "t": "DEFENSAS DÉBILES",
+    "w": "defensas",
+    "st": "stamp"
+   },
+   "stk": "s078",
+   "stkw": "debilita"
+  },
+  {
+   "i": 167,
+   "L": "full",
+   "q": "scientist looking at petri dish",
+   "v": true,
+   "lab": {
+    "t": "REAL Y FASCINANTE",
+    "w": "fascinante",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "real"
+   }
+  },
+  {
+   "i": 168,
+   "L": "q",
+   "img": "s079",
+   "lab": {
+    "t": "Pregunta abierta",
+    "w": "pregunta"
+   }
+  },
+  {
+   "i": 169,
+   "L": "big",
+   "t": "LOS RIÑONES",
+   "w": "riñones",
+   "stk": "k:rinon"
+  },
+  {
+   "i": 170,
+   "L": "full",
+   "q": "human kidneys anatomy model",
+   "v": false,
+   "lab": {
+    "t": "TRABAJANDO A TOPE",
+    "w": "trabajando",
+    "st": "stamp"
+   },
+   "stk": "k:calendario",
+   "stkw": "semana"
+  },
+  {
+   "i": 171,
+   "L": "stat",
+   "num": {
+    "to": 140,
+    "suf": " litros",
+    "w": "ciento"
+   },
+   "lab": {
+    "t": "de sangre al día",
+    "w": "sangre",
+    "st": "plain"
+   },
+   "img": "s080"
+  },
+  {
+   "i": 172,
+   "L": "card",
+   "q": "water droplet falling into glass macro",
+   "v": true,
+   "lab": {
+    "t": "GOTA A GOTA",
+    "w": "gota",
+    "st": "stamp"
+   },
+   "stk": "k:sal",
+   "stkw": "sal"
+  },
+  {
+   "i": 173,
+   "L": "hero",
+   "img": "s081",
+   "lab": {
+    "t": "CAMBIAN DE ESTRATEGIA",
+    "w": "estrategia",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:rinon"
+   ],
+   "stkw": "cambian"
+  },
+  {
+   "i": 174,
+   "L": "full",
+   "q": "pouring salt from shaker slow motion",
+   "v": true,
+   "lab": {
+    "t": "SUELTAN SODIO Y AGUA",
+    "w": "sueltan",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 175,
+   "L": "card",
+   "q": "car braking hard on road",
+   "v": true,
+   "lab": {
+    "t": "FRENAN EN SECO",
+    "w": "frenan",
+    "st": "stamp"
+   },
+   "stk": "k:rinon",
+   "stkw": "volumen"
+  },
+  {
+   "i": 176,
+   "L": "flow",
+   "items": [
+    {
+     "r": "o082",
+     "t": "ALDOSTERONA",
+     "w": "aldosterona"
+    },
+    {
+     "r": "k:sal",
+     "t": "GUARDA SODIO",
+     "w": "guardar"
+    }
+   ]
+  },
+  {
+   "i": 177,
+   "L": "full",
+   "q": "digital bathroom scale display closeup",
+   "v": true,
+   "lab": {
+    "t": "YA NO BAJA TAN RÁPIDO",
+    "w": "rápido",
+    "st": "pill"
+   },
+   "stk": "o013",
+   "stkw": "báscula"
+  },
+  {
+   "i": 178,
+   "L": "hero",
+   "img": "s083",
+   "lab": {
+    "t": "NEUTRALIZAN ÁCIDOS",
+    "w": "neutralizan",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:esponja"
+   ],
+   "stkw": "ácidos"
+  },
+  {
+   "i": 179,
+   "L": "card",
+   "q": "factory production line machines",
+   "v": true,
+   "lab": {
+    "t": "FABRICAN AZÚCAR",
+    "w": "fabricar",
+    "st": "stamp"
+   },
+   "stk": "k:cerebro",
+   "stkw": "cerebro"
+  },
+  {
+   "i": 180,
+   "L": "hero",
+   "img": "s084",
+   "lab": {
+    "t": "CASI SOLO EL HÍGADO",
+    "w": "hígado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:higado",
+    "o084"
+   ],
+   "stkw": "trabajo",
+   "stkw2": "hígado"
+  },
+  {
+   "i": 181,
+   "L": "big",
+   "t": "POCOS LO CONOCEN",
+   "w": "pocos",
+   "stk": "k:lupa"
+  },
+  {
+   "i": 182,
+   "L": "full",
+   "q": "uric acid crystals under microscope",
+   "v": false,
+   "lab": {
+    "t": "ÁCIDO ÚRICO",
+    "w": "úrico",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 183,
+   "L": "hero",
+   "img": "s085",
+   "lab": {
+    "t": "SE ACUMULA",
+    "w": "acumula",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:flecha_arriba"
+   ],
+   "stkw": "sangre"
+  },
+  {
+   "i": 184,
+   "L": "card",
+   "q": "man holding painful foot",
+   "v": false,
+   "lab": {
+    "t": "ATAQUES DE GOTA",
+    "w": "gota",
+    "st": "stamp"
+   },
+   "stk": "o086",
+   "stkw": "articulaciones"
+  },
+  {
+   "i": 185,
+   "L": "hero",
+   "img": "s086",
+   "lab": {
+    "t": "DEDO GORDO DEL PIE",
+    "w": "dedo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:aviso"
+   ],
+   "stkw": "peligro"
+  },
+  {
+   "i": 186,
+   "L": "full",
+   "q": "man drinking large water bottle",
+   "v": true,
+   "lab": {
+    "t": "DEMASIADA AGUA",
+    "w": "demasiada",
+    "st": "stamp"
+   },
+   "stk": "k:sal",
+   "stkw": "sal"
+  },
+  {
+   "i": 187,
+   "L": "card",
+   "q": "salt dissolving in glass of water",
+   "v": true,
+   "lab": {
+    "t": "HIPONATREMIA",
+    "w": "hiponatremia",
+    "st": "stamp"
+   },
+   "stk": "k:flecha_abajo",
+   "stkw": "diluye"
+  },
+  {
+   "i": 188,
+   "L": "list",
+   "img": "s088",
+   "items": [
+    {
+     "t": "Confusión",
+     "w": "confusión",
+     "mk": "cross"
+    },
+    {
+     "t": "Convulsiones",
+     "w": "convulsiones",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 189,
+   "L": "stat",
+   "num": {
+    "to": 2,
+    "pre": "1 de ",
+    "w": "dos"
+   },
+   "lab": {
+    "t": "casos graves",
+    "w": "graves",
+    "st": "plain"
+   },
+   "img": "s087"
+  },
+  {
+   "i": 190,
+   "L": "full",
+   "q": "hospital corridor stretcher",
+   "v": true,
+   "lab": {
+    "t": "AL HOSPITAL",
+    "w": "hospital",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 191,
+   "L": "card",
+   "q": "glass of water on wooden table",
+   "v": false,
+   "lab": {
+    "t": "NO ES INOFENSIVA",
+    "w": "inofensiva",
+    "st": "stamp"
+   },
+   "stk": "k:aviso",
+   "stkw": "agua"
+  },
+  {
+   "i": 192,
+   "L": "hero",
+   "img": "s089",
+   "lab": {
+    "t": "CUÁNTA Y CÓMO",
+    "w": "cuánta",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:vaso_agua"
+   ],
+   "stkw": "importa"
+  },
+  {
+   "i": 193,
+   "L": "big",
+   "t": "VOLVER A COMER",
+   "w": "volver",
+   "stk": "k:cubiertos"
+  },
+  {
+   "i": 194,
+   "L": "full",
+   "q": "surprised woman covering mouth",
+   "v": false,
+   "lab": {
+    "t": "LO QUE MÁS SORPRENDE",
+    "w": "sorprende",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 195,
+   "L": "hero",
+   "img": "s090",
+   "lab": {
+    "t": "NO ES EL DÍA 7",
+    "w": "siete",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:calendario"
+   ],
+   "stkw": "momento",
+   "mk": {
+    "type": "cross",
+    "w": "siete"
+   }
+  },
+  {
+   "i": 196,
+   "L": "big",
+   "t": "DÍA 8",
+   "w": "ocho",
+   "stk": "k:aviso"
+  },
+  {
+   "i": 197,
+   "L": "full",
+   "q": "big plate of spaghetti",
+   "v": true,
+   "lab": {
+    "t": "UN PLATO ENORME",
+    "w": "plato",
+    "st": "stamp"
+   },
+   "stk": "k:cubiertos",
+   "stkw": "pasta"
+  },
+  {
+   "i": 198,
+   "L": "card",
+   "q": "spoonful of sugar pouring",
+   "v": true,
+   "lab": {
+    "t": "LA INSULINA SE DISPARA",
+    "w": "dispara",
+    "st": "stamp"
+   },
+   "stk": "k:flecha_arriba",
+   "stkw": "insulina"
+  },
+  {
+   "i": 199,
+   "L": "hero",
+   "img": "s092",
+   "lab": {
+    "t": "ABSORBEN A TODA PRISA",
+    "w": "absorban",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:celula"
+   ],
+   "stkw": "células"
+  },
+  {
+   "i": 200,
+   "L": "list",
+   "img": "s093",
+   "items": [
+    {
+     "t": "Fósforo",
+     "w": "fósforo",
+     "mk": "check"
+    },
+    {
+     "t": "Potasio",
+     "w": "potasio",
+     "mk": "check"
+    },
+    {
+     "t": "Magnesio",
+     "w": "magnesio",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 201,
+   "L": "full",
+   "q": "falling dominoes chain",
+   "v": true,
+   "lab": {
+    "t": "SE DESPLOMAN",
+    "w": "desploman",
+    "st": "stamp"
+   },
+   "stk": "k:flecha_abajo",
+   "stkw": "niveles"
+  },
+  {
+   "i": 202,
+   "L": "card",
+   "q": "vitamin pills on table",
+   "v": false,
+   "lab": {
+    "t": "VITAMINA B1",
+    "w": "vitamina",
+    "st": "pill"
+   },
+   "stk": "o093",
+   "stkw": "gasta"
+  },
+  {
+   "i": 203,
+   "L": "hero",
+   "img": "s094",
+   "lab": {
+    "t": "REALIMENTACIÓN",
+    "w": "realimentación",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:aviso"
+   ],
+   "stkw": "síndrome"
+  },
+  {
+   "i": 204,
+   "L": "full",
+   "q": "doctor looking at chest x-ray",
+   "v": false,
+   "lab": {
+    "t": "CORAZÓN Y CEREBRO",
+    "w": "corazón",
+    "st": "pill"
+   },
+   "stk": "k:pulmones",
+   "stkw": "respiración"
+  },
+  {
+   "i": 205,
+   "L": "hero",
+   "img": "s095",
+   "lab": {
+    "t": "DEBILIDAD ENORME",
+    "w": "debilidad",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:bateria_baja"
+   ],
+   "stkw": "enorme"
+  },
+  {
+   "i": 206,
+   "L": "card",
+   "q": "swollen ankles feet closeup",
+   "v": false,
+   "lab": {
+    "t": "PIERNAS HINCHADAS",
+    "w": "hinchadas",
+    "st": "stamp"
+   },
+   "stk": "k:gota_agua",
+   "stkw": "líquido"
+  },
+  {
+   "i": 207,
+   "L": "list",
+   "img": "s095",
+   "items": [
+    {
+     "t": "Falta de aire",
+     "w": "aire",
+     "mk": "cross"
+    },
+    {
+     "t": "Ritmo extraño",
+     "w": "ritmo",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 208,
+   "L": "full",
+   "q": "antique books library",
+   "v": true,
+   "lab": {
+    "t": "SEGUNDA GUERRA MUNDIAL",
+    "w": "guerra",
+    "st": "stamp"
+   },
+   "stk": "o096",
+   "stkw": "detalle"
+  },
+  {
+   "i": 209,
+   "L": "hero",
+   "img": "s096",
+   "lab": {
+    "t": "HAMBRE EXTREMA",
+    "w": "hambre",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:medico"
+   ],
+   "stkw": "enfermaban"
+  },
+  {
+   "i": 210,
+   "L": "card",
+   "q": "empty hospital bed in ward",
+   "v": false,
+   "lab": {
+    "t": "AL VOLVER A COMER",
+    "w": "volver",
+    "st": "stamp"
+   },
+   "stk": "k:cubiertos",
+   "stkw": "comer"
+  },
+  {
+   "i": 211,
+   "L": "full",
+   "q": "doctors discussing in hospital",
+   "v": true,
+   "lab": {
+    "t": "TIENE RIESGO",
+    "w": "riesgo",
+    "st": "stamp"
+   },
+   "stk": "k:medico",
+   "stkw": "médicos"
+  },
+  {
+   "i": 212,
+   "L": "stat",
+   "num": {
+    "to": 5,
+    "pre": "+",
+    "suf": " días",
+    "w": "cinco"
+   },
+   "lab": {
+    "t": "7 días: de lleno",
+    "w": "siete",
+    "st": "plain"
+   },
+   "img": "s097"
+  },
+  {
+   "i": 213,
+   "L": "hero",
+   "img": "s098",
+   "lab": {
+    "t": "LO PEOR, DESPUÉS",
+    "w": "peor",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:calendario"
+   ],
+   "stkw": "días"
+  },
+  {
+   "i": 214,
+   "L": "full",
+   "q": "adult patient eating meal in hospital bed",
+   "v": true,
+   "lab": {
+    "t": "NO EN EL PRIMER BOCADO",
+    "w": "bocado",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "primer"
+   }
+  },
+  {
+   "i": 215,
+   "L": "card",
+   "q": "small spoon of soup",
+   "v": false,
+   "lab": {
+    "t": "POCO A POCO",
+    "w": "poco",
+    "st": "stamp"
+   },
+   "stk": "k:tubo_analisis",
+   "stkw": "análisis"
+  },
+  {
+   "i": 216,
+   "L": "hero",
+   "img": "s099",
+   "lab": {
+    "t": "LO PAUTA EL MÉDICO",
+    "w": "médico",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:pastillas"
+   ],
+   "stkw": "vitaminas"
+  },
+  {
+   "i": 217,
+   "L": "full",
+   "q": "pizza slice cheese pull",
+   "v": true,
+   "lab": {
+    "t": "NADA DE PIZZA",
+    "w": "pizza",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "celebración"
+   }
+  },
+  {
+   "i": 218,
+   "L": "card",
+   "q": "nurse serving hospital meal tray",
+   "v": true,
+   "lab": {
+    "t": "UNA FASE MÉDICA",
+    "w": "fase",
+    "st": "stamp"
+   },
+   "stk": "k:medico",
+   "stkw": "médica"
+  },
+  {
+   "i": 219,
+   "L": "big",
+   "t": "LA CIENCIA",
+   "w": "ciencia",
+   "stk": "o101"
+  },
+  {
+   "i": 220,
+   "L": "q",
+   "img": "s101",
+   "lab": {
+    "t": "¿Qué sabemos de verdad?",
+    "w": "sabemos"
+   }
+  },
+  {
+   "i": 221,
+   "L": "full",
+   "q": "strong man jogging at sunrise",
+   "v": true,
+   "lab": {
+    "t": "PREPARADO PARA AGUANTAR",
+    "w": "preparado",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "aguantar"
+   }
+  },
+  {
+   "i": 222,
+   "L": "card",
+   "q": "ancient cave paintings",
+   "v": false,
+   "lab": {
+    "t": "TODA LA HISTORIA",
+    "w": "historia",
+    "st": "stamp"
+   },
+   "stk": "o096",
+   "stkw": "hecho"
+  },
+  {
+   "i": 223,
+   "L": "hero",
+   "img": "s101",
+   "lab": {
+    "t": "EFECTOS LEVES",
+    "w": "leves",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:medico"
+   ],
+   "stkw": "supervisados"
+  },
+  {
+   "i": 224,
+   "L": "list",
+   "img": "s102",
+   "items": [
+    {
+     "t": "Cansancio",
+     "w": "cansancio",
+     "mk": "check"
+    },
+    {
+     "t": "Mareo",
+     "w": "mareo",
+     "mk": "check"
+    },
+    {
+     "t": "Dolor de cabeza",
+     "w": "dolor",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 225,
+   "L": "full",
+   "q": "few papers on empty desk",
+   "v": false,
+   "lab": {
+    "t": "POCOS Y PEQUEÑOS",
+    "w": "pocos",
+    "st": "stamp"
+   },
+   "stk": "k:lupa",
+   "stkw": "estudios"
+  },
+  {
+   "i": 226,
+   "L": "card",
+   "q": "luxury wellness spa clinic",
+   "v": false,
+   "lab": {
+    "t": "CLÍNICAS DE AYUNO",
+    "w": "clínicas",
+    "st": "pill"
+   },
+   "stk": "s103",
+   "stkw": "viven"
+  },
+  {
+   "i": 227,
+   "L": "vs",
+   "a": {
+    "r": "k:gota_agua",
+    "t": "AGUA",
+    "w": "agua"
+   },
+   "b": {
+    "r": "k:azucar",
+    "t": "GLUCÓGENO",
+    "w": "glucógeno"
+   },
+   "mid": "+"
+  },
+  {
+   "i": 228,
+   "L": "full",
+   "q": "yo-yo toy going up and down",
+   "v": true,
+   "lab": {
+    "t": "Y VUELVE",
+    "w": "vuelve",
+    "st": "stamp"
+   },
+   "stk": "o105",
+   "stkw": "sabemos"
+  },
+  {
+   "i": 229,
+   "L": "hero",
+   "img": "s105",
+   "lab": {
+    "t": "SIN ESTUDIOS GRANDES",
+    "w": "estudios",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "demuestren",
+   "mk": {
+    "type": "cross",
+    "w": "alargue"
+   }
+  },
+  {
+   "i": 230,
+   "L": "card",
+   "q": "healthy couple walking in park",
+   "v": true,
+   "lab": {
+    "t": "¿PREVIENE? SIN PRUEBAS",
+    "w": "prevenga",
+    "st": "pill"
+   },
+   "stk": "k:escudo",
+   "stkw": "enfermedades"
+  },
+  {
+   "i": 231,
+   "L": "full",
+   "q": "white laboratory mouse",
+   "v": false,
+   "lab": {
+    "t": "SALE DE RATONES",
+    "w": "ratones",
+    "st": "stamp"
+   },
+   "stk": "s106",
+   "stkw": "internet"
+  },
+  {
+   "i": 232,
+   "L": "list",
+   "img": "s106",
+   "items": [
+    {
+     "t": "Células",
+     "w": "células",
+     "mk": "cross"
+    },
+    {
+     "t": "Testimonios",
+     "w": "testimonios",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 233,
+   "L": "hero",
+   "img": "s105",
+   "lab": {
+    "t": "NO ES UNA PRUEBA",
+    "w": "prueba",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "bonita"
+  },
+  {
+   "i": 234,
+   "L": "full",
+   "q": "doctor consulting patient smiling",
+   "v": true,
+   "lab": {
+    "t": "SIEMPRE CON UN MÉDICO",
+    "w": "siempre",
+    "st": "stamp"
+   },
+   "stk": "o107",
+   "stkw": "médico"
+  },
+  {
+   "i": 235,
+   "L": "card",
+   "q": "modern hospital building glass facade",
+   "v": false,
+   "lab": {
+    "t": "EN UN CENTRO SANITARIO",
+    "w": "centro",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "sanitario",
+   "mk": {
+    "type": "check",
+    "w": "mejor"
+   }
+  },
+  {
+   "i": 236,
+   "L": "hero",
+   "img": "s108",
+   "lab": {
+    "t": "NUNCA SIN SU MÉDICO",
+    "w": "nunca",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:aviso"
+   ],
+   "stkw": "personas"
+  },
+  {
+   "i": 237,
+   "L": "list",
+   "img": "s107",
+   "items": [
+    {
+     "t": "Diabetes",
+     "w": "diabetes",
+     "mk": "cross"
+    },
+    {
+     "t": "Embarazo",
+     "w": "embarazada",
+     "mk": "cross"
+    },
+    {
+     "t": "Lactancia",
+     "w": "pecho",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 238,
+   "L": "full",
+   "q": "weekly pill organizer box",
+   "v": false,
+   "lab": {
+    "t": "SI TOMAS MEDICACIÓN",
+    "w": "medicación",
+    "st": "pill"
+   },
+   "stk": "k:corazon",
+   "stkw": "corazón"
+  },
+  {
+   "i": 239,
+   "L": "card",
+   "q": "doctor examining kidney model",
+   "v": false,
+   "lab": {
+    "t": "PROBLEMAS DE RIÑÓN",
+    "w": "riñón",
+    "st": "pill"
+   },
+   "stk": "k:rinon",
+   "stkw": "riñón"
+  },
+  {
+   "i": 240,
+   "L": "hero",
+   "img": "s110",
+   "lab": {
+    "t": "RECAÍDA DISFRAZADA",
+    "w": "recaída",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:aviso"
+   ],
+   "stkw": "reto"
+  },
+  {
+   "i": 241,
+   "L": "full",
+   "q": "woman doing yoga on beach",
+   "v": true,
+   "lab": {
+    "t": "COSAS INCREÍBLES",
+    "w": "increíbles",
+    "st": "pill"
+   },
+   "stk": "k:musculo",
+   "stkw": "cuerpo"
+  },
+  {
+   "i": 242,
+   "L": "card",
+   "q": "test tubes on kitchen table",
+   "v": false,
+   "lab": {
+    "t": "NO ES UN EXPERIMENTO",
+    "w": "experimento",
+    "st": "stamp"
+   },
+   "stk": "s110",
+   "stkw": "convierte",
+   "mk": {
+    "type": "cross",
+    "w": "casa"
+   }
+  },
+  {
+   "i": 243,
+   "L": "hero",
+   "img": "s111",
+   "lab": {
+    "t": "NO ES UN RETO",
+    "w": "reto",
+    "st": "stamp"
+   },
+   "stk": [
+    "o101"
+   ],
+   "stkw": "ciencia",
+   "mk": {
+    "type": "cross",
+    "w": "probar"
+   }
+  },
+  {
+   "i": 244,
+   "L": "full",
+   "q": "woman talking with female doctor",
+   "v": true,
+   "lab": {
+    "t": "HABLA CON UN MÉDICO",
+    "w": "habla",
+    "st": "stamp"
+   },
+   "stk": "k:medico",
+   "stkw": "médico"
+  },
+  {
+   "i": 245,
+   "L": "hero",
+   "img": "s112",
+   "lab": {
+    "t": "¡SUSCRÍBETE!",
+    "w": "suscríbete",
+    "st": "stamp"
+   },
+   "stk": [
+    "o112"
+   ],
+   "stkw": "próximo"
+  },
+  {
+   "i": 246,
+   "L": "full",
+   "q": "man sleeping peacefully at night",
+   "v": true,
+   "lab": {
+    "t": "CADA NOCHE",
+    "w": "noche",
+    "st": "pill"
+   },
+   "stk": "k:cama",
+   "stkw": "pensarlo"
+  },
+  {
+   "i": 247,
+   "L": "hero",
+   "img": "s113",
+   "lab": {
+    "t": "TU CEREBRO LO NOTA",
+    "w": "cerebro",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro"
+   ],
+   "stkw": "primero"
+  }
+ ]
+}

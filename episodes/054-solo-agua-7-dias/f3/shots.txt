@@ -1,0 +1,320 @@
+# PLANOS de 054-solo-agua-7-dias — 248 planos (924 s)
+# Formato: [nº] duración | texto de la voz | dibujos de su escena
+
+## PUNTO 1 — DÍA 1 SOLO AGUA
+Dibujos de este punto: s001 = the man holding a glass of water and pushing away a plate with a sandwich · s002 = the man looking surprised at a slice of watermelon dripping water · o002 = a bowl of soup with steam · s003 = the man pointing at a pie chart where one fifth slice is a plate of food and the rest is a glass · s004 = the man filling a glass at the kitchen tap while a salt shaker walks away · s005 = the man comparing a salty bag of crisps with a glass of tap water on a scale · o005 = a salt shaker with a small crown · s006 = the man opening a small pantry door on his belly showing a liver with sugar cubes inside · s007 = the man watching a thermometer-like gauge labelled insulin going down · o007 = cartoon kidney holding a salt crystal · s008 = the man looking at two cartoon kidneys letting go of salt crystals followed by water drops · s009 = the man walking quickly towards a bathroom door, holding a glass of water · s010 = the man holding his growling stomach and looking at a wall clock at lunchtime · o010 = a wall clock pointing at two o'clock · s011 = the man rubbing his temples next to an empty coffee cup and a sugar cube · s012 = the man balancing a glass of water in one hand and a salt shaker in the other
+(también circle_01 = the man: the man pouring a big glass of water next to an empty plate with a knife and fork)
+[0] 3.6s | Día uno. Solo agua. Ni un bocado, ni un zumo, | s001
+[1] 3.3s | ni un café con leche. Y lo primero que pasa te va a sorprender: | s001
+[2] 3.6s | aunque bebas lo mismo que siempre, a tu cuerpo le llega menos agua. | s001
+[3] 2.8s | ¿Cómo puede ser? Porque la comida también es agua. | s002,o002
+[4] 4.2s | La fruta, la verdura, la sopa y hasta el pan llevan agua dentro. | s002,o002
+[5] 5.4s | Según la Clínica Mayo, cerca de una quinta parte del agua que tomas cada día te llega con la comida. | s003
+[6] 3.4s | Así que, aunque llenes el vaso, ya has perdido una fuente. | s004
+[7] 3.6s | Y con la comida se va otra cosa que casi nadie tiene en cuenta: | s004
+[8] 3.7s | la sal. La mayor parte del sodio que tomas viene en lo que comes, | s004,s005,o005
+[9] 5.4s | y el agua del grifo apenas lleva. Por dentro, tu cuerpo hace lo de siempre cuando no come: | s005,o005,s006
+[10] 4.7s | tira de su reserva de azúcar, el glucógeno, que guarda en el hígado y en los músculos. | s006,s007,o007
+[11] 3.5s | Pero hay un cambio que se nota enseguida. Tu insulina baja. | s007,o007
+[12] 2.7s | Y la insulina no solo sirve para guardar azúcar: | s007,o007
+[13] 2.4s | también ayuda a tus riñones a retener sodio. | s007,o007
+[14] 5.0s | Cuando baja, tus riñones sueltan más sodio, y el sodio se lleva agua detrás. | s008
+[15] 4.3s | Esa es una de las explicaciones que dan los científicos, aunque no la única. | s008
+[16] 3.1s | El resultado sí está claro: vas más al baño. | s008,s009
+[17] 4.2s | Mucho más. Es el primer día y tu cuerpo ya está soltando líquido. | s009,s010,o010
+[18] 3.8s | Además, es probable que notes hambre justo a las horas en que sueles comer, | s010,o010
+[19] 3.6s | porque tu estómago tiene horario, y quizá un dolor de cabeza. | s010,o010,s011
+[20] 3.8s | Los médicos lo achacan a tres cosas: el azúcar un poco más bajo, | s011
+[21] 3.9s | algo de deshidratación y, si tomas café, la falta de cafeína. | s011,s012
+[22] 5.1s | ¿Qué significa esto para ti? Que desde el primer día, esta historia no va solo de comida. | s012
+[23] 1.4s | Va de agua y de sal. | s012
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[24] 0.9s | Día dos. | s013,o013
+
+## PUNTO 2 — DÍA 2 LA BÁSCULA ENGAÑA
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s014 = the man holding a small piece of fat in one hand and a big water drop in the other · s015 = the man holding a sugar cube with four water drops stuck to it · o015 = one sugar cube next to four water drops · s016 = the man squeezing a big yellow sponge and water pouring out · s017 = the man waving goodbye to a banana-shaped potassium symbol floating away with a water drop · o017 = a big fat storage jar, almost full · s018 = the man pointing at a scale with a big question mark above it · s019 = the man looking at a glass of dark yellow liquid next to a light one, thinking · s020 = the man eating a plate of rice while a sponge refills with water beside him · o020 = a sponge soaking up water · s021 = the man shrugging next to a chalkboard with a simple chemistry flask drawing · s022 = the man holding two weights, one labelled with a water drop and one with a fat drop
+(también circle_02 = the man: the man standing on a bathroom scale looking surprised while water drops fly off him)
+[25] 2.2s | Te subes a la báscula y no te lo crees. | s013,o013
+[26] 3.5s | Ha bajado. Y bastante. En muchas personas, | s013,o013
+[27] 4.9s | los primeros días de ayuno el peso cae deprisa, mucho más deprisa que con cualquier dieta. | s013,o013
+[28] 3.7s | ¿Es grasa? Muy poca. Lo que se ha ido es, sobre todo, | s014
+[29] 4.7s | agua. Te explico el truco. Tu cuerpo no guarda el glucógeno en seco. | s014
+[30] 3.3s | Lo guarda empapado. Por cada gramo de glucógeno, | s015,o015
+[31] 3.6s | tus células guardan unos tres o cuatro gramos de agua pegados a él. | s015,o015,s016
+[32] 3.1s | Es como una esponja. Cuando tu hígado vacía su despensa, | s016
+[33] 4.8s | y tus músculos van gastando parte de la suya, esa esponja se escurre y el agua | s016
+[34] 3.2s | sale por la orina. Y con ella se va también potasio, | s016,s017,o017
+[35] 3.4s | que viaja junto al glucógeno. La grasa sí se está usando, | s017,o017
+[36] 4.1s | claro, pero despacio, porque es una reserva enorme y muy concentrada. | s017,o017
+[37] 2.8s | Por eso la báscula engaña tanto al principio. | s017,o017,s018
+[38] 2.9s | Y otra pista de lo que está pasando es tu orina. | s018
+[39] 4.5s | Con tanto líquido saliendo y sin el agua de la comida, puede volverse más oscura, | s019
+[40] 4.7s | una señal de que vas justo de agua. Y aquí viene la parte que nadie quiere oír. | s019,s020,o020
+[41] 5.0s | Cuando vuelves a comer, el glucógeno se rellena, el agua vuelve con él y parte de | s020,o020
+[42] 4.1s | ese peso regresa en pocos días. No es que hayas hecho algo mal. | s020,o020,s021
+[43] 5.1s | Es química. Los investigadores que estudian las dietas muy estrictas lo llaman la ilusión | s021
+[44] 3.6s | de la pérdida de peso fácil. Para ti, la lección es clara: | s021,s022
+[45] 3.5s | los kilos que se van en dos días no son los kilos que te preocupan. | s022
+[46] 1.9s | Son agua, y el agua vuelve. | s022
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[47] 0.9s | Día tres. | s023
+
+## PUNTO 3 — DÍA 3 MAREO Y SALES
+Dibujos de este punto: s023 = the man sitting up in bed and holding his head with little stars spinning around · s024 = the man leaning with one hand against a wall, eyes closed · s025 = the man reading a big clipboard with a bar showing one in four people · o025 = four little people icons, one of them highlighted · s026 = the man looking at a blood vessel tube that is half empty · s027 = the man standing while an arrow shows blood going down towards his legs · o027 = a pressure gauge with the needle low · s028 = the man with a small worried brain floating above his head receiving fewer drops · s029 = the man stepping out of a steamy hot shower and feeling dizzy · s030 = the man juggling three balls labelled Na, K and Mg · s031 = the man holding a glass of water with tiny lightning sparks inside it · o031 = a lightning bolt inside a water drop · s032 = the man holding his calf with a cramp, a little lightning bolt on the muscle · s033 = the man pointing at a warning sign next to a half empty salt shaker · s034 = the man carefully sitting on the edge of the bed before standing up
+(también circle_03 = the man: the man standing up from his bed and holding his head, dizzy stars spinning around him)
+[48] 4.1s | Te levantas de la cama, te pones de pie y, de repente, todo da vueltas. | s023
+[49] 2.6s | Ves puntitos. Tienes que agarrarte a la pared. | s023,s024
+[50] 3.4s | Es uno de los efectos más comunes del ayuno con solo agua. | s024
+[51] 5.0s | En una revisión de casi ochocientos ayunos hechos bajo control médico en una clínica de California, | s025,o025
+[52] 5.5s | más de una de cada cuatro personas tuvo ese mareo de cuando parece que te vas a desmayar. | s025,o025
+[53] 3.6s | ¿Por qué pasa? Por todo lo que has perdido estos dos días. | s026
+[54] 4.2s | Menos sodio significa menos líquido dentro de tus vasos sanguíneos. | s026
+[55] 2.8s | Y menos líquido significa menos presión. | s027,o027
+[56] 3.8s | Cuando te levantas, la gravedad tira de tu sangre hacia las piernas. | s027,o027
+[57] 5.5s | Normalmente tu cuerpo lo corrige en un segundo, apretando los vasos y acelerando un poco el corazón. | s027,o027,s028
+[58] 4.7s | Pero si te falta volumen, durante un instante a tu cerebro le llega menos sangre. | s028
+[59] 2.8s | Los médicos lo llaman hipotensión ortostática. | s028,s029
+[60] 5.2s | Y empeora con el calor, con una ducha muy caliente o si te levantas de golpe. | s029
+[61] 4.9s | Aquí entran en juego tres minerales que quizá solo conocías de las etiquetas de las bebidas: | s029,s030
+[62] 2.7s | el sodio, el potasio y el magnesio. | s030
+[63] 4.0s | Son electrolitos, minerales con carga eléctrica disueltos en tu sangre. | s030,s031,o031
+[64] 2.6s | El sodio controla cuánta agua guardas. | s031,o031
+[65] 4.0s | El potasio y el magnesio hacen que tus nervios y tus músculos funcionen bien. | s031,o031
+[66] 2.6s | Y no comes nada que te los reponga. | s032
+[67] 4.6s | Por eso también pueden aparecer calambres o una debilidad rara en las piernas. | s032
+[68] 4.9s | Lo que significa para ti: ese mareo no es la señal de que el ayuno está funcionando. | s033
+[69] 2.7s | Es la señal de que te falta volumen y te faltan sales. | s033
+[70] 3.6s | Y una caída al levantarte puede hacer mucho daño. | s034
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[71] 1.0s | Día cuatro. | s035,o035
+
+## PUNTO 4 — DÍA 4 ALIENTO CETÓNICO
+Dibujos de este punto: s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s036 = the man holding a toothbrush and shaking his head, a liver turning fat drops into little energy balls · s037 = the man pointing at a cartoon brain eating small energy balls instead of sugar cubes · o037 = cartoon brain with a fuel pump · s038 = the man showing a pie chart with two thirds coloured in · s039 = the man holding a nail polish remover bottle with a surprised face · s040 = the man breathing out while tiny dots travel from his chest out of his mouth · o040 = cartoon pair of lungs · s041 = the man blowing into a small handheld breath meter · s042 = the man with a dry tongue looking at an empty glass · s043 = the man holding a small bottle with an acid warning symbol, calm face · o043 = a balance scale perfectly level · s044 = the man holding a glucose meter next to a red alarm light · s045 = the man shaking his head at a calendar with seven crossed days, a stethoscope beside it · s046 = the man smiling and holding a simple chemistry flask
+(también circle_04 = the man: the man covering his mouth with his hand, a small fruity cloud coming out, a nail polish remover bottle beside him)
+[72] 3.2s | Alguien se acerca a hablarte y pone una cara rara. | s035,o035
+[73] 3.0s | Tu aliento ha cambiado. Huele afrutado, dulzón, | s035,o035
+[74] 3.3s | y algunas personas dicen que huele a quitaesmalte. | s035,o035
+[75] 2.7s | No es que te hayas olvidado de lavarte los dientes. | s036
+[76] 5.0s | Es tu metabolismo. Sin comida, tu hígado convierte la grasa en unas moléculas llamadas | s036
+[77] 4.8s | cuerpos cetónicos, que sirven de combustible a tu cerebro y a tus músculos. | s036
+[78] 4.8s | Tu cerebro, que normalmente vive casi solo de azúcar, va sacando de ellas una parte cada | s037,o037
+[79] 3.5s | vez mayor de su energía. En ayunos de varias semanas, | s037,o037,s038
+[80] 4.5s | los estudios clásicos vieron que podían cubrir hasta dos tercios de lo que necesita. | s038
+[81] 3.8s | Una de ellas se rompe sola y se convierte en acetona. | s039
+[82] 3.4s | Sí, la misma sustancia que lleva el quitaesmalte. | s039
+[83] 4.9s | La acetona es tan pequeña que pasa de tu sangre a tus pulmones y la sueltas | s040,o040
+[84] 2.5s | al respirar. El dato curioso: | s040,o040,s041
+[85] 4.7s | durante mucho tiempo, los médicos detectaban las cetonas oliendo el aliento del paciente. | s041
+[86] 3.0s | Hoy hay hasta aparatos que miden la acetona del aliento. | s041
+[87] 3.0s | Y como no comes ni masticas, tu boca fabrica menos saliva, | s041,s042
+[88] 2.6s | y la boca seca también ayuda al mal olor. | s042
+[89] 2.4s | Pero hay algo importante detrás de ese olor. | s043,o043
+[90] 4.9s | Las cetonas son ácidos. En una persona sana, el cuerpo las mantiene a raya y no | s043,o043,s044
+[91] 3.4s | pasa nada grave. En una persona con diabetes de tipo uno, | s044
+[92] 4.6s | en cambio, pueden acumularse sin freno y provocar una cetoacidosis, | s044
+[93] 3.5s | una urgencia médica. Por eso, si tienes diabetes, | s044,s045
+[94] 3.0s | un ayuno así nunca es algo para hacer por tu cuenta. | s045
+[95] 5.1s | Lo que significa para ti: ese olor es la prueba de que tu cuerpo ha cambiado de combustible. | s045
+[96] 3.3s | No es suciedad. Es química saliendo por tu boca. Día | s045,s046
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[97] 0.8s | cinco. | s047,o047
+
+## PUNTO 5 — DÍA 5 TU CORAZÓN
+Dibujos de este punto: s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s048 = the man looking at a heart monitor with an irregular zigzag line · s049 = the man holding a magnifying glass over a small bottle labelled P · s050 = the man tying a reminder string on his finger · o050 = a phosphorus symbol P inside a circle · s051 = the man with a hand on his chest and a jumping heart above him · s052 = the man wearing a blood pressure cuff on his arm looking at the gauge · s053 = the man pointing at a bar chart with a tall bar going down · o053 = a hospital bed · s054 = the man lying in a hospital bed with a clipboard and a pill box next to him · s055 = the man holding a pill box and a glass of water with a dizzy face · s056 = the man looking at a tiny stack of papers through a magnifying glass · s057 = the man holding a test tube rack with blood sample tubes · o057 = a balance scale with salt on one side and a heart on the other
+(también circle_05 = the man: the man holding a big red heart with a heartbeat line and a small lightning bolt)
+[98] 1.8s | Tu corazón sigue latiendo como siempre. | s047,o047
+[99] 3.5s | O casi. Cada latido es una pequeña descarga eléctrica, | s047,o047
+[100] 4.3s | y esa electricidad depende de los mismos minerales de los que te hablaba: | s047,o047
+[101] 5.2s | el potasio y el magnesio. Según la Biblioteca Nacional de Medicina de Estados Unidos, | s047,o047,s048
+[102] 3.6s | cuando el potasio baja demasiado, el corazón puede perder el ritmo. | s048
+[103] 2.8s | Y con el magnesio pasa algo parecido. | s049
+[104] 2.9s | Llevas cinco días sin comer nada que los reponga. | s049
+[105] 3.9s | Y hay otro mineral que vigilan los médicos aunque casi nadie lo conoce: | s049
+[106] 4.8s | el fósforo. Guárdate su nombre, porque al final del vídeo será el protagonista. | s049,s050,o050
+[107] 4.9s | En la revisión de la clínica de California, aproximadamente una de cada nueve personas notó | s051
+[108] 4.8s | palpitaciones, esa sensación de que el corazón da un vuelco o va a saltos. | s051
+[109] 4.4s | Ahora, la parte que sorprende. En los estudios hechos en clínicas de ayuno, | s051,s052
+[110] 4.8s | la tensión arterial suele bajar. En un estudio con ciento setenta y cuatro personas con | s052,s053,o053
+[111] 5.0s | la tensión alta, tras unos diez días de ayuno con solo agua y vigilancia médica diaria, | s053,o053
+[112] 3.3s | la gran mayoría acabó con la tensión por debajo del límite. | s053,o053
+[113] 2.5s | Suena genial, ¿verdad? Pero ojo. | s054
+[114] 4.8s | Esos pacientes estaban ingresados, con médicos que vigilaban todos los días y ajustaban | s054
+[115] 4.6s | las pastillas. Si tomas medicación para la tensión y le sumas un ayuno, | s054,s055
+[116] 3.6s | la tensión puede bajar demasiado. Y eso devuelve los mareos, | s055
+[117] 3.6s | multiplicados. Además, esos estudios son pequeños, | s055,s056
+[118] 3.9s | y muchas veces los hacen las mismas clínicas que ofrecen el ayuno. | s056
+[119] 5.0s | Lo que significa para ti: tu corazón aguanta mucho, pero depende de un equilibrio fino de | s056
+[120] 5.3s | sales. Y ese equilibrio, durante un ayuno, solo se puede vigilar con análisis. | s056,s057,o057
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[121] 1.1s | Día seis. | s058
+
+## PUNTO 6 — DÍA 6 SUEÑO Y ÁNIMO
+Dibujos de este punto: s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s059 = the man yawning and dragging himself with a low battery icon above him · o059 = an empty battery icon · s060 = the man holding his stomach with a slightly green face · s061 = the man sitting in bed with an alarm bell ringing above his head · o061 = a ringing alarm bell · s062 = the man holding a flashlight and searching inside an empty fridge · s063 = the man calmly reading a book with a crossed out hunger icon · s064 = the man looking at a clock while a little hunger hormone character rises like a wave · o064 = simple wave chart going up and down · s065 = the man surfing a small wave and holding a fork and knife · s066 = the man drinking a cup of broth with a small glass of juice beside him · s067 = the man smiling next to ten people icons, nine of them highlighted · s068 = the man frowning with crossed arms and a small storm cloud above his head · o068 = a small storm cloud · s069 = the man smiling on a cloud while a small low potassium warning appears · s070 = the man holding a blood test report next to a small happy face icon crossed out
+(también circle_06 = the man: the man lying awake in bed at night with wide open eyes, an alarm clock showing three o'clock)
+[122] 3.7s | Son las tres de la mañana y estás con los ojos abiertos como platos. | s058
+[123] 3.8s | No tienes sueño. Y, sin embargo, por el día estás agotado. | s058,s059,o059
+[124] 4.9s | En la revisión de casi ochocientos ayunos, casi la mitad de las personas se sintió muy cansada, | s059,o059
+[125] 3.2s | y una de cada tres tuvo problemas para dormir. | s059,o059
+[126] 3.3s | También fueron frecuentes las náuseas y el dolor de cabeza. | s060
+[127] 4.9s | ¿Por qué no duermes si estás tan cansado? Una de las ideas que manejan los científicos es que, | s060,s061,o061
+[128] 3.3s | sin comida, tu cuerpo sube algunas hormonas de alerta. | s061,o061
+[129] 2.9s | Tiene sentido si lo piensas como lo pensaría tu cuerpo: | s062
+[130] 3.2s | si no hay comida, más vale estar despierto y buscarla. | s062
+[131] 3.6s | Y aquí llega lo más curioso. Muchas personas cuentan que, | s062,s063
+[132] 3.4s | pasados los primeros días, el hambre casi desaparece. | s063
+[133] 3.5s | Según algunos estudios, la hormona del hambre, la grelina, | s064,o064
+[134] 4.0s | sube en oleadas a las horas en que sueles comer y luego vuelve a bajar, | s064,o064
+[135] 4.1s | aunque no comas nada. El hambre va por olas, no crece sin parar. | s064,o064,s065
+[136] 2.8s | En un estudio alemán con más de mil cuatrocientas personas, | s065,s066
+[137] 4.0s | que ayunaban en una clínica tomando solo un poco de caldo y zumo, | s066
+[138] 2.9s | más de nueve de cada diez dijeron que no sentían hambre, | s067
+[139] 2.6s | y muchas se notaban de mejor humor. | s067
+[140] 4.4s | Pero ese estudio lo hizo la propia clínica, y no era un ayuno de solo agua. | s068,o068
+[141] 4.0s | Además, el primer y el segundo día suelen ser justo lo contrario: | s068,o068
+[142] 3.0s | irritabilidad, mal genio, cero paciencia. | s068,o068
+[143] 5.0s | Lo que significa para ti: cómo te sientes no es una buena guía de cómo estás por dentro. | s069
+[144] 2.6s | Puedes sentirte en las nubes con el potasio bajo. | s069
+[145] 2.8s | Y puedes sentirte fatal sin que pase nada grave. | s069,s070
+[146] 4.9s | Por eso, en los ayunos con supervisión, mandan los análisis, no las sensaciones. | s070
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[147] 1.3s | Día siete. | s071
+
+## PUNTO 7 — DÍA 7 AUTOFAGIA
+Dibujos de este punto: s071 = the man crossing off the seventh day on a wall calendar · s072 = the man looking through a magnifying glass at a cell taking apart old pieces · o072 = a recycling symbol inside a cell · s073 = the man holding a gold medal and looking at a small yeast cell · s074 = the man pointing at a lab mouse next to a petri dish · o074 = a petri dish · s075 = the man scratching his head in front of a microscope with a question mark · s076 = the man holding a stop sign in front of a phone showing a clock and a magic wand · s077 = the man looking at a small group of round white blood cells with a mouse beside them · o077 = cartoon white blood cell with a small shield · s078 = the man holding a cracked shield · s079 = the man holding a big question mark and a magnifying glass
+(también circle_07 = the man: the man looking through a big magnifying glass at a giant cell with a recycling symbol inside)
+[148] 4.9s | Una semana. Y seguro que has oído que a estas alturas tus células se están limpiando por | s071
+[149] 2.7s | dentro. Hablemos de eso con cuidado. | s071,s072,o072
+[150] 3.8s | Se llama autofagia, que significa comerse a uno mismo. | s072,o072
+[151] 5.5s | Es un sistema real: tus células desmontan piezas viejas o rotas y reciclan el material. | s072,o072
+[152] 5.3s | Es tan importante que en dos mil dieciséis le dieron el Premio Nobel de Medicina a Yoshinori Ohsumi, | s073
+[153] 5.0s | que la estudió en levaduras. Y el ayuno es uno de los estímulos más potentes que se conocen | s073,s074,o074
+[154] 4.7s | para activarla. El problema es que casi todo lo que sabemos viene de levaduras, | s074,o074
+[155] 3.7s | de células en el laboratorio y de animales como los ratones. | s074,o074
+[156] 4.8s | En personas es muy difícil medirla, porque haría falta sacar trocitos de tejido. | s075
+[157] 4.3s | Los científicos intentan medirla de forma indirecta, con señales en la sangre, | s075
+[158] 3.0s | pero esas señales todavía no son del todo fiables. | s075,s076
+[159] 5.2s | Así que, cuando alguien te dice que la autofagia empieza a tal hora exacta y te rejuvenece, | s076
+[160] 2.8s | está diciendo más de lo que la ciencia ha demostrado. | s076
+[161] 2.4s | Con el sistema inmune pasa algo parecido. | s077,o077
+[162] 3.4s | Un estudio de dos mil diecinueve, hecho sobre todo en ratones, | s077,o077
+[163] 5.8s | vio que al dejar de comer bajaban en la sangre unos glóbulos blancos relacionados con la inflamación. | s077,o077
+[164] 3.7s | Interesante, pero no es lo mismo que decir que el ayuno te protege. | s078
+[165] 4.1s | De hecho, cuando la falta de comida se alarga, ocurre lo contrario: | s078
+[166] 2.4s | la desnutrición debilita tus defensas. | s078
+[167] 3.9s | Lo que significa para ti: la autofagia es real y fascinante, | s079
+[168] 3.8s | pero hoy es una pregunta abierta en humanos, no una promesa. | s079
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[169] 1.6s | Los riñones. Llevan | s080,o080
+
+## PUNTO 8 — LOS RIÑONES A TOPE
+Dibujos de este punto: s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s081 = the man watching two kidneys letting salt crystals go · s082 = the man watching a kidney holding a stop sign and keeping a salt crystal · o082 = a hormone messenger envelope · s083 = the man watching a kidney with a small sponge cleaning acid drops · s084 = the man watching a kidney making sugar cubes like a small factory · o084 = cartoon kidney wearing a chef hat · s085 = the man looking at small crystals piling up in a blood vessel · s086 = the man holding his red, sore big toe with a pained face · o086 = a foot with a red big toe · s087 = the man drinking from a huge jug of water with a worried face · s088 = the man holding a glass where salt dissolves and disappears · s089 = the man holding a measuring cup of water with a careful face
+(también circle_08 = the man: the man hugging two big cartoon kidneys with water drops and a salt shaker around them)
+[170] 4.2s | una semana trabajando como nunca, y casi nadie se acuerda de ellos. | s080,o080
+[171] 3.4s | Tus riñones filtran unos ciento cuarenta litros de sangre al día, | s080,o080
+[172] 4.6s | y deciden, gota a gota, cuánta agua y cuánta sal se quedan. | s080,o080,s081
+[173] 2.3s | Durante el ayuno cambian de estrategia. | s081
+[174] 3.7s | Los primeros días, como te contaba, sueltan sodio y agua. | s081,s082,o082
+[175] 5.2s | Pero pasados unos tres o cuatro días, notan que el volumen baja y frenan en seco: | s082,o082
+[176] 4.4s | una hormona llamada aldosterona les ordena guardar todo el sodio que puedan. | s082,o082,s083
+[177] 1.9s | Por eso la báscula ya no baja tan rápido. | s083
+[178] 4.9s | Y no es lo único. Los riñones también neutralizan los ácidos que suben con las cetonas. | s083,s084,o084
+[179] 4.2s | Y, con los días, empiezan a fabricar azúcar para el cerebro, | s084,o084
+[180] 3.2s | un trabajo que normalmente hace casi solo el hígado. | s084,o084
+[181] 2.2s | Ahora, el dato que pocos conocen: | s085
+[182] 3.8s | el ácido úrico. Las cetonas compiten con él para salir por la orina, | s085
+[183] 4.3s | así que se acumula en la sangre. En estudios antiguos con ayunos muy largos, | s085,s086,o086
+[184] 4.8s | algunas personas sufrieron ataques de gota, ese dolor intenso en las articulaciones, | s086,o086
+[185] 4.6s | sobre todo en el dedo gordo del pie. Y un último peligro que parece contradictorio: | s086,o086,s087
+[186] 4.3s | beber demasiada agua. Si bebes litros y litros sin tomar nada de sal, | s087
+[187] 3.1s | el sodio que te queda se diluye. Es la hiponatremia, | s087,s088
+[188] 3.8s | y en casos graves puede provocar confusión o convulsiones. | s088
+[189] 4.8s | En la revisión de la clínica de California, uno de los dos casos graves fue justamente este, | s088
+[190] 3.5s | y necesitó ir al hospital. Lo que significa para ti: | s088,s089
+[191] 3.4s | en un ayuno de solo agua, el agua no es inofensiva. | s089
+[192] 1.8s | Importa cuánta y cómo. | s089
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[193] 1.1s | Volver a comer. | s090
+
+## PUNTO 9 — VOLVER A COMER CUIDADO
+Dibujos de este punto: s090 = the man holding a calendar page with the number eight and a warning sign · s091 = the man sitting in front of a huge plate of pasta with a fork in his hand · o091 = a huge plate of spaghetti · s092 = the man watching a gauge labelled insulin shoot up · s093 = the man watching three mineral balls labelled P, K and Mg falling down a slide · o093 = a vitamin B1 pill · s094 = the man holding a book titled refeeding with a warning sign on the cover · s095 = the man sitting on a sofa with puffy feet and holding his chest, tired face · s096 = the man looking at an old black and white history book · o096 = an old history book · s097 = the man pointing at a calendar with five days circled · s098 = the man looking at a calendar with seven crossed days and an arrow to the next days · s099 = the man in a hospital bed eating a small bowl of soup with a spoon, a blood test tube beside him · o099 = a small bowl of soup · s100 = the man pushing away a pizza box and holding a small bowl
+(también circle_09 = the man: the man sitting in front of a huge plate of pasta with a yellow warning sign next to it)
+[194] 2.7s | Y aquí llega la parte que más sorprende a la gente. | s090
+[195] 3.6s | El momento más delicado de un ayuno largo no es el día siete. | s090,s091,o091
+[196] 2.7s | Es el día ocho. Cuando vuelves a comer. | s091,o091
+[197] 3.1s | Imagina que te sientas delante de un plato enorme de pasta. | s091,o091,s092
+[198] 3.9s | Tu cuerpo recibe de golpe un montón de azúcar y tu insulina se dispara. | s092
+[199] 3.9s | Y la insulina hace que tus células absorban, a toda prisa, | s092
+[200] 4.8s | los minerales que quedan en tu sangre: el fósforo, el potasio y el magnesio. | s092,s093,o093
+[201] 4.7s | Como estaban bajos después de días sin reponerlos, sus niveles en sangre se desploman. | s093,o093
+[202] 4.9s | Además, tu cuerpo gasta de golpe la poca vitamina B uno que le quedaba. | s093,o093
+[203] 2.8s | A todo esto se le llama síndrome de realimentación. | s094
+[204] 3.7s | Y puede afectar al corazón, a la respiración y al cerebro. | s094,s095
+[205] 4.2s | Al principio quizá no notes nada. Después pueden llegar una debilidad enorme, | s095
+[206] 3.3s | las piernas hinchadas porque el cuerpo retiene líquido de golpe, | s095
+[207] 2.9s | falta de aire o un ritmo del corazón extraño. | s095
+[208] 3.3s | Se describió con detalle después de la Segunda Guerra Mundial, | s096,o096
+[209] 3.8s | cuando se vio que algunas personas que habían pasado hambre extrema enfermaban, | s096,o096
+[210] 3.5s | o incluso morían, justo después de volver a comer. | s096,o096,s097
+[211] 4.9s | Los médicos consideran que tiene riesgo cualquier persona que ha comido muy poco o nada durante más | s097
+[212] 4.1s | de cinco días. Siete días con solo agua entran de lleno. | s097,s098
+[213] 3.3s | Y lo peor suele llegar en los primeros días tras volver a comer, | s098
+[214] 3.3s | no en el primer bocado. Por eso, en los hospitales, | s098,s099,o099
+[215] 3.7s | la comida se reintroduce poco a poco, con análisis de sangre y, | s099,o099
+[216] 3.8s | si hace falta, con vitaminas y minerales que el médico pauta. | s099,o099
+[217] 4.4s | Lo que significa para ti: salir de un ayuno largo no es una celebración con pizza. | s100
+[218] 2.2s | Es una fase médica en sí misma. | s100
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[219] 0.9s | La ciencia. | s101,o101
+
+## PUNTO 10 — LA CIENCIA QUÉ DICE
+Dibujos de este punto: s101 = the man reading a big open book next to a microscope · o101 = a microscope · s102 = the man holding a checklist with ticks for tiredness, dizziness and headache · s103 = the man looking at a small stack of studies with a price tag on top · s104 = the man standing on a scale holding a big water drop · s105 = the man looking at an empty shelf with a question mark · o105 = a large question mark · s106 = the man shaking his head at a phone showing a mouse and a smiling influencer face · s107 = the man sitting with a stethoscope and a clipboard on a desk in front of him · o107 = a stethoscope · s108 = the man holding a list with icons of a glucose meter, a baby bottle and a pill box · s109 = the man holding a cartoon kidney and a heart with a careful face · s110 = the man holding a stop sign in front of a challenge trophy
+(también circle_10 = the man: the man reading a big open book next to a microscope and a checklist)
+[220] 2.4s | Después de esta semana, ¿qué sabemos de verdad? | s101,o101
+[221] 3.9s | Sabemos que el cuerpo humano está preparado para aguantar días sin comer. | s101,o101,s102
+[222] 2.3s | Lo ha hecho durante toda nuestra historia. | s102
+[223] 4.0s | Sabemos que en ayunos supervisados la mayoría de efectos son leves: | s102
+[224] 3.9s | cansancio, mareo, dolor de cabeza, mal dormir. | s102
+[225] 3.8s | Pero también sabemos que los estudios son pocos, a menudo pequeños, | s103
+[226] 3.5s | y que muchos los hacen clínicas que viven de ofrecer ayunos. | s103
+[227] 5.5s | Y sabemos algo muy claro: casi toda la pérdida de peso del principio es agua y glucógeno, | s104
+[228] 2.9s | y vuelve. Y hay cosas que todavía no sabemos. | s104,s105,o105
+[229] 5.0s | No hay estudios grandes y largos que demuestren que ayunar una semana con solo agua alargue la vida o | s105,o105
+[230] 2.3s | prevenga enfermedades en personas sanas. | s105,o105
+[231] 3.3s | Mucho de lo que circula por internet sale de ratones, | s106
+[232] 3.7s | de células o de testimonios, y una historia personal, | s106
+[233] 2.5s | por bonita que sea, no es una prueba. | s106
+[234] 4.9s | Las revisiones médicas insisten en que un ayuno así debe hacerse siempre con un médico | s107,o107
+[235] 3.1s | y, mejor aún, en un centro sanitario. | s107,o107
+[236] 3.4s | Y hay personas que no deberían hacerlo nunca sin su médico: | s108
+[237] 3.6s | si tienes diabetes, si estás embarazada o dando el pecho, | s108
+[238] 4.6s | si tomas medicación, sobre todo para la tensión, el azúcar o el corazón, | s108,s109
+[239] 4.9s | si tienes problemas de riñón, y muy especialmente si has tenido algún trastorno de la conducta | s109
+[240] 4.7s | alimentaria. En ese caso, un ayuno puede ser una recaída disfrazada de reto. | s109,s110
+[241] 3.9s | Lo que significa para ti: tu cuerpo es capaz de cosas increíbles, | s110
+[242] 3.6s | pero eso no lo convierte en un experimento para hacer en casa. | s110
+
+## PUNTO intro/cierre
+Dibujos de este punto: s013 = the man standing on a bathroom scale with his mouth open in surprise · o013 = a bathroom scale display with a down arrow · s023 = the man sitting up in bed and holding his head with little stars spinning around · s035 = the man breathing out a small green fruity cloud and looking embarrassed · o035 = a nail polish remover bottle · s047 = the man holding a big red heart with a small lightning bolt on it · o047 = a heartbeat line on a small monitor · s058 = the man lying in bed with wide open eyes, a clock showing three o'clock · s071 = the man crossing off the seventh day on a wall calendar · s080 = the man pointing at two big cartoon kidneys working with a small filter · o080 = a big water jug · s090 = the man holding a calendar page with the number eight and a warning sign · s101 = the man reading a big open book next to a microscope · o101 = a microscope · s111 = the man talking to a friendly doctor's stethoscope on a table, holding a question mark · s112 = the man pressing a big red subscribe button · o112 = a big red subscribe button · s113 = the man sleeping peacefully on a pillow with a small glowing brain above him
+[243] 4.2s | Esto es lo que describe la ciencia, no un reto para probar por tu cuenta. | s111
+[244] 4.5s | Si tienes dudas sobre la comida, el peso o el ayuno, habla con un médico. | s111,s112,o112
+[245] 5.0s | Si te ha gustado, suscríbete: en el próximo vídeo vamos a ver qué le pasa a tu cuerpo cuando | s112,o112
+[246] 3.5s | dejas de hacer otra cosa que haces cada noche sin pensarlo. | s112,o112,s113
+[247] 4.3s | Y te adelanto que tu cerebro es el primero en notarlo. | s113

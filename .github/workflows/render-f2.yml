@@ -65,6 +65,7 @@ jobs:
           mkdir -p public/active
           [ -f public/active/scenes.json ] || echo '{"meta":{"audio":"","duration":1,"fps":30,"width":1920,"height":1080,"title":""},"elements":[]}' > public/active/scenes.json
           [ -f public/active/f2.json ] || echo '{"slug":"x","title":"","V":0,"duration":1,"audio":"","music":"","grids":[],"points":[],"scenes":[]}' > public/active/f2.json
+          [ -f public/active/f3.json ] || echo '{"slug":"x","title":"","V":0,"duration":1,"audio":"","music":"","grids":[],"points":[],"shots":[]}' > public/active/f3.json
 
       - name: 2) Renderizar (Remotion · Formato2, con voz, música y efectos)
         run: npx remotion render src/index.ts Formato2 out/VIDEO_FINAL.mp4 --concurrency=2 --crf=16 --jpeg-quality=95

@@ -49,7 +49,13 @@ public/media/
 # generado por 02s en cada render (no versionar: provoca carreras entre renders paralelos)
 public/active/scenes.json
 public/active/f2.json
+public/active/f3.json
 
 public/f2lib/_cache/
 public/f2lib/*/voz.mp3
 episodes/*/_raw.mp3
+
+# formato 3: clips de stock (los baja el workflow con f3-fetch)
+public/f2lib/*/st/*.mp4
+public/f2lib/*/st/*.tmp
+!out/BRIEF_F3.md
