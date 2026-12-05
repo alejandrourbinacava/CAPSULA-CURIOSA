@@ -1,0 +1,3393 @@
+{
+ "stickers": {
+  "hueso": "a big friendly cartoon white bone, thick and strong",
+  "grafico_sube": "a simple bar chart with a big green arrow going up",
+  "grafico_baja": "a simple bar chart with a big red arrow going down",
+  "hucha": "a cute pink piggy bank with a coin going into the slot",
+  "bascula": "a simple bathroom weighing scale seen from the front",
+  "llama": "a bright orange cartoon flame, warm and lively",
+  "lupa": "a classic magnifying glass with a wooden handle",
+  "medico": "a friendly cartoon doctor with a white coat and a stethoscope",
+  "rayo": "a bright yellow lightning bolt of energy",
+  "motor": "a shiny cartoon car engine block with small gears",
+  "movil": "a simple smartphone with a blank glowing screen",
+  "ojo": "a big friendly cartoon human eye with a blue iris",
+  "cana": "a black hair comb with a few silver gray hairs caught between its teeth",
+  "pintura": "a small paint bucket half full of brown paint with a brush",
+  "pastillas": "an open jar of vitamin pills with a few capsules spilling out",
+  "hormona": "a cute pink hormone molecule made of small connected balls",
+  "termometro": "a classic thermometer with red liquid near the top and small heat waves",
+  "luna": "a sleepy yellow crescent moon with closed eyes and a nightcap",
+  "corazon": "a big red cartoon anatomical heart, friendly and healthy",
+  "tensiometro": "a home blood pressure monitor with an arm cuff and a blank display",
+  "cama": "a cozy single bed with a fluffy pillow and a blue blanket",
+  "bateria_baja": "a battery icon almost empty with one small red bar",
+  "bateria_llena": "a battery icon fully charged with green bars",
+  "oido": "a big friendly cartoon human ear with small sound waves next to it",
+  "cerebro": "a big friendly pink cartoon human brain",
+  "escudo": "a round blue defense shield with a white cross in the center",
+  "germen": "a small green cartoon germ with little spikes, slightly grumpy",
+  "llaves": "a bunch of three house keys on a metal ring",
+  "cigarrillo": "a single cigarette crossed out by a big red prohibition circle",
+  "reloj_arena": "a classic sand hourglass with sand falling"
+ },
+ "shots": [
+  {
+   "i": 0,
+   "L": "big",
+   "t": "30 AÑOS",
+   "w": "treinta",
+   "stk": "k:hueso"
+  },
+  {
+   "i": 1,
+   "L": "full",
+   "q": "man in his 30s reaching mountain summit",
+   "v": true,
+   "lab": {
+    "t": "LA CIMA",
+    "w": "cima",
+    "st": "stamp"
+   },
+   "stk": "k:grafico_sube",
+   "stkw": "subir"
+  },
+  {
+   "i": 2,
+   "L": "card",
+   "q": "doctor examining bone x-ray",
+   "v": false,
+   "lab": {
+    "t": "CLÍNICA MAYO",
+    "w": "clínica",
+    "st": "pill"
+   },
+   "stk": "o002",
+   "stkw": "alcanza"
+  },
+  {
+   "i": 3,
+   "L": "hero",
+   "img": "s002",
+   "lab": {
+    "t": "MÁXIMA MASA ÓSEA",
+    "w": "máxima",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hueso"
+   ],
+   "stkw": "huesos"
+  },
+  {
+   "i": 4,
+   "L": "q",
+   "img": "s003",
+   "lab": {
+    "t": "¿Por qué justo ahora?",
+    "w": "ahora"
+   },
+   "stk": "k:lupa",
+   "stkw": "piedra"
+  },
+  {
+   "i": 5,
+   "L": "full",
+   "q": "bone cells 3d animation",
+   "v": true,
+   "lab": {
+    "t": "TEJIDO VIVO",
+    "w": "vivo",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "reconstruye"
+   }
+  },
+  {
+   "i": 6,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:hueso",
+     "t": "RETIRAN LO VIEJO",
+     "w": "retirando"
+    },
+    {
+     "r": "s004",
+     "t": "PONEN LO NUEVO",
+     "w": "poniendo"
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "L": "full",
+   "q": "road workers repairing asphalt",
+   "v": true,
+   "lab": {
+    "t": "COMO UNA CUADRILLA",
+    "w": "cuadrilla",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 8,
+   "L": "duo",
+   "q": "kids running in playground",
+   "v": true,
+   "lab": {
+    "t": "INFANCIA",
+    "w": "infancia"
+   },
+   "q2": "teenagers playing basketball outdoors",
+   "v2": true,
+   "w2": "juventud",
+   "lab2": {
+    "t": "JUVENTUD"
+   }
+  },
+  {
+   "i": 9,
+   "L": "hero",
+   "img": "s005",
+   "lab": {
+    "t": "SE RENUEVA",
+    "w": "renueva",
+    "st": "stamp"
+   },
+   "stk": [
+    "o005"
+   ],
+   "stkw": "esqueleto"
+  },
+  {
+   "i": 10,
+   "L": "full",
+   "q": "human skeleton 3d rotating",
+   "v": true,
+   "num": {
+    "to": 10,
+    "suf": " AÑOS",
+    "w": "diez"
+   },
+   "lab": {
+    "t": "HUESO RENOVADO",
+    "w": "hueso",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 11,
+   "L": "hero",
+   "img": "s006",
+   "lab": {
+    "t": "LA BALANZA CAMBIA",
+    "w": "balanza",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:grafico_baja"
+   ],
+   "stkw": "cambia"
+  },
+  {
+   "i": 12,
+   "L": "card",
+   "q": "doctor pointing at bone scan",
+   "v": false,
+   "lab": {
+    "t": "RETIRA ALGO MÁS",
+    "w": "retirar",
+    "st": "pill"
+   },
+   "stk": "k:hueso",
+   "stkw": "hueso"
+  },
+  {
+   "i": 13,
+   "L": "hero",
+   "img": "s007",
+   "lab": {
+    "t": "Y LOS MÚSCULOS",
+    "w": "músculos",
+    "st": "stamp"
+   },
+   "stk": [
+    "o007"
+   ],
+   "stkw": "parecido"
+  },
+  {
+   "i": 14,
+   "L": "full",
+   "q": "man in his 30s lifting weights",
+   "v": true,
+   "lab": {
+    "t": "MEJOR MOMENTO",
+    "w": "mejor",
+    "st": "pill"
+   },
+   "stk": "k:grafico_baja",
+   "stkw": "menguando"
+  },
+  {
+   "i": 15,
+   "L": "hero",
+   "img": "s008",
+   "lab": {
+    "t": "NO ES MALA NOTICIA",
+    "w": "noticia",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hueso",
+    "o007"
+   ],
+   "stkw": "huesos",
+   "stkw2": "músculos"
+  },
+  {
+   "i": 16,
+   "L": "card",
+   "q": "coins dropping into piggy bank",
+   "v": true,
+   "lab": {
+    "t": "CUENTA DE AHORRO",
+    "w": "ahorro",
+    "st": "pill"
+   },
+   "stk": "k:hucha",
+   "stkw": "guardado"
+  },
+  {
+   "i": 17,
+   "L": "big",
+   "t": "NO SE CIERRA",
+   "w": "cierra",
+   "stk": "o005"
+  },
+  {
+   "i": 18,
+   "L": "full",
+   "q": "woman in her 30s walking briskly",
+   "v": true,
+   "lab": {
+    "t": "SE REFUERZA",
+    "w": "refuerza",
+    "st": "stamp"
+   },
+   "stk": "o009",
+   "stkw": "caminar"
+  },
+  {
+   "i": 19,
+   "L": "list",
+   "img": "s009",
+   "items": [
+    {
+     "t": "Subir escaleras",
+     "w": "escaleras",
+     "mk": "check"
+    },
+    {
+     "t": "Cargar peso",
+     "w": "cargar",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 20,
+   "L": "card",
+   "q": "young couple hiking trail sunrise",
+   "v": true,
+   "lab": {
+    "t": "NO ES EL DECLIVE",
+    "w": "declive",
+    "st": "pill"
+   },
+   "stk": "k:grafico_sube",
+   "stkw": "viaje"
+  },
+  {
+   "i": 21,
+   "L": "hero",
+   "img": "s010",
+   "lab": {
+    "t": "CUENTA MÁS",
+    "w": "más",
+    "st": "stamp"
+   },
+   "stk": [
+    "o008"
+   ]
+  },
+  {
+   "i": 22,
+   "L": "big",
+   "t": "35 AÑOS",
+   "w": "treinta",
+   "stk": "k:bascula"
+  },
+  {
+   "i": 23,
+   "L": "full",
+   "q": "man in his 30s on bathroom scale",
+   "v": true,
+   "lab": {
+    "t": "¿SE FRENA?",
+    "w": "frena",
+    "st": "stamp"
+   },
+   "stk": "k:llama",
+   "stkw": "metabolismo"
+  },
+  {
+   "i": 24,
+   "L": "hero",
+   "img": "s011",
+   "lab": {
+    "t": "¿ENGORDAMOS POR ESO?",
+    "w": "engordamos",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "ciencia"
+  },
+  {
+   "i": 25,
+   "L": "card",
+   "q": "scientist reading research paper",
+   "v": false,
+   "num": {
+    "to": 2021,
+    "w": "dos"
+   },
+   "lab": {
+    "t": "HERMAN PONTZER",
+    "w": "Pontzer",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "antropólogo"
+  },
+  {
+   "i": 26,
+   "L": "hero",
+   "img": "s012",
+   "lab": {
+    "t": "REVISTA SCIENCE",
+    "w": "Science",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "estudios"
+  },
+  {
+   "i": 27,
+   "L": "stat",
+   "num": {
+    "to": 6400,
+    "pre": "+",
+    "w": "seis"
+   },
+   "lab": {
+    "t": "personas de 29 países",
+    "w": "veintinueve",
+    "st": "plain"
+   },
+   "img": "s013"
+  },
+  {
+   "i": 28,
+   "L": "duo",
+   "q": "newborn baby sleeping",
+   "v": true,
+   "lab": {
+    "t": "BEBÉS",
+    "w": "bebés"
+   },
+   "q2": "elderly woman in her 90s smiling",
+   "v2": false,
+   "w2": "noventa",
+   "lab2": {
+    "t": "95 AÑOS"
+   }
+  },
+  {
+   "i": 29,
+   "L": "hero",
+   "img": "s014",
+   "lab": {
+    "t": "AGUA MARCADA",
+    "w": "agua",
+    "st": "stamp"
+   },
+   "stk": [
+    "o076"
+   ],
+   "stkw": "mide"
+  },
+  {
+   "i": 30,
+   "L": "full",
+   "q": "people walking busy city street",
+   "v": true,
+   "lab": {
+    "t": "¿EL RESULTADO?",
+    "w": "resultado",
+    "st": "stamp"
+   },
+   "stk": "k:bascula",
+   "stkw": "tamaño"
+  },
+  {
+   "i": 31,
+   "L": "hero",
+   "img": "s015",
+   "lab": {
+    "t": "ESTABLE DE 20 A 60",
+    "w": "estable",
+    "st": "stamp"
+   },
+   "stk": [
+    "o015"
+   ],
+   "stkw": "veinte"
+  },
+  {
+   "i": 32,
+   "L": "full",
+   "q": "woman in her 40s jogging in park",
+   "v": true,
+   "lab": {
+    "t": "NO SE DESPLOMA",
+    "w": "desploma",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "treinta"
+   }
+  },
+  {
+   "i": 33,
+   "L": "q",
+   "img": "s016",
+   "lab": {
+    "t": "¿Por qué cuesta más?",
+    "w": "cuesta"
+   },
+   "stk": "k:bascula",
+   "stkw": "peso"
+  },
+  {
+   "i": 34,
+   "L": "card",
+   "q": "researchers discussing in laboratory",
+   "v": false,
+   "lab": {
+    "t": "OTRAS CAUSAS",
+    "w": "cosas",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "investigadores"
+  },
+  {
+   "i": 35,
+   "L": "list",
+   "img": "s017",
+   "items": [
+    {
+     "t": "Moverse menos",
+     "w": "movemos",
+     "mk": "cross"
+    },
+    {
+     "t": "Más sentado",
+     "w": "sentado",
+     "mk": "cross"
+    },
+    {
+     "t": "Otros horarios",
+     "w": "horarios",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "L": "duo",
+   "q": "man in his 30s sleeping in bed",
+   "v": true,
+   "lab": {
+    "t": "SUEÑO",
+    "w": "sueño"
+   },
+   "q2": "family eating dinner at table",
+   "v2": true,
+   "w2": "comida",
+   "lab2": {
+    "t": "COMIDA"
+   }
+  },
+  {
+   "i": 37,
+   "L": "hero",
+   "img": "s018",
+   "lab": {
+    "t": "GASTA EN REPOSO",
+    "w": "descansas",
+    "st": "stamp"
+   },
+   "stk": [
+    "o007",
+    "k:llama"
+   ],
+   "stkw": "músculos",
+   "stkw2": "energía"
+  },
+  {
+   "i": 38,
+   "L": "card",
+   "q": "man in his 30s doing push ups",
+   "v": true,
+   "lab": {
+    "t": "SE PIERDE MÚSCULO",
+    "w": "pierde",
+    "st": "pill"
+   },
+   "stk": "o019",
+   "stkw": "media"
+  },
+  {
+   "i": 39,
+   "L": "stat",
+   "num": {
+    "from": 3,
+    "to": 8,
+    "suf": " %",
+    "w": "tres"
+   },
+   "lab": {
+    "t": "de 3 a 8 % por década",
+    "w": "década",
+    "st": "plain"
+   },
+   "img": "s019"
+  },
+  {
+   "i": 40,
+   "L": "full",
+   "q": "man in his 30s looking in mirror",
+   "v": false,
+   "lab": {
+    "t": "CASI INVISIBLE",
+    "w": "invisible",
+    "st": "stamp"
+   },
+   "stk": "k:reloj_arena",
+   "stkw": "suma"
+  },
+  {
+   "i": 41,
+   "L": "q",
+   "img": "s020",
+   "lab": {
+    "t": "¿Quién tiene el récord?",
+    "w": "récord"
+   },
+   "stk": "k:rayo",
+   "stkw": "bebés"
+  },
+  {
+   "i": 42,
+   "L": "full",
+   "q": "one year old baby crawling",
+   "v": true,
+   "num": {
+    "to": 50,
+    "pre": "+",
+    "suf": " %",
+    "w": "cincuenta"
+   },
+   "lab": {
+    "t": "MÁS RÁPIDO",
+    "w": "rápido",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 43,
+   "L": "big",
+   "t": "LA IDEA CLAVE",
+   "w": "idea",
+   "stk": "o029"
+  },
+  {
+   "i": 44,
+   "L": "card",
+   "q": "mechanic checking car engine",
+   "v": true,
+   "lab": {
+    "t": "MOTOR INTACTO",
+    "w": "motor",
+    "st": "pill"
+   },
+   "stk": "k:motor",
+   "stkw": "estropeado"
+  },
+  {
+   "i": 45,
+   "L": "hero",
+   "img": "s021",
+   "lab": {
+    "t": "CÓMO LO USAS",
+    "w": "usas",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:llama"
+   ],
+   "stkw": "cambia"
+  },
+  {
+   "i": 46,
+   "L": "big",
+   "t": "40 AÑOS",
+   "w": "cuarenta",
+   "stk": "o026"
+  },
+  {
+   "i": 47,
+   "L": "full",
+   "q": "man in his 40s squinting at phone",
+   "v": true,
+   "lab": {
+    "t": "LETRA PEQUEÑA",
+    "w": "letra",
+    "st": "pill"
+   },
+   "stk": "k:movil",
+   "stkw": "móvil"
+  },
+  {
+   "i": 48,
+   "L": "hero",
+   "img": "s022",
+   "lab": {
+    "t": "BRAZO ESTIRADO",
+    "w": "brazo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:ojo"
+   ],
+   "stkw": "alejarlo"
+  },
+  {
+   "i": 49,
+   "L": "card",
+   "q": "middle aged woman reading menu",
+   "v": false,
+   "lab": {
+    "t": "MEJOR DE LEJOS",
+    "w": "lejos",
+    "st": "pill"
+   },
+   "stk": "k:movil",
+   "stkw": "letras"
+  },
+  {
+   "i": 50,
+   "L": "hero",
+   "img": "s023",
+   "lab": {
+    "t": "PRESBICIA",
+    "w": "presbicia",
+    "st": "stamp"
+   },
+   "stk": [
+    "o026"
+   ],
+   "stkw": "cansada"
+  },
+  {
+   "i": 51,
+   "L": "full",
+   "q": "human eye extreme close up",
+   "v": true,
+   "lab": {
+    "t": "UNA LENTE NATURAL",
+    "w": "lente",
+    "st": "pill"
+   },
+   "stk": "k:ojo",
+   "stkw": "ojo"
+  },
+  {
+   "i": 52,
+   "L": "hero",
+   "img": "s024",
+   "lab": {
+    "t": "EL CRISTALINO",
+    "w": "cristalino",
+    "st": "stamp"
+   },
+   "stk": [
+    "o024"
+   ],
+   "stkw": "forma"
+  },
+  {
+   "i": 53,
+   "L": "full",
+   "q": "camera lens focusing close up",
+   "v": true,
+   "lab": {
+    "t": "COMO UNA CÁMARA",
+    "w": "cámara",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "enfoque"
+   }
+  },
+  {
+   "i": 54,
+   "L": "card",
+   "q": "fingers squishing gummy candy",
+   "v": true,
+   "lab": {
+    "t": "FLEXIBLE",
+    "w": "flexible",
+    "st": "pill"
+   },
+   "stk": "k:ojo",
+   "stkw": "cristalino"
+  },
+  {
+   "i": 55,
+   "L": "hero",
+   "img": "s025",
+   "lab": {
+    "t": "SE ENDURECE",
+    "w": "endureciendo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:reloj_arena"
+   ],
+   "stkw": "años"
+  },
+  {
+   "i": 56,
+   "L": "vs",
+   "a": {
+    "r": "o027",
+    "t": "LEJOS: BIEN",
+    "w": "lejano"
+   },
+   "b": {
+    "r": "o025",
+    "t": "CERCA: BORROSO",
+    "w": "borroso"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 57,
+   "L": "full",
+   "q": "optometrist eye exam patient",
+   "v": false,
+   "lab": {
+    "t": "HACIA LOS 40",
+    "w": "cuarenta",
+    "st": "stamp"
+   },
+   "stk": "k:medico",
+   "stkw": "Instituto"
+  },
+  {
+   "i": 58,
+   "L": "stat",
+   "num": {
+    "to": 45,
+    "suf": " años",
+    "w": "cuarenta"
+   },
+   "lab": {
+    "t": "le llega a todo el mundo",
+    "w": "todo",
+    "st": "plain"
+   },
+   "img": "s026"
+  },
+  {
+   "i": 59,
+   "L": "card",
+   "q": "man in his 40s wearing glasses",
+   "v": false,
+   "lab": {
+    "t": "VISTA PERFECTA",
+    "w": "perfecta",
+    "st": "pill"
+   },
+   "stk": "o026",
+   "stkw": "vista"
+  },
+  {
+   "i": 60,
+   "L": "list",
+   "img": "s027",
+   "items": [
+    {
+     "t": "Enfermedad",
+     "w": "enfermedad",
+     "mk": "cross"
+    },
+    {
+     "t": "Hacer algo mal",
+     "w": "hecho",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 61,
+   "L": "big",
+   "t": "OTRO CAMBIO",
+   "w": "cambio",
+   "stk": "s028"
+  },
+  {
+   "i": 62,
+   "L": "full",
+   "q": "eye pupil contracting macro",
+   "v": true,
+   "lab": {
+    "t": "LA PUPILA",
+    "w": "pupila",
+    "st": "stamp"
+   },
+   "stk": "k:ojo",
+   "stkw": "luz"
+  },
+  {
+   "i": 63,
+   "L": "hero",
+   "img": "s028",
+   "lab": {
+    "t": "MÁS PEQUEÑA",
+    "w": "pequeña",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:grafico_baja"
+   ],
+   "stkw": "años"
+  },
+  {
+   "i": 64,
+   "L": "card",
+   "q": "elderly man eye close up",
+   "v": false,
+   "num": {
+    "to": 1,
+    "suf": "/3",
+    "w": "tercio"
+   },
+   "lab": {
+    "t": "A LOS 60",
+    "w": "sesenta",
+    "st": "pill"
+   },
+   "stk": "k:ojo",
+   "stkw": "tamaño"
+  },
+  {
+   "i": 65,
+   "L": "hero",
+   "img": "s029",
+   "lab": {
+    "t": "MÁS LUZ",
+    "w": "luz",
+    "st": "stamp"
+   },
+   "stk": [
+    "o029"
+   ],
+   "stkw": "leer"
+  },
+  {
+   "i": 66,
+   "L": "q",
+   "img": "s030",
+   "lab": {
+    "t": "¿Qué significa para ti?",
+    "w": "significa"
+   },
+   "stk": "o025",
+   "stkw": "libro"
+  },
+  {
+   "i": 67,
+   "L": "full",
+   "q": "middle aged woman rubbing eyes",
+   "v": true,
+   "lab": {
+    "t": "NO ES IMAGINACIÓN",
+    "w": "imaginación",
+    "st": "stamp"
+   },
+   "stk": "k:ojo",
+   "stkw": "cristalino"
+  },
+  {
+   "i": 68,
+   "L": "card",
+   "q": "optician fitting eyeglasses customer",
+   "v": true,
+   "lab": {
+    "t": "REVISIÓN DE LA VISTA",
+    "w": "revisión",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "solución",
+   "mk": {
+    "type": "check",
+    "w": "comprueba"
+   }
+  },
+  {
+   "i": 69,
+   "L": "hero",
+   "img": "s031",
+   "lab": {
+    "t": "GAFAS DE CERCA",
+    "w": "gafas",
+    "st": "stamp"
+   },
+   "stk": [
+    "o026"
+   ],
+   "stkw": "sencilla"
+  },
+  {
+   "i": 70,
+   "L": "big",
+   "t": "45 AÑOS",
+   "w": "cuarenta",
+   "stk": "k:cana"
+  },
+  {
+   "i": 71,
+   "L": "full",
+   "q": "middle aged man bathroom mirror",
+   "v": false,
+   "lab": {
+    "t": "DETALLES NUEVOS",
+    "w": "detalles",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "espejo"
+  },
+  {
+   "i": 72,
+   "L": "list",
+   "img": "s032",
+   "items": [
+    {
+     "t": "Arrugas",
+     "w": "arruga",
+     "mk": "check"
+    },
+    {
+     "t": "Canas",
+     "w": "canas",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "L": "card",
+   "q": "human skin texture macro",
+   "v": false,
+   "lab": {
+    "t": "UN COLCHÓN",
+    "w": "colchón",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "superficie"
+  },
+  {
+   "i": 74,
+   "L": "hero",
+   "img": "s033",
+   "lab": {
+    "t": "COLÁGENO = FIRMEZA",
+    "w": "colágeno",
+    "st": "stamp"
+   },
+   "stk": [
+    "o033"
+   ],
+   "stkw": "fibras"
+  },
+  {
+   "i": 75,
+   "L": "full",
+   "q": "rubber band stretching slow motion",
+   "v": true,
+   "lab": {
+    "t": "ELASTINA",
+    "w": "elastina",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "volver"
+   }
+  },
+  {
+   "i": 76,
+   "L": "hero",
+   "img": "s034",
+   "lab": {
+    "t": "MENOS FIBRAS",
+    "w": "fibras",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:grafico_baja"
+   ],
+   "stkw": "menos"
+  },
+  {
+   "i": 77,
+   "L": "card",
+   "q": "middle aged woman applying face cream",
+   "v": true,
+   "lab": {
+    "t": "MÁS FINA",
+    "w": "fina",
+    "st": "pill"
+   },
+   "stk": "o076",
+   "stkw": "agua"
+  },
+  {
+   "i": 78,
+   "L": "full",
+   "q": "smiling middle aged woman wrinkles",
+   "v": false,
+   "lab": {
+    "t": "LÍNEAS DE EXPRESIÓN",
+    "w": "líneas",
+    "st": "pill"
+   },
+   "stk": "k:reloj_arena",
+   "stkw": "firmeza"
+  },
+  {
+   "i": 79,
+   "L": "hero",
+   "img": "s035",
+   "lab": {
+    "t": "EL DATO QUE SORPRENDE",
+    "w": "dato",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "factor"
+  },
+  {
+   "i": 80,
+   "L": "big",
+   "t": "ES EL SOL",
+   "w": "sol",
+   "stk": "o035"
+  },
+  {
+   "i": 81,
+   "L": "full",
+   "q": "sun shining through clouds timelapse",
+   "v": true,
+   "lab": {
+    "t": "RAYOS ULTRAVIOLETA",
+    "w": "rayos",
+    "st": "stamp"
+   },
+   "stk": "k:grafico_baja",
+   "stkw": "rompiendo"
+  },
+  {
+   "i": 82,
+   "L": "q",
+   "img": "s036",
+   "lab": {
+    "t": "¿Quieres comprobarlo?",
+    "w": "comprobarlo"
+   },
+   "stk": "k:lupa",
+   "stkw": "compara"
+  },
+  {
+   "i": 83,
+   "L": "duo",
+   "q": "back of hand close up",
+   "v": false,
+   "lab": {
+    "t": "DORSO DE LA MANO"
+   },
+   "q2": "inner forearm skin close up",
+   "v2": false,
+   "w2": "brazo",
+   "lab2": {
+    "t": "INTERIOR DEL BRAZO"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 84,
+   "L": "hero",
+   "img": "s035",
+   "lab": {
+    "t": "DIFERENCIA ENORME",
+    "w": "diferencia",
+    "st": "stamp"
+   },
+   "stk": [
+    "o036"
+   ],
+   "stkw": "enorme"
+  },
+  {
+   "i": 85,
+   "L": "full",
+   "q": "man with grey temples close up",
+   "v": false,
+   "lab": {
+    "t": "¿Y LAS CANAS?",
+    "w": "canas",
+    "st": "stamp"
+   },
+   "stk": "k:cana",
+   "stkw": "pelo"
+  },
+  {
+   "i": 86,
+   "L": "hero",
+   "img": "s037",
+   "lab": {
+    "t": "EL FOLÍCULO",
+    "w": "folículo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:pintura"
+   ],
+   "stkw": "color"
+  },
+  {
+   "i": 87,
+   "L": "card",
+   "q": "hair strands macro close up",
+   "v": true,
+   "lab": {
+    "t": "MELANINA",
+    "w": "melanina",
+    "st": "pill"
+   },
+   "stk": "k:grafico_baja",
+   "stkw": "menos"
+  },
+  {
+   "i": 88,
+   "L": "flow",
+   "items": [
+    {
+     "r": "s038",
+     "t": "SIN COLOR",
+     "w": "color"
+    },
+    {
+     "r": "k:cana",
+     "t": "GRIS O BLANCO",
+     "w": "gris"
+    }
+   ]
+  },
+  {
+   "i": 89,
+   "L": "full",
+   "q": "young man grey hair temples",
+   "v": false,
+   "lab": {
+    "t": "DESDE LA TREINTENA",
+    "w": "treintena",
+    "st": "pill"
+   },
+   "stk": "k:pintura",
+   "stkw": "sienes"
+  },
+  {
+   "i": 90,
+   "L": "hero",
+   "img": "s039",
+   "lab": {
+    "t": "DEPENDE DE TUS GENES",
+    "w": "genes",
+    "st": "stamp"
+   },
+   "stk": [
+    "o039"
+   ],
+   "stkw": "depende"
+  },
+  {
+   "i": 91,
+   "L": "card",
+   "q": "vitamin pills spilling on table",
+   "v": true,
+   "lab": {
+    "t": "NINGÚN SUPLEMENTO",
+    "w": "suplemento",
+    "st": "pill"
+   },
+   "stk": "k:pastillas",
+   "stkw": "vitamina",
+   "mk": {
+    "type": "cross",
+    "w": "detiene"
+   }
+  },
+  {
+   "i": 92,
+   "L": "q",
+   "img": "s041",
+   "lab": {
+    "t": "¿Qué significa para ti?",
+    "w": "significa"
+   },
+   "stk": "k:cana",
+   "stkw": "canas"
+  },
+  {
+   "i": 93,
+   "L": "full",
+   "q": "happy grey haired couple laughing",
+   "v": true,
+   "lab": {
+    "t": "MARCAS DEL TIEMPO",
+    "w": "marcas",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "inofensivos"
+   }
+  },
+  {
+   "i": 94,
+   "L": "big",
+   "t": "50 AÑOS",
+   "w": "cincuenta",
+   "stk": "k:reloj_arena"
+  },
+  {
+   "i": 95,
+   "L": "hero",
+   "img": "s042",
+   "lab": {
+    "t": "UN GRAN CAMBIO",
+    "w": "cambios",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hormona"
+   ],
+   "stkw": "adulta"
+  },
+  {
+   "i": 96,
+   "L": "full",
+   "q": "woman in her 50s smiling portrait",
+   "v": false,
+   "lab": {
+    "t": "MENOPAUSIA",
+    "w": "menopausia",
+    "st": "stamp"
+   },
+   "stk": "o046",
+   "stkw": "mujer"
+  },
+  {
+   "i": 97,
+   "L": "card",
+   "q": "doctor talking with middle aged woman",
+   "v": false,
+   "lab": {
+    "t": "INSTITUTO NACIONAL",
+    "w": "Instituto",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "Envejecimiento"
+  },
+  {
+   "i": 98,
+   "L": "hero",
+   "img": "s043",
+   "lab": {
+    "t": "DE 45 A 55 AÑOS",
+    "w": "cuarenta",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hormona"
+   ],
+   "stkw": "transición"
+  },
+  {
+   "i": 99,
+   "L": "full",
+   "q": "woman in her 50s walking outdoors",
+   "v": true,
+   "num": {
+    "to": 52,
+    "w": "cincuenta"
+   },
+   "lab": {
+    "t": "EDAD MEDIA",
+    "w": "media",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 100,
+   "L": "stat",
+   "num": {
+    "to": 12,
+    "suf": " meses",
+    "w": "doce"
+   },
+   "lab": {
+    "t": "sin menstruación",
+    "w": "menstruación",
+    "st": "plain"
+   },
+   "img": "s044"
+  },
+  {
+   "i": 101,
+   "L": "card",
+   "q": "ovaries 3d medical animation",
+   "v": false,
+   "lab": {
+    "t": "MENOS ESTRÓGENOS",
+    "w": "estrógenos",
+    "st": "pill"
+   },
+   "stk": "o044",
+   "stkw": "ovarios"
+  },
+  {
+   "i": 102,
+   "L": "hero",
+   "img": "s043",
+   "lab": {
+    "t": "MÁS QUE EL CICLO",
+    "w": "ciclo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hormona"
+   ],
+   "stkw": "hormonas"
+  },
+  {
+   "i": 103,
+   "L": "card",
+   "q": "woman in her 50s lifting dumbbells",
+   "v": true,
+   "lab": {
+    "t": "PROTEGEN LOS HUESOS",
+    "w": "proteger",
+    "st": "pill"
+   },
+   "stk": "k:hueso",
+   "stkw": "huesos"
+  },
+  {
+   "i": 104,
+   "L": "hero",
+   "img": "s045",
+   "lab": {
+    "t": "SOFOCOS",
+    "w": "sofocos",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:termometro"
+   ],
+   "stkw": "calor"
+  },
+  {
+   "i": 105,
+   "L": "full",
+   "q": "middle aged woman awake in bed",
+   "v": false,
+   "lab": {
+    "t": "SUDORES NOCTURNOS",
+    "w": "sudores",
+    "st": "pill"
+   },
+   "stk": "k:luna",
+   "stkw": "noche"
+  },
+  {
+   "i": 106,
+   "L": "card",
+   "q": "middle aged women laughing together",
+   "v": true,
+   "lab": {
+    "t": "A SU MANERA",
+    "w": "manera",
+    "st": "pill"
+   },
+   "stk": "k:hormona",
+   "stkw": "cuerpo"
+  },
+  {
+   "i": 107,
+   "L": "hero",
+   "img": "s046",
+   "lab": {
+    "t": "UNA ETAPA MÁS",
+    "w": "etapa",
+    "st": "stamp"
+   },
+   "stk": [
+    "o046"
+   ],
+   "stkw": "vida"
+  },
+  {
+   "i": 108,
+   "L": "big",
+   "t": "DATO IMPORTANTE",
+   "w": "dato",
+   "stk": "k:hueso"
+  },
+  {
+   "i": 109,
+   "L": "stat",
+   "num": {
+    "to": 1,
+    "suf": "/4",
+    "w": "cuarta"
+   },
+   "lab": {
+    "t": "de su masa ósea",
+    "w": "masa",
+    "st": "plain"
+   },
+   "img": "s047"
+  },
+  {
+   "i": 110,
+   "L": "card",
+   "q": "doctor examining spine x-ray",
+   "v": false,
+   "lab": {
+    "t": "OJO A LOS HUESOS",
+    "w": "huesos",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "médicos"
+  },
+  {
+   "i": 111,
+   "L": "q",
+   "img": "s049",
+   "lab": {
+    "t": "¿Y si eres hombre?",
+    "w": "hombre"
+   },
+   "stk": "k:hormona",
+   "stkw": "andropausia"
+  },
+  {
+   "i": 112,
+   "L": "full",
+   "q": "man in his 50s walking in park",
+   "v": true,
+   "lab": {
+    "t": "SIN CORTE BRUSCO",
+    "w": "brusco",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "mismo"
+   }
+  },
+  {
+   "i": 113,
+   "L": "stat",
+   "num": {
+    "to": 1,
+    "suf": " %",
+    "w": "uno"
+   },
+   "lab": {
+    "t": "menos al año",
+    "w": "año",
+    "st": "plain"
+   },
+   "img": "s051"
+  },
+  {
+   "i": 114,
+   "L": "card",
+   "q": "man in his 60s smiling outdoors",
+   "v": false,
+   "lab": {
+    "t": "NIVELES NORMALES",
+    "w": "normal",
+    "st": "pill"
+   },
+   "stk": "s052",
+   "stkw": "mayoría",
+   "mk": {
+    "type": "check",
+    "w": "niveles"
+   }
+  },
+  {
+   "i": 115,
+   "L": "q",
+   "img": "s053",
+   "lab": {
+    "t": "¿Qué significa para ti?",
+    "w": "significa"
+   },
+   "stk": "k:lupa",
+   "stkw": "cambios"
+  },
+  {
+   "i": 116,
+   "L": "duo",
+   "q": "thoughtful woman in her 50s",
+   "v": false,
+   "lab": {
+    "t": "MUJER",
+    "w": "mujer"
+   },
+   "q2": "thoughtful man in his 50s",
+   "v2": false,
+   "w2": "hombre",
+   "lab2": {
+    "t": "HOMBRE"
+   }
+  },
+  {
+   "i": 117,
+   "L": "full",
+   "q": "doctor listening to middle aged patient",
+   "v": true,
+   "lab": {
+    "t": "UN TEMA MÉDICO",
+    "w": "médico",
+    "st": "stamp"
+   },
+   "stk": "k:medico",
+   "stkw": "profesional"
+  },
+  {
+   "i": 118,
+   "L": "big",
+   "t": "55 AÑOS",
+   "w": "cincuenta",
+   "stk": "k:corazon"
+  },
+  {
+   "i": 119,
+   "L": "full",
+   "q": "human heart beating 3d animation",
+   "v": true,
+   "lab": {
+    "t": "SIN DESCANSAR",
+    "w": "descansar",
+    "st": "stamp"
+   },
+   "stk": "k:reloj_arena",
+   "stkw": "siglo"
+  },
+  {
+   "i": 120,
+   "L": "stat",
+   "num": {
+    "to": 100000,
+    "w": "cien"
+   },
+   "lab": {
+    "t": "latidos al día",
+    "w": "día",
+    "st": "plain"
+   },
+   "img": "s055"
+  },
+  {
+   "i": 121,
+   "L": "card",
+   "q": "man checking pulse on wrist",
+   "v": true,
+   "num": {
+    "to": 2000,
+    "suf": " millones",
+    "w": "dos"
+   },
+   "lab": {
+    "t": "LATIDOS",
+    "w": "latido",
+    "st": "pill"
+   },
+   "stk": "o055",
+   "stkw": "cuenta"
+  },
+  {
+   "i": 122,
+   "L": "hero",
+   "img": "s054",
+   "lab": {
+    "t": "UN MÚSCULO INCREÍBLE",
+    "w": "músculo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:corazon"
+   ],
+   "stkw": "cambian"
+  },
+  {
+   "i": 123,
+   "L": "full",
+   "q": "industrial water pipes system",
+   "v": false,
+   "lab": {
+    "t": "LAS TUBERÍAS",
+    "w": "tuberías",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "corazón"
+   }
+  },
+  {
+   "i": 124,
+   "L": "card",
+   "q": "garden hose spraying water",
+   "v": true,
+   "lab": {
+    "t": "ARTERIAS ELÁSTICAS",
+    "w": "elásticas",
+    "st": "pill"
+   },
+   "stk": "k:corazon",
+   "stkw": "arterias"
+  },
+  {
+   "i": 125,
+   "L": "hero",
+   "img": "s056",
+   "lab": {
+    "t": "MÁS RÍGIDAS",
+    "w": "rígidas",
+    "st": "stamp"
+   },
+   "stk": [
+    "o056"
+   ],
+   "stkw": "tubo"
+  },
+  {
+   "i": 126,
+   "L": "flow",
+   "items": [
+    {
+     "r": "s057",
+     "t": "TUBO DURO",
+     "w": "duro"
+    },
+    {
+     "r": "k:grafico_sube",
+     "t": "SUBE LA PRESIÓN",
+     "w": "presión"
+    }
+   ]
+  },
+  {
+   "i": 127,
+   "L": "full",
+   "q": "nurse taking blood pressure senior",
+   "v": true,
+   "lab": {
+    "t": "TENSIÓN ALTA",
+    "w": "tensión",
+    "st": "stamp"
+   },
+   "stk": "k:corazon",
+   "stkw": "frecuente"
+  },
+  {
+   "i": 128,
+   "L": "hero",
+   "img": "s059",
+   "lab": {
+    "t": "NO AVISA",
+    "w": "avisa",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:tensiometro"
+   ],
+   "stkw": "nunca"
+  },
+  {
+   "i": 129,
+   "L": "stat",
+   "num": {
+    "to": 1400,
+    "suf": " millones",
+    "w": "mil"
+   },
+   "lab": {
+    "t": "según la OMS",
+    "w": "Organización",
+    "st": "plain"
+   },
+   "img": "s060"
+  },
+  {
+   "i": 130,
+   "L": "full",
+   "q": "crowd of people from above",
+   "v": true,
+   "lab": {
+    "t": "LA MITAD NO LO SABE",
+    "w": "mitad",
+    "st": "stamp"
+   },
+   "stk": "k:tensiometro",
+   "stkw": "hipertensión"
+  },
+  {
+   "i": 131,
+   "L": "big",
+   "t": "ENEMIGO SILENCIOSO",
+   "w": "enemigo",
+   "stk": "s059"
+  },
+  {
+   "i": 132,
+   "L": "card",
+   "q": "cardiologist holding heart model",
+   "v": false,
+   "lab": {
+    "t": "MÁS TRABAJO",
+    "w": "trabajar",
+    "st": "pill"
+   },
+   "stk": "k:corazon",
+   "stkw": "corazón"
+  },
+  {
+   "i": 133,
+   "L": "list",
+   "img": "s061",
+   "items": [
+    {
+     "t": "Cerebro",
+     "w": "cerebro",
+     "mk": "cross"
+    },
+    {
+     "t": "Ojos",
+     "w": "ojos",
+     "mk": "cross"
+    },
+    {
+     "t": "Riñones",
+     "w": "riñones",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 134,
+   "L": "full",
+   "q": "man in his 50s jogging slowly",
+   "v": true,
+   "lab": {
+    "t": "MENOS RÁPIDO",
+    "w": "rápido",
+    "st": "pill"
+   },
+   "stk": "k:corazon",
+   "stkw": "corazón"
+  },
+  {
+   "i": 135,
+   "L": "hero",
+   "img": "s062",
+   "lab": {
+    "t": "EN REPOSO, IGUAL",
+    "w": "reposo",
+    "st": "stamp"
+   },
+   "stk": [
+    "o062"
+   ],
+   "stkw": "veinte"
+  },
+  {
+   "i": 136,
+   "L": "card",
+   "q": "car speedometer needle rising",
+   "v": true,
+   "lab": {
+    "t": "SIN LOS MISMOS PICOS",
+    "w": "picos",
+    "st": "pill"
+   },
+   "stk": "k:motor",
+   "stkw": "motor"
+  },
+  {
+   "i": 137,
+   "L": "hero",
+   "img": "s063",
+   "lab": {
+    "t": "LÍMITE MÁS BAJO",
+    "w": "límite",
+    "st": "stamp"
+   },
+   "stk": [
+    "o063"
+   ],
+   "stkw": "velocidad"
+  },
+  {
+   "i": 138,
+   "L": "q",
+   "img": "s064",
+   "lab": {
+    "t": "¿Qué significa para ti?",
+    "w": "significa"
+   },
+   "stk": "k:tensiometro",
+   "stkw": "tensión"
+  },
+  {
+   "i": 139,
+   "L": "full",
+   "q": "man measuring blood pressure at home",
+   "v": true,
+   "lab": {
+    "t": "MEDIRLA ES RÁPIDO",
+    "w": "medirla",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "rápido"
+   }
+  },
+  {
+   "i": 140,
+   "L": "list",
+   "img": "s058",
+   "items": [
+    {
+     "t": "No duele",
+     "w": "duele",
+     "mk": "check"
+    },
+    {
+     "t": "Te informa",
+     "w": "información",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 141,
+   "L": "big",
+   "t": "60 AÑOS",
+   "w": "sesenta",
+   "stk": "o065"
+  },
+  {
+   "i": 142,
+   "L": "full",
+   "q": "man in his 60s reading magazine",
+   "v": false,
+   "lab": {
+    "t": "EL ESTUDIO DE PONTZER",
+    "w": "Pontzer",
+    "st": "pill"
+   },
+   "stk": "k:llama",
+   "stkw": "metabolismo"
+  },
+  {
+   "i": 143,
+   "L": "hero",
+   "img": "s065",
+   "lab": {
+    "t": "BAJAN REVOLUCIONES",
+    "w": "revoluciones",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:motor"
+   ],
+   "stkw": "motor"
+  },
+  {
+   "i": 144,
+   "L": "card",
+   "q": "man in his 60s cycling",
+   "v": true,
+   "lab": {
+    "t": "EL GASTO BAJA",
+    "w": "baja",
+    "st": "pill"
+   },
+   "stk": "k:grafico_baja",
+   "stkw": "gasto"
+  },
+  {
+   "i": 145,
+   "L": "stat",
+   "num": {
+    "to": 7,
+    "suf": " %",
+    "w": "siete"
+   },
+   "lab": {
+    "t": "menos por década",
+    "w": "década",
+    "st": "plain"
+   },
+   "img": "s066"
+  },
+  {
+   "i": 146,
+   "L": "full",
+   "q": "elderly man eating small meal",
+   "v": false,
+   "lab": {
+    "t": "UNA CUARTA PARTE MENOS",
+    "w": "cuarta",
+    "st": "stamp"
+   },
+   "stk": "o067",
+   "stkw": "energía"
+  },
+  {
+   "i": 147,
+   "L": "hero",
+   "img": "s067",
+   "lab": {
+    "t": "NO SOLO MOVERSE MENOS",
+    "w": "moverse",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:bateria_baja"
+   ],
+   "stkw": "explica"
+  },
+  {
+   "i": 148,
+   "L": "card",
+   "q": "cells dividing microscope animation",
+   "v": true,
+   "lab": {
+    "t": "CÉLULAS MÁS LENTAS",
+    "w": "células",
+    "st": "pill"
+   },
+   "stk": "s068",
+   "stkw": "despacio"
+  },
+  {
+   "i": 149,
+   "L": "hero",
+   "img": "s069",
+   "lab": {
+    "t": "¿DORMIR MENOS?",
+    "w": "dormir",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cama"
+   ],
+   "stkw": "sueño"
+  },
+  {
+   "i": 150,
+   "L": "full",
+   "q": "elderly woman sleeping peacefully",
+   "v": true,
+   "lab": {
+    "t": "PUES NO",
+    "w": "no",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "dice"
+   }
+  },
+  {
+   "i": 151,
+   "L": "stat",
+   "num": {
+    "from": 7,
+    "to": 9,
+    "suf": " horas",
+    "w": "siete"
+   },
+   "lab": {
+    "t": "como cualquier adulto",
+    "w": "adulto",
+    "st": "plain"
+   },
+   "img": "s070"
+  },
+  {
+   "i": 152,
+   "L": "card",
+   "q": "alarm clock on bedside table",
+   "v": false,
+   "lab": {
+    "t": "RELOJ INTERNO",
+    "w": "reloj",
+    "st": "pill"
+   },
+   "stk": "k:cama",
+   "stkw": "dormir"
+  },
+  {
+   "i": 153,
+   "L": "vs",
+   "a": {
+    "r": "k:luna",
+    "t": "SUEÑO ANTES",
+    "w": "noche"
+   },
+   "b": {
+    "r": "o071",
+    "t": "DESPIERTAS ANTES",
+    "w": "mañana"
+   }
+  },
+  {
+   "i": 154,
+   "L": "full",
+   "q": "man in his 60s sleeping",
+   "v": false,
+   "lab": {
+    "t": "SUEÑO PROFUNDO",
+    "w": "profundo",
+    "st": "pill"
+   },
+   "stk": "k:cama",
+   "stkw": "fase"
+  },
+  {
+   "i": 155,
+   "L": "hero",
+   "img": "s072",
+   "lab": {
+    "t": "SE ACORTA",
+    "w": "acortando",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:bateria_baja"
+   ],
+   "stkw": "reparador"
+  },
+  {
+   "i": 156,
+   "L": "card",
+   "q": "knee joint 3d animation",
+   "v": false,
+   "lab": {
+    "t": "EL CARTÍLAGO",
+    "w": "cartílago",
+    "st": "pill"
+   },
+   "stk": "o073",
+   "stkw": "articulaciones"
+  },
+  {
+   "i": 157,
+   "L": "full",
+   "q": "ice skating rink smooth ice",
+   "v": true,
+   "lab": {
+    "t": "LISO COMO EL HIELO",
+    "w": "hielo",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "patinaje"
+   }
+  },
+  {
+   "i": 158,
+   "L": "hero",
+   "img": "s074",
+   "lab": {
+    "t": "ARTROSIS",
+    "w": "artrosis",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:reloj_arena"
+   ],
+   "stkw": "años"
+  },
+  {
+   "i": 159,
+   "L": "stat",
+   "num": {
+    "to": 500,
+    "pre": "+",
+    "suf": " millones",
+    "w": "quinientos"
+   },
+   "lab": {
+    "t": "personas con artrosis",
+    "w": "personas",
+    "st": "plain"
+   },
+   "img": "s075"
+  },
+  {
+   "i": 160,
+   "L": "full",
+   "q": "woman in her 60s rubbing knee",
+   "v": true,
+   "lab": {
+    "t": "MÁS DE 55 AÑOS",
+    "w": "cincuenta",
+    "st": "pill"
+   },
+   "stk": "o073",
+   "stkw": "cartílago"
+  },
+  {
+   "i": 161,
+   "L": "hero",
+   "img": "s076",
+   "lab": {
+    "t": "SIN VASOS SANGUÍNEOS",
+    "w": "vasos",
+    "st": "stamp"
+   },
+   "stk": [
+    "o076"
+   ],
+   "stkw": "líquido"
+  },
+  {
+   "i": 162,
+   "L": "full",
+   "q": "man in his 60s stretching legs",
+   "v": true,
+   "lab": {
+    "t": "TE MUEVES, SE MUEVE",
+    "w": "mueves",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "líquido"
+   }
+  },
+  {
+   "i": 163,
+   "L": "list",
+   "img": "s077",
+   "items": [
+    {
+     "t": "Cansarte antes",
+     "w": "cansarte",
+     "mk": "check"
+    },
+    {
+     "t": "Dormirte antes",
+     "w": "dormirte",
+     "mk": "check"
+    },
+    {
+     "t": "Notar las rodillas",
+     "w": "rodillas",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 164,
+   "L": "big",
+   "t": "ES NORMAL",
+   "w": "normal",
+   "stk": "o027"
+  },
+  {
+   "i": 165,
+   "L": "full",
+   "q": "group of seniors doing tai chi",
+   "v": true,
+   "lab": {
+    "t": "MANTENTE ACTIVO",
+    "w": "activo",
+    "st": "stamp"
+   },
+   "stk": "o073",
+   "stkw": "articulaciones"
+  },
+  {
+   "i": 166,
+   "L": "big",
+   "t": "70 AÑOS",
+   "w": "setenta",
+   "stk": "k:oido"
+  },
+  {
+   "i": 167,
+   "L": "full",
+   "q": "seniors dinner party talking",
+   "v": true,
+   "lab": {
+    "t": "TODOS A LA VEZ",
+    "w": "vez",
+    "st": "pill"
+   },
+   "stk": "o109",
+   "stkw": "gente"
+  },
+  {
+   "i": 168,
+   "L": "hero",
+   "img": "s078",
+   "lab": {
+    "t": "CUESTA SEGUIR",
+    "w": "cuesta",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:oido"
+   ],
+   "stkw": "voces"
+  },
+  {
+   "i": 169,
+   "L": "full",
+   "q": "man in his 70s cupping ear",
+   "v": false,
+   "lab": {
+    "t": "SE MEZCLAN",
+    "w": "mezclan",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "palabras"
+   }
+  },
+  {
+   "i": 170,
+   "L": "hero",
+   "img": "s079",
+   "lab": {
+    "t": "PRESBIACUSIA",
+    "w": "presbiacusia",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:oido"
+   ],
+   "stkw": "oído"
+  },
+  {
+   "i": 171,
+   "L": "full",
+   "q": "inner ear cochlea 3d animation",
+   "v": true,
+   "lab": {
+    "t": "LA CÓCLEA",
+    "w": "cóclea",
+    "st": "stamp"
+   },
+   "stk": "k:cerebro",
+   "stkw": "espiral"
+  },
+  {
+   "i": 172,
+   "L": "hero",
+   "img": "s080",
+   "lab": {
+    "t": "PELILLOS DIMINUTOS",
+    "w": "pelillos",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "células"
+  },
+  {
+   "i": 173,
+   "L": "flow",
+   "items": [
+    {
+     "r": "o082",
+     "t": "SONIDO",
+     "w": "sonido"
+    },
+    {
+     "r": "k:oido",
+     "t": "VIBRACIÓN",
+     "w": "vibración"
+    },
+    {
+     "r": "k:cerebro",
+     "t": "AL CEREBRO",
+     "w": "cerebro"
+    }
+   ]
+  },
+  {
+   "i": 174,
+   "L": "full",
+   "q": "wilting flower time lapse",
+   "v": true,
+   "lab": {
+    "t": "NO SE REGENERAN",
+    "w": "regeneran",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "problema"
+   }
+  },
+  {
+   "i": 175,
+   "L": "card",
+   "q": "construction worker using jackhammer",
+   "v": true,
+   "lab": {
+    "t": "RUIDO ACUMULADO",
+    "w": "ruido",
+    "st": "pill"
+   },
+   "stk": "s081",
+   "stkw": "perdiendo"
+  },
+  {
+   "i": 176,
+   "L": "hero",
+   "img": "s082",
+   "lab": {
+    "t": "SONIDOS AGUDOS",
+    "w": "agudos",
+    "st": "stamp"
+   },
+   "stk": [
+    "o082"
+   ],
+   "stkw": "fallar"
+  },
+  {
+   "i": 177,
+   "L": "big",
+   "t": "LA S Y LA F",
+   "w": "ese",
+   "stk": "k:oido"
+  },
+  {
+   "i": 178,
+   "L": "full",
+   "q": "man in his 70s confused listening",
+   "v": true,
+   "lab": {
+    "t": "OYES, PERO NO ENTIENDES",
+    "w": "entiendes",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "dice"
+   }
+  },
+  {
+   "i": 179,
+   "L": "card",
+   "q": "audiologist hearing test senior",
+   "v": false,
+   "lab": {
+    "t": "INSTITUTO DE LA SORDERA",
+    "w": "Sordera",
+    "st": "pill"
+   },
+   "stk": "k:medico",
+   "stkw": "Instituto"
+  },
+  {
+   "i": 180,
+   "L": "stat",
+   "num": {
+    "to": 1,
+    "suf": " de cada 3",
+    "w": "una"
+   },
+   "lab": {
+    "t": "de 65 a 74 años",
+    "w": "sesenta",
+    "st": "plain"
+   },
+   "img": "s083"
+  },
+  {
+   "i": 181,
+   "L": "card",
+   "q": "elderly woman wearing hearing aid",
+   "v": false,
+   "lab": {
+    "t": "CASI LA MITAD",
+    "w": "mitad",
+    "st": "pill"
+   },
+   "stk": "s084",
+   "stkw": "mayores"
+  },
+  {
+   "i": 182,
+   "L": "big",
+   "t": "ALGO QUE NO SE VE",
+   "w": "ve",
+   "stk": "k:lupa"
+  },
+  {
+   "i": 183,
+   "L": "hero",
+   "img": "s085",
+   "lab": {
+    "t": "SISTEMA INMUNE",
+    "w": "inmune",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:escudo"
+   ],
+   "stkw": "cumple"
+  },
+  {
+   "i": 184,
+   "L": "card",
+   "q": "thymus gland 3d anatomy",
+   "v": false,
+   "lab": {
+    "t": "EL TIMO",
+    "w": "timo",
+    "st": "pill"
+   },
+   "stk": "s086",
+   "stkw": "esternón"
+  },
+  {
+   "i": 185,
+   "L": "full",
+   "q": "teenagers laughing together outdoors",
+   "v": true,
+   "lab": {
+    "t": "DESDE LA ADOLESCENCIA",
+    "w": "adolescencia",
+    "st": "pill"
+   },
+   "stk": "k:grafico_baja",
+   "stkw": "encogerse"
+  },
+  {
+   "i": 186,
+   "L": "hero",
+   "img": "s087",
+   "lab": {
+    "t": "DEFENSAS MÁS LENTAS",
+    "w": "defensas",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:germen",
+    "o087"
+   ],
+   "stkw": "reaccionan",
+   "stkw2": "vacunas"
+  },
+  {
+   "i": 187,
+   "L": "card",
+   "q": "pharmacist talking to senior customer",
+   "v": false,
+   "lab": {
+    "t": "PROTEGEN ALGO MENOS",
+    "w": "proteger",
+    "st": "pill"
+   },
+   "stk": "k:escudo",
+   "stkw": "menos"
+  },
+  {
+   "i": 188,
+   "L": "big",
+   "t": "INMUNOSENESCENCIA",
+   "w": "inmunosenescencia",
+   "stk": "k:germen"
+  },
+  {
+   "i": 189,
+   "L": "q",
+   "img": "s088",
+   "lab": {
+    "t": "¿Qué significa para ti?",
+    "w": "significa"
+   },
+   "stk": "o088",
+   "stkw": "oír"
+  },
+  {
+   "i": 190,
+   "L": "full",
+   "q": "seniors laughing together in cafe",
+   "v": true,
+   "lab": {
+    "t": "SEGUIR CONECTADO",
+    "w": "conectado",
+    "st": "stamp"
+   },
+   "stk": "o109",
+   "stkw": "demás"
+  },
+  {
+   "i": 191,
+   "L": "duo",
+   "q": "senior hearing test with headphones",
+   "v": true,
+   "lab": {
+    "t": "OÍDO",
+    "w": "oído"
+   },
+   "q2": "optometrist examining elderly eyes",
+   "v2": true,
+   "w2": "vista",
+   "lab2": {
+    "t": "VISTA"
+   }
+  },
+  {
+   "i": 192,
+   "L": "hero",
+   "img": "s089",
+   "lab": {
+    "t": "VACUNAS PARA MAYORES",
+    "w": "vacunas",
+    "st": "stamp"
+   },
+   "stk": [
+    "o087"
+   ],
+   "stkw": "calendarios"
+  },
+  {
+   "i": 193,
+   "L": "big",
+   "t": "80 AÑOS",
+   "w": "ochenta",
+   "stk": "k:cerebro"
+  },
+  {
+   "i": 194,
+   "L": "full",
+   "q": "man in his 80s thinking",
+   "v": false,
+   "lab": {
+    "t": "EL QUE MÁS MIEDO DA",
+    "w": "miedo",
+    "st": "pill"
+   },
+   "stk": "k:reloj_arena",
+   "stkw": "envejezca"
+  },
+  {
+   "i": 195,
+   "L": "hero",
+   "img": "s090",
+   "lab": {
+    "t": "BUENAS NOTICIAS",
+    "w": "buenas",
+    "st": "stamp"
+   },
+   "stk": [
+    "o027"
+   ],
+   "stkw": "noticias"
+  },
+  {
+   "i": 196,
+   "L": "card",
+   "q": "man in his 80s playing chess",
+   "v": true,
+   "lab": {
+    "t": "VA BAJANDO",
+    "w": "bajando",
+    "st": "pill"
+   },
+   "stk": "o091",
+   "stkw": "velocidad"
+  },
+  {
+   "i": 197,
+   "L": "full",
+   "q": "elderly woman reading on bench",
+   "v": true,
+   "lab": {
+    "t": "POCO A POCO",
+    "w": "poco",
+    "st": "stamp"
+   },
+   "stk": "k:reloj_arena",
+   "stkw": "Instituto"
+  },
+  {
+   "i": 198,
+   "L": "list",
+   "img": "s092",
+   "items": [
+    {
+     "t": "Una palabra",
+     "w": "palabra",
+     "mk": "check"
+    },
+    {
+     "t": "Un nombre",
+     "w": "nombre",
+     "mk": "check"
+    },
+    {
+     "t": "Dos cosas a la vez",
+     "w": "dos",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 199,
+   "L": "big",
+   "t": "SE MANTIENEN…",
+   "w": "mantienen",
+   "stk": "k:cerebro"
+  },
+  {
+   "i": 200,
+   "L": "full",
+   "q": "elderly man reading thick book",
+   "v": true,
+   "lab": {
+    "t": "¡CRECEN!",
+    "w": "crecen",
+    "st": "stamp"
+   },
+   "stk": "k:grafico_sube",
+   "stkw": "vocabulario"
+  },
+  {
+   "i": 201,
+   "L": "hero",
+   "img": "s093",
+   "lab": {
+    "t": "VOCABULARIO MÁS AMPLIO",
+    "w": "amplio",
+    "st": "stamp"
+   },
+   "stk": [
+    "o093"
+   ],
+   "stkw": "matices"
+  },
+  {
+   "i": 202,
+   "L": "card",
+   "q": "scientists reviewing papers in office",
+   "v": false,
+   "num": {
+    "to": 2015,
+    "w": "dos"
+   },
+   "lab": {
+    "t": "DECENAS DE MILES",
+    "w": "decenas",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "estudio"
+  },
+  {
+   "i": 203,
+   "L": "stat",
+   "num": {
+    "to": 65,
+    "pre": "+",
+    "suf": " años",
+    "w": "sesenta"
+   },
+   "lab": {
+    "t": "sigue mejorando",
+    "w": "mejorando",
+    "st": "plain"
+   },
+   "img": "s094"
+  },
+  {
+   "i": 204,
+   "L": "full",
+   "q": "woman in her 70s reading book",
+   "v": false,
+   "lab": {
+    "t": "HASTA LOS 70",
+    "w": "setenta",
+    "st": "stamp"
+   },
+   "stk": "k:grafico_sube",
+   "stkw": "casos"
+  },
+  {
+   "i": 205,
+   "L": "card",
+   "q": "man in his 80s teaching young man",
+   "v": true,
+   "lab": {
+    "t": "TODO LO APRENDIDO",
+    "w": "aprendido",
+    "st": "pill"
+   },
+   "stk": "o095",
+   "stkw": "vida"
+  },
+  {
+   "i": 206,
+   "L": "list",
+   "img": "s095",
+   "items": [
+    {
+     "t": "Experiencia",
+     "w": "experiencia",
+     "mk": "check"
+    },
+    {
+     "t": "Conocer el mundo",
+     "w": "conocimiento",
+     "mk": "check"
+    },
+    {
+     "t": "Leer a las personas",
+     "w": "leer",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 207,
+   "L": "hero",
+   "img": "s096",
+   "lab": {
+    "t": "CAMBIA Y SE ADAPTA",
+    "w": "cambiar",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro"
+   ],
+   "stkw": "cerebro"
+  },
+  {
+   "i": 208,
+   "L": "full",
+   "q": "man in his 80s learning guitar",
+   "v": true,
+   "lab": {
+    "t": "RECETA, CANCIÓN, IDIOMA",
+    "w": "receta",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "aprendes"
+   }
+  },
+  {
+   "i": 209,
+   "L": "card",
+   "q": "neurons firing 3d animation",
+   "v": true,
+   "lab": {
+    "t": "REFUERZAN CONEXIONES",
+    "w": "refuerzan",
+    "st": "pill"
+   },
+   "stk": "o096",
+   "stkw": "neuronas"
+  },
+  {
+   "i": 210,
+   "L": "big",
+   "t": "PLASTICIDAD",
+   "w": "plasticidad",
+   "stk": "k:cerebro"
+  },
+  {
+   "i": 211,
+   "L": "hero",
+   "img": "s097",
+   "lab": {
+    "t": "LA DEMENCIA",
+    "w": "demencia",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "dato"
+  },
+  {
+   "i": 212,
+   "L": "full",
+   "q": "elderly couple walking in park",
+   "v": true,
+   "lab": {
+    "t": "NO ES INEVITABLE",
+    "w": "inevitable",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "envejecimiento"
+   }
+  },
+  {
+   "i": 213,
+   "L": "card",
+   "q": "elderly friends playing cards",
+   "v": true,
+   "lab": {
+    "t": "LA CABEZA CLARA",
+    "w": "clara",
+    "st": "pill"
+   },
+   "stk": "s098",
+   "stkw": "ochenta"
+  },
+  {
+   "i": 214,
+   "L": "vs",
+   "a": {
+    "r": "k:llaves",
+    "t": "OLVIDAR LAS LLAVES",
+    "w": "llaves"
+   },
+   "b": {
+    "r": "k:termometro",
+    "t": "ENFERMEDAD",
+    "w": "enfermedad"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 215,
+   "L": "hero",
+   "img": "s099",
+   "lab": {
+    "t": "MÁQUINA DE APRENDER",
+    "w": "máquina",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro"
+   ],
+   "stkw": "cerebro"
+  },
+  {
+   "i": 216,
+   "L": "big",
+   "t": "90 AÑOS",
+   "w": "noventa",
+   "stk": "k:reloj_arena"
+  },
+  {
+   "i": 217,
+   "L": "full",
+   "q": "elderly woman blowing birthday candles",
+   "v": true,
+   "lab": {
+    "t": "CADA VEZ MÁS",
+    "w": "más",
+    "st": "pill"
+   },
+   "stk": "k:grafico_sube",
+   "stkw": "personas"
+  },
+  {
+   "i": 218,
+   "L": "stat",
+   "num": {
+    "to": 3,
+    "pre": "×",
+    "w": "triplicará"
+   },
+   "lab": {
+    "t": "de 2020 a 2050",
+    "w": "dos",
+    "st": "plain"
+   },
+   "img": "s101"
+  },
+  {
+   "i": 219,
+   "L": "full",
+   "q": "crowd of elderly people in park",
+   "v": true,
+   "num": {
+    "to": 426,
+    "suf": " MILLONES",
+    "w": "cuatrocientos"
+   },
+   "lab": {
+    "t": "DE 80 AÑOS O MÁS",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 220,
+   "L": "q",
+   "img": "s102",
+   "lab": {
+    "t": "¿Por qué llegan mejor?",
+    "w": "mejor"
+   },
+   "stk": "k:lupa",
+   "stkw": "pregunta"
+  },
+  {
+   "i": 221,
+   "L": "duo",
+   "q": "dna helix 3d animation",
+   "v": true,
+   "lab": {
+    "t": "GENES",
+    "w": "genes"
+   },
+   "q2": "four leaf clover close up",
+   "v2": false,
+   "w2": "suerte",
+   "lab2": {
+    "t": "SUERTE"
+   }
+  },
+  {
+   "i": 222,
+   "L": "hero",
+   "img": "s103",
+   "lab": {
+    "t": "DOS COSAS",
+    "w": "dos",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "ciencia"
+  },
+  {
+   "i": 223,
+   "L": "big",
+   "t": "1. MOVERSE",
+   "w": "moverse",
+   "stk": "o104"
+  },
+  {
+   "i": 224,
+   "L": "full",
+   "q": "nursing home elderly residents",
+   "v": false,
+   "num": {
+    "to": 10,
+    "suf": " personas",
+    "w": "diez"
+   },
+   "lab": {
+    "t": "DE UNOS 90 AÑOS",
+    "w": "noventa",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 225,
+   "L": "card",
+   "q": "elderly man leg press exercise",
+   "v": true,
+   "lab": {
+    "t": "FUERZA DE PIERNAS",
+    "w": "piernas",
+    "st": "pill"
+   },
+   "stk": "o008",
+   "stkw": "fuerza"
+  },
+  {
+   "i": 226,
+   "L": "hero",
+   "img": "s105",
+   "lab": {
+    "t": "EN 8 SEMANAS",
+    "w": "ocho",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:grafico_sube"
+   ],
+   "stkw": "aumentaron"
+  },
+  {
+   "i": 227,
+   "L": "stat",
+   "num": {
+    "to": 174,
+    "pre": "+",
+    "suf": " %",
+    "w": "ciento"
+   },
+   "lab": {
+    "t": "y más soltura",
+    "w": "soltura",
+    "st": "plain"
+   },
+   "img": "s106"
+  },
+  {
+   "i": 228,
+   "L": "full",
+   "q": "man in his 80s lifting dumbbells",
+   "v": true,
+   "lab": {
+    "t": "MENSAJE ENORME",
+    "w": "enorme",
+    "st": "stamp"
+   },
+   "stk": "o106",
+   "stkw": "grupo"
+  },
+  {
+   "i": 229,
+   "L": "card",
+   "q": "elderly woman strength training gym",
+   "v": true,
+   "lab": {
+    "t": "A CUALQUIER EDAD",
+    "w": "edad",
+    "st": "pill"
+   },
+   "stk": "k:bateria_llena",
+   "stkw": "músculos"
+  },
+  {
+   "i": 230,
+   "L": "hero",
+   "img": "s107",
+   "lab": {
+    "t": "LA OMS ANIMA",
+    "w": "anima",
+    "st": "stamp"
+   },
+   "stk": [
+    "o104"
+   ],
+   "stkw": "actividad"
+  },
+  {
+   "i": 231,
+   "L": "list",
+   "img": "s106",
+   "items": [
+    {
+     "t": "Fuerza",
+     "w": "fuerza",
+     "mk": "check"
+    },
+    {
+     "t": "Equilibrio",
+     "w": "equilibrio",
+     "mk": "check"
+    },
+    {
+     "t": "Menos caídas",
+     "w": "caídas",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 232,
+   "L": "big",
+   "t": "2. LA GENTE",
+   "w": "gente",
+   "stk": "o109"
+  },
+  {
+   "i": 233,
+   "L": "full",
+   "q": "multigenerational family dinner outdoors",
+   "v": true,
+   "num": {
+    "to": 300000,
+    "pre": "+",
+    "w": "trescientas"
+   },
+   "lab": {
+    "t": "PERSONAS",
+    "w": "personas",
+    "st": "stamp"
+   }
+  },
+  {
+   "i": 234,
+   "L": "stat",
+   "num": {
+    "to": 50,
+    "pre": "+",
+    "suf": " %",
+    "w": "cincuenta"
+   },
+   "lab": {
+    "t": "de probabilidades",
+    "w": "probabilidades",
+    "st": "plain"
+   },
+   "img": "s109"
+  },
+  {
+   "i": 235,
+   "L": "card",
+   "q": "grandparents hugging grandchildren",
+   "v": true,
+   "lab": {
+    "t": "FACTORES DE RIESGO",
+    "w": "riesgo",
+    "st": "pill"
+   },
+   "stk": "s110",
+   "stkw": "compararon"
+  },
+  {
+   "i": 236,
+   "L": "vs",
+   "a": {
+    "r": "k:cigarrillo",
+    "t": "TABACO",
+    "w": "tabaco"
+   },
+   "b": {
+    "r": "o109",
+    "t": "AMIGOS",
+    "w": "amigos"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 237,
+   "L": "full",
+   "q": "elderly friends talking on park bench",
+   "v": true,
+   "lab": {
+    "t": "UNA CHARLA",
+    "w": "charla",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "parque"
+   }
+  },
+  {
+   "i": 238,
+   "L": "q",
+   "img": "s111",
+   "lab": {
+    "t": "¿Qué significa para ti?",
+    "w": "significa"
+   },
+   "stk": "o027",
+   "stkw": "cuenta"
+  },
+  {
+   "i": 239,
+   "L": "full",
+   "q": "woman in her 70s dancing joyfully",
+   "v": true,
+   "lab": {
+    "t": "NO ES APAGARSE",
+    "w": "apagarse",
+    "st": "stamp"
+   },
+   "stk": "k:bateria_llena",
+   "stkw": "cuerpo"
+  },
+  {
+   "i": 240,
+   "L": "hero",
+   "img": "s112",
+   "lab": {
+    "t": "SIEMPRE RESPONDE",
+    "w": "responder",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:rayo"
+   ],
+   "stkw": "haces"
+  },
+  {
+   "i": 241,
+   "L": "flow",
+   "items": [
+    {
+     "r": "circle_01",
+     "t": "30",
+     "w": "treinta"
+    },
+    {
+     "r": "circle_07",
+     "t": "60",
+     "w": "sesenta"
+    },
+    {
+     "r": "circle_10",
+     "t": "90",
+     "w": "noventa"
+    }
+   ]
+  },
+  {
+   "i": 242,
+   "L": "card",
+   "q": "diverse group of people smiling",
+   "v": false,
+   "lab": {
+    "t": "CADA CUERPO ES DISTINTO",
+    "w": "distinto",
+    "st": "pill"
+   },
+   "stk": "s113",
+   "stkw": "cuerpo"
+  },
+  {
+   "i": 243,
+   "L": "duo",
+   "q": "senior runner in marathon race",
+   "v": true,
+   "lab": {
+    "t": "70 AÑOS",
+    "w": "setenta"
+   },
+   "q2": "man in his 40s with back pain",
+   "v2": false,
+   "w2": "cuarenta",
+   "lab2": {
+    "t": "40 AÑOS"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 244,
+   "L": "hero",
+   "img": "s114",
+   "lab": {
+    "t": "HABLA CON TU MÉDICO",
+    "w": "médico",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:medico"
+   ],
+   "stkw": "salud"
+  },
+  {
+   "i": 245,
+   "L": "big",
+   "t": "¡SUSCRÍBETE!",
+   "w": "suscríbete",
+   "stk": "k:cama"
+  },
+  {
+   "i": 246,
+   "L": "full",
+   "q": "man turning off bedside lamp",
+   "v": true,
+   "lab": {
+    "t": "CADA NOCHE",
+    "w": "noche",
+    "st": "pill"
+   },
+   "stk": "k:luna",
+   "stkw": "pensarlo"
+  },
+  {
+   "i": 247,
+   "L": "hero",
+   "img": "s115",
+   "lab": {
+    "t": "Y LUEGO, MUCHOS MÁS",
+    "w": "luego",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cama"
+   ],
+   "stkw": "muchos"
+  }
+ ]
+}

@@ -25,6 +25,7 @@ const ref = (r) => {
 const stockKey = (q, v) => `${v ? "v" : "p"}:${String(q).toLowerCase().trim()}`;
 const norm = (t) => t.toLowerCase().normalize("NFD").replace(/[̀-ͯ]/g, "").replace(/[^a-z0-9ñ]/g, "");
 const est = (t, size) => t.length * size * 0.56 + size * 0.7; // ancho aprox. de un texto con caja
+const numFit = (n, size, maxW) => { const t = `${n.pre ?? ""}${n.to}${n.suf ?? ""}`; return Math.min(size, Math.floor(maxW / (t.length * 0.66))); };
 const fit = (t, size, maxW) => { let s = size; while (s > 40 && est(t, s) > maxW) s -= 4; return s; };
 
 const out = []; let realCount = 0, nShots = 0;
@@ -56,7 +57,7 @@ for (const s of S) {
   if (L2 === "full") {
     realCount++;
     add(media(p.q, p.v, { x: 960, y: 540, w: 1920, h: 1080, full: true }, { kb: 0.12, fx: m ? 35 : 65 }));
-    if (p.num) add({ k: "num", from: p.num.from ?? 0, to: p.num.to, prefix: p.num.pre, suffix: p.num.suf, dec: p.num.dec, x: X(640), y: 500, size: 260, color: "white", outline: true, at: T(p.num.w), dur: 1.0 });
+    if (p.num) add({ k: "num", from: p.num.from ?? 0, to: p.num.to, prefix: p.num.pre, suffix: p.num.suf, dec: p.num.dec, x: X(640), y: 500, size: numFit(p.num, 260, 1000), color: "white", outline: true, at: T(p.num.w), dur: 1.0 });
     if (p.lab) add(lab(p.lab, 960, 945, 1500, { size: 78, onPhoto: true }));
     const st = [].concat(p.stk || []).map(ref).filter(Boolean)[0]; if (st) add({ k: "img", src: st, x: X(1590), y: 520, w: 250, at: T(p.stkw), in: "pop", idle: "float", disc: true });
     if (p.mk) add({ k: "mark", type: p.mk.type || p.mk, x: X(1590), y: 300, size: 140, at: T(p.mk.w) });
@@ -68,7 +69,7 @@ for (const s of S) {
     if (st) { add({ k: "img", src: st, x: X(1560), y: 700, w: 380, at: T(p.stkw), in: "drop", idle: "float" }); add(lab(p.lab, X(1575), 320, 580)); add({ k: "arrow", x1: X(1400), y1: 640, x2: X(1260), y2: 560, bend: m ? -0.3 : 0.3, at: Math.min(t1 - 0.4, (els.at(-2)?.at ?? t0) + 0.35), color: "red" }); }
     else add(lab(p.lab, X(1575), 560, 580, { size: 86 }));
     if (p.mk) add({ k: "mark", type: p.mk.type || p.mk, x: X(1180), y: 300, size: 130, at: T(p.mk.w) });
-    if (p.num) add({ k: "num", from: p.num.from ?? 0, to: p.num.to, prefix: p.num.pre, suffix: p.num.suf, dec: p.num.dec, x: X(1560), y: st ? 330 : 380, size: 170, color: "red", at: T(p.num.w), dur: 0.9 });
+    if (p.num) add({ k: "num", from: p.num.from ?? 0, to: p.num.to, prefix: p.num.pre, suffix: p.num.suf, dec: p.num.dec, x: X(1575), y: st ? 330 : 380, size: numFit(p.num, 170, 560), color: "red", at: T(p.num.w), dur: 0.9 });
   } else if (L2 === "duo") {
     realCount++;
     add(media(p.q, p.v, { x: 490, y: 520, w: 840, h: 540, rot: -2 }, { in: "left" }));
@@ -82,7 +83,7 @@ for (const s of S) {
       add({ k: "img", src: it.src, x: xs[j], y: 560, w, at, in: j % 2 ? "drop" : "pop", idle: "bob" }); if (it.t) add({ ...lab({ t: it.t, st: "plain" }, xs[j], 860, n === 3 ? 520 : 700, { size: 70 }), at: Math.min(at + 0.1, t1 - 0.3), in: "pop" }); });
     Object.assign(cam, { z0: 1, z1: 1.05 });
   } else if (L2 === "stat") {
-    const n = p.num || {}; const txt = `${n.pre ?? ""}${n.to}${n.suf ?? ""}`; const size = txt.length > 6 ? 200 : txt.length > 4 ? 250 : 300;
+    const n = p.num || {}; const txt = `${n.pre ?? ""}${n.to}${n.suf ?? ""}`; const size = numFit(n, 300, 880);
     const img = ref(p.img) || [].concat(p.stk || []).map(ref).filter(Boolean)[0];
     const nx = img ? X(620) : 960;
     add({ k: "num", from: n.from ?? 0, to: n.to, prefix: n.pre, suffix: n.suf, dec: n.dec, x: nx, y: 500, size, color: "red", at: T(n.w), dur: 1.0 });
@@ -125,7 +126,7 @@ for (const s of S) {
       const sAt = els.find(e => e.src === sts[0])?.at ?? t0; add({ k: "arrow", x1: X(1230), y1: 700, x2: X(1020), y2: 640, bend: m ? -0.3 : 0.3, at: Math.min(t1 - 0.4, sAt + 0.35), color: "red" }); }
     else add(lab(p.lab, X(1440), 540, 760, { size: 92 }));
     if (p.mk) { const lb = els.find(e => e.k === "text"); add({ k: "mark", type: p.mk.type || p.mk, x: X(1440), y: lb ? 160 + 330 : 300, size: 120, at: T(p.mk.w) }); }
-    if (p.num) add({ k: "num", from: p.num.from ?? 0, to: p.num.to, prefix: p.num.pre, suffix: p.num.suf, dec: p.num.dec, x: X(1440), y: sts.length ? 540 : 800, size: 150, color: "red", at: T(p.num.w), dur: 0.9 });
+    if (p.num) add({ k: "num", from: p.num.from ?? 0, to: p.num.to, prefix: p.num.pre, suffix: p.num.suf, dec: p.num.dec, x: X(1440), y: sts.length ? 540 : 800, size: numFit(p.num, 150, 700), color: "red", at: T(p.num.w), dur: 0.9 });
   }
   if (!els.length) { const img = ref(s.near[0]); if (img) els.push({ k: "img", src: img, x: 960, y: 600, w: 800, h: 820, at: t0, in: "pop", idle: "bob" }); }
   // nada antes del plano ni pegado al final
