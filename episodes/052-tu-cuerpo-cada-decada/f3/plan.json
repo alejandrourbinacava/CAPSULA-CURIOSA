@@ -333,15 +333,16 @@
   },
   {
    "i": 23,
-   "L": "full",
-   "q": "man in his 30s on bathroom scale",
-   "v": true,
+   "L": "hero",
+   "img": "s016",
    "lab": {
     "t": "¿SE FRENA?",
     "w": "frena",
     "st": "stamp"
    },
-   "stk": "k:llama",
+   "stk": [
+    "k:llama"
+   ],
    "stkw": "metabolismo"
   },
   {
@@ -1154,7 +1155,7 @@
    "lab": {
     "t": "DORSO DE LA MANO"
    },
-   "q2": "inner forearm skin close up",
+   "q2": "woman touching her inner arm skin",
    "v2": false,
    "w2": "brazo",
    "lab2": {
@@ -1206,7 +1207,7 @@
   {
    "i": 87,
    "L": "card",
-   "q": "hair strands macro close up",
+   "q": "grey hair strands close up",
    "v": true,
    "lab": {
     "t": "MELANINA",
@@ -1630,7 +1631,7 @@
   {
    "i": 119,
    "L": "full",
-   "q": "human heart beating 3d animation",
+   "q": "anatomical heart model rotating",
    "v": true,
    "lab": {
     "t": "SIN DESCANSAR",
@@ -1975,7 +1976,7 @@
   {
    "i": 144,
    "L": "card",
-   "q": "man in his 60s cycling",
+   "q": "senior man riding bicycle",
    "v": true,
    "lab": {
     "t": "EL GASTO BAJA",
@@ -2142,7 +2143,7 @@
   {
    "i": 156,
    "L": "card",
-   "q": "knee joint 3d animation",
+   "q": "knee joint anatomy model",
    "v": false,
    "lab": {
     "t": "EL CARTÍLAGO",
@@ -2155,7 +2156,7 @@
   {
    "i": 157,
    "L": "full",
-   "q": "ice skating rink smooth ice",
+   "q": "ice skaters gliding on rink",
    "v": true,
    "lab": {
     "t": "LISO COMO EL HIELO",
@@ -2347,7 +2348,7 @@
   {
    "i": 171,
    "L": "full",
-   "q": "inner ear cochlea 3d animation",
+   "q": "doctor examining ear with otoscope",
    "v": true,
    "lab": {
     "t": "LA CÓCLEA",
@@ -2444,7 +2445,7 @@
   {
    "i": 178,
    "L": "full",
-   "q": "man in his 70s confused listening",
+   "q": "elderly man confused during conversation",
    "v": true,
    "lab": {
     "t": "OYES, PERO NO ENTIENDES",
@@ -2521,7 +2522,7 @@
   {
    "i": 184,
    "L": "card",
-   "q": "thymus gland 3d anatomy",
+   "q": "human anatomy model on desk",
    "v": false,
    "lab": {
     "t": "EL TIMO",

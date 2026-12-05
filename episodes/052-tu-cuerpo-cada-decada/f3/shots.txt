@@ -1,0 +1,320 @@
+# PLANOS de 052-tu-cuerpo-cada-decada — 248 planos (980 s)
+# Formato: [nº] duración | texto de la voz | dibujos de su escena
+
+## PUNTO 1 — 30 AÑOS HUESOS AL MÁXIMO
+Dibujos de este punto: s001 = the man at about 30 years old, young and fit, standing proudly on top of a small green hill, planting a little red flag · s002 = the man at about 30 years old, young and fit, holding up a big X-ray of a strong thick bone and smiling · o002 = a simple bar chart where the tallest bar is highlighted with a star · s003 = the man at about 30 years old, young and fit, tapping a big friendly cartoon bone that has small sparkles around it, curious · s004 = OBJ: tiny cute cartoon worker cells wearing hard hats, repairing a big bone like a road crew with little shovels and bricks · s005 = the man at about 30 years old, young and fit, pointing at a friendly cartoon skeleton standing next to him · o005 = a wall calendar with circular renewal arrows around it · s006 = the man at about 30 years old, young and fit, holding a balance scale with a bone on each side, one side slightly lower · s007 = the man at about 30 years old, young and fit, flexing his arm proudly in front of a mirror · o007 = a red flexed arm muscle icon · s008 = the man at about 30 years old, young and fit, dropping a small bone-shaped coin into a big pink piggy bank · o008 = a small dumbbell · s009 = the man at about 30 years old, young and fit, happily climbing a staircase carrying a grocery bag · o009 = a pair of walking shoes · s010 = the man at about 30 years old, young and fit, walking happily along a winding path that continues toward a sunny horizon
+(también circle_01 = the man: the man at about 30 years old, young and fit, proudly holding a big strong white bone over his shoulder like a trophy, standing on top of a small green hill)
+[0] 5.0s | Treinta años. Por fuera quizá no notas nada, pero por dentro tu cuerpo acaba de | s001
+[1] 3.7s | llegar a la cima de una montaña que ha tardado tres décadas en subir. | s001
+[2] 4.9s | Según la Clínica Mayo, la mayoría de las personas alcanza alrededor de esta edad su | s002,o002
+[3] 5.1s | máxima masa ósea. Es decir, tus huesos nunca habían sido tan densos. | s002,o002
+[4] 3.5s | ¿Y por qué justo ahora? Porque el hueso no es una piedra. | s003
+[5] 3.6s | Es un tejido vivo que se destruye y se reconstruye sin parar. | s003
+[6] 4.2s | Unas células van retirando hueso viejo y otras van poniendo hueso nuevo, | s004
+[7] 4.2s | como una cuadrilla que arregla una carretera mientras siguen pasando coches. | s004
+[8] 4.3s | Durante tu infancia y tu juventud, la cuadrilla que construye iba ganando. | s004
+[9] 5.0s | Y aquí viene lo sorprendente: en un adulto, la mayor parte del esqueleto se renueva más o menos | s005,o005
+[10] 4.4s | cada diez años. El hueso que tienes hoy no es el mismo que tenías de niño. | s005,o005,s006
+[11] 2.9s | A partir de ahora, la balanza cambia un poco. | s006
+[12] 4.8s | El cuerpo sigue renovando hueso, pero poco a poco empieza a retirar algo más de lo que | s006
+[13] 3.3s | construye. Con tus músculos pasa algo parecido: | s006,s007,o007
+[14] 5.6s | están en su mejor momento, y desde aquí la tendencia natural es que vayan menguando muy despacio. | s007,o007,s008,o008
+[15] 4.9s | Pero esto no es una mala noticia. Piensa en tus huesos y en tus músculos como en una cuenta de | s008,o008
+[16] 5.2s | ahorro. Todo lo que has guardado hasta ahora es lo que tendrás para gastar durante el resto de tu vida. | s008,o008
+[17] 3.1s | Y lo mejor es que esa cuenta no se cierra a los treinta. | s009,o009
+[18] 4.1s | El hueso se refuerza justo donde recibe esfuerzo, así que caminar, | s009,o009
+[19] 3.6s | subir escaleras o cargar peso le siguen dando trabajo. | s009,o009
+[20] 5.2s | A los treinta no empieza el declive. Empieza la parte del viaje en la que lo que haces cada día cuenta | s009,o009,s010
+[21] 0.6s | todavía más. | s010
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[22] 1.9s | Treinta y cinco años. | s011
+
+## PUNTO 2 — 35 AÑOS TU METABOLISMO
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s012 = the man at about 35 years old, holding open a big science magazine with a surprised face · s013 = the man at about 35 years old, standing next to a big world globe surrounded by many tiny people of all ages, from babies to grandparents · o013 = a world globe with many small colored pins · s014 = the man at about 35 years old, drinking a glass of water while holding a small sample tube in the other hand · s015 = the man at about 35 years old, pointing at a big line chart with a long flat line in the middle · o015 = a simple line chart with a long flat plateau and a gentle drop at the very end · s016 = the man at about 35 years old, standing on a bathroom scale, scratching his head, puzzled · s017 = the man at about 35 years old, sitting at an office desk in front of a laptop, stretching his tired back · o017 = a comfy sofa with a TV remote on it · s018 = the man at about 35 years old, looking at his own arm muscle through a big magnifying glass · s019 = the man at about 35 years old, watching a big sand hourglass whose sand grains are tiny red muscle shapes, calm · o019 = a simple bar chart with bars getting slightly shorter · s020 = the man at about 35 years old, holding a happy one-year-old baby who is waving its arms full of energy · o020 = a baby bottle with a small yellow lightning bolt · s021 = the man at about 35 years old, patting the shiny engine of an open car hood, smiling and confident
+(también circle_02 = the man: the man at about 35 years old, holding a lantern with a bright warm flame inside, a bathroom scale at his feet, relaxed)
+[23] 4.7s | Seguro que lo has oído mil veces: a partir de los treinta el metabolismo se frena, | s011
+[24] 3.6s | y por eso engordamos. Pues la ciencia dice otra cosa. | s011,s012
+[25] 5.4s | En el año dos mil veintiuno, un equipo dirigido por el antropólogo Herman Pontzer publicó | s012
+[26] 4.9s | en la revista Science uno de los estudios más grandes que se han hecho sobre este tema. | s012
+[27] 5.3s | Midieron cuánta energía gastaban más de seis mil cuatrocientas personas de veintinueve países, | s013,o013
+[28] 4.2s | desde bebés de pocos días hasta personas de noventa y cinco años. | s013,o013
+[29] 5.1s | Y no lo calcularon a ojo: usaron un método con agua marcada que mide el gasto real durante días | s014
+[30] 4.4s | de vida normal. ¿El resultado? Si tienes en cuenta el tamaño del cuerpo, | s014,s015,o015
+[31] 5.0s | el gasto de energía se mantiene prácticamente estable desde los veinte hasta los sesenta años. | s015,o015
+[32] 3.5s | Ni a los treinta, ni a los cuarenta, ni a los cincuenta se desploma. | s015,o015
+[33] 5.2s | Entonces, ¿por qué tanta gente nota que a esta edad le cuesta más mantener el peso? | s015,o015,s016
+[34] 2.5s | Los investigadores apuntan a otras cosas: | s016,s017,o017
+[35] 4.2s | nos movemos menos, el trabajo es más sentado, cambian los horarios, | s017,o017
+[36] 3.8s | el sueño y la comida. Y hay algo más silencioso: | s017,o017,s018
+[37] 4.1s | tus músculos. El músculo gasta energía incluso cuando descansas, | s018
+[38] 5.0s | y según una revisión científica, a partir de los treinta se pierde de media entre un | s019,o019
+[39] 3.3s | tres y un ocho por ciento de masa muscular por década. | s019,o019
+[40] 3.2s | Es poco a poco, casi invisible, pero suma. | s019,o019
+[41] 4.0s | ¿Y sabes quién tiene el récord del metabolismo? Los bebés de un año. | s020,o020
+[42] 5.3s | Para su tamaño, queman energía alrededor de un cincuenta por ciento más rápido que un adulto. | s020,o020
+[43] 2.6s | Así que la idea importante para ti es esta: | s020,o020,s021
+[44] 2.7s | tu motor no se ha estropeado a los treinta y cinco. | s021
+[45] 2.2s | Lo que más cambia es cómo lo usas. | s021
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[46] 1.2s | Cuarenta años. | s022
+
+## PUNTO 3 — 40 AÑOS VISTA CANSADA
+Dibujos de este punto: s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s023 = the man at about 40 years old, first faint lines on his forehead, rubbing his tired eyes while holding an open book · s024 = the man at about 40 years old, first faint lines on his forehead, turning the focus ring of a big camera lens, concentrating · o024 = a cartoon eye lens changing from flat to round with a small arrow · s025 = the man at about 40 years old, first faint lines on his forehead, squeezing a soft colorful gummy candy between his fingers, amused · o025 = a book with blurry lines of writing · s026 = the man at about 40 years old, first faint lines on his forehead, standing next to an eye chart on a stand, pointing at it · o026 = a pair of reading glasses · s027 = the man at about 40 years old, first faint lines on his forehead, reading calmly on a sofa with a relaxed shrug and a smile · o027 = a green check mark · s028 = OBJ: a big friendly cartoon eye with a small pupil and little arrows pointing inward · s029 = the man at about 40 years old, first faint lines on his forehead, reading a newspaper under a bright desk lamp · o029 = a glowing light bulb · s030 = the man at about 40 years old, first faint lines on his forehead, holding a book far away from his face and nodding knowingly · s031 = the man at about 40 years old, first faint lines on his forehead, trying on reading glasses in front of a mirror, happy with the result
+(también circle_03 = the man: the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it, reading glasses resting on his head)
+[47] 4.6s | Un día estás leyendo la letra pequeña de un envase o un mensaje en el móvil y, | s022
+[48] 2.8s | sin darte cuenta, estiras el brazo para alejarlo. | s022
+[49] 2.8s | Las letras se ven mejor un poco más lejos. | s022
+[50] 4.1s | Bienvenido a la presbicia, lo que mucha gente llama vista cansada. | s023
+[51] 3.4s | ¿Qué está pasando? Dentro de tu ojo hay una lente natural, | s023
+[52] 4.9s | el cristalino. Para enfocar algo cercano, unos músculos diminutos cambian su forma y la | s023,s024,o024
+[53] 3.5s | hacen más redonda, igual que una cámara que ajusta el enfoque. | s024,o024
+[54] 3.9s | De joven, ese cristalino es flexible, casi como una gominola. | s025,o025
+[55] 4.4s | Pero con los años se va endureciendo, y le cuesta cada vez más cambiar de forma. | s025,o025
+[56] 4.9s | Resultado: lo lejano lo sigues viendo bien, pero lo cercano se vuelve borroso. | s025,o025
+[57] 5.0s | Muchas personas empiezan a notarlo hacia los cuarenta, y según el Instituto Nacional del Ojo de Estados | s026,o026
+[58] 4.9s | Unidos, le llega a todo el mundo, normalmente a partir de los cuarenta y cinco. | s026,o026
+[59] 3.2s | Da igual si has tenido una vista perfecta toda la vida. | s027,o027
+[60] 3.0s | No es una enfermedad, ni significa que hayas hecho nada mal. | s027,o027
+[61] 2.4s | Y hay otro cambio curioso. | s028
+[62] 3.2s | Tu pupila, el agujero negro por el que entra la luz, | s028
+[63] 2.6s | se va haciendo más pequeña con los años. | s028
+[64] 5.4s | Según MedlinePlus, a los sesenta puede quedarse en un tercio del tamaño que tenía a los veinte. | s029,o029
+[65] 3.7s | Por eso con la edad necesitas más luz para leer lo mismo. | s029,o029
+[66] 4.9s | ¿Qué significa para ti? Que si te descubres alejando el libro o te cansan los ojos al leer de | s030
+[67] 4.5s | cerca, no es imaginación. Es tu cristalino cumpliendo años. | s030
+[68] 4.8s | Una revisión de la vista lo comprueba en un rato, y para muchísima gente la solución es tan | s030,s031
+[69] 1.5s | sencilla como unas gafas de cerca. | s031
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[70] 2.0s | Cuarenta y cinco años. | s032
+
+## PUNTO 4 — 45 AÑOS PIEL Y CANAS
+Dibujos de este punto: s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s033 = OBJ: a friendly cartoon cross-section of skin layers with springy fibers inside like a mattress · o033 = a coiled metal spring · s034 = the man at about 45 years old, a few grey hairs at the temples, holding a thin sheet of paper up to the light next to a thick folded blanket · s035 = the man at about 45 years old, a few grey hairs at the temples, squinting under a big bright sun, holding a sun hat · o035 = a big smiling cartoon sun with rays · s036 = the man at about 45 years old, a few grey hairs at the temples, comparing the back of his hand with the inside of his forearm · o036 = a bottle of sunscreen · s037 = the man at about 45 years old, a few grey hairs at the temples, looking at a single grey hair through a magnifying glass · s038 = OBJ: a cute cartoon hair follicle with a little paint bucket that is running out of brown paint · s039 = the man at about 45 years old, a few grey hairs at the temples, pointing at his grey temples in a mirror · o039 = a colorful DNA double helix · s040 = the man at about 45 years old, a few grey hairs at the temples, shaking his head kindly at a jar of vitamin pills on a table · s041 = the man at about 45 years old, a few grey hairs at the temples, smiling confidently and touching his grey temples · o041 = a small golden medal
+(también circle_04 = the man: the man at about 45 years old, a few grey hairs at the temples, looking at himself in a hand mirror and smiling, a small cartoon sun in the corner)
+[71] 2.7s | Te miras al espejo y aparecen detalles nuevos: | s032
+[72] 5.1s | alguna arruga que se queda aunque dejes de sonreír, unas cuantas canas en las sienes. | s032
+[73] 4.8s | Tu piel está contando su historia. Debajo de la superficie hay una especie de colchón | s032,s033,o033
+[74] 2.8s | hecho de fibras. El colágeno le da firmeza, | s033,o033
+[75] 3.5s | y la elastina le permite estirarse y volver a su sitio, | s033,o033
+[76] 4.3s | como una goma. Con los años, la piel fabrica menos de estas fibras, | s033,o033,s034
+[77] 3.6s | la capa de fuera se vuelve más fina y retiene menos agua. | s034
+[78] 4.2s | Por eso pierde algo de firmeza y las líneas de expresión se marcan más. | s034
+[79] 5.0s | Pero aquí está el dato que sorprende: según MedlinePlus, el factor que más envejece la piel | s035,o035
+[80] 2.5s | no es la edad. Es el sol. | s035,o035
+[81] 3.9s | Los rayos ultravioleta van rompiendo esas fibras año tras año. | s035,o035
+[82] 5.0s | ¿Quieres comprobarlo? Compara la piel del dorso de tu mano con la de una zona que casi nunca ve | s035,o035,s036,o036
+[83] 2.7s | el sol, como la parte interior del brazo. | s036,o036
+[84] 2.1s | La diferencia suele ser enorme. | s036,o036
+[85] 3.7s | ¿Y las canas? Cada pelo nace de un pequeño saco de tu piel, | s037
+[86] 3.3s | el folículo, donde unas células le añaden el color, | s037
+[87] 5.6s | un pigmento llamado melanina. Con el tiempo, esos folículos fabrican menos melanina. | s037,s038
+[88] 4.7s | El pelo sigue creciendo, pero ya sin color, y por eso se ve gris o blanco. | s038
+[89] 3.9s | Las canas suelen empezar en la treintena y casi siempre por las sienes, | s039,o039
+[90] 3.2s | aunque cuándo y cuánto depende sobre todo de tus genes. | s039,o039
+[91] 4.7s | De hecho, MedlinePlus aclara que ningún suplemento ni vitamina las detiene. | s040
+[92] 4.4s | ¿Qué significa para ti? Que las arrugas y las canas son de los cambios más visibles, | s041,o041
+[93] 4.7s | pero también de los más inofensivos. Son marcas del tiempo, no de enfermedad. | s041,o041
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[94] 1.2s | Cincuenta años. | s042
+
+## PUNTO 5 — 50 AÑOS HORMONAS
+Dibujos de este punto: s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s043 = OBJ: a friendly wall calendar decorated with a flower and a simple female symbol, next to a sand hourglass · s044 = OBJ: a wall calendar page with a simple grid of twelve blank squares, every square with a big green check mark, compact square composition, absolutely no words · o044 = a simple friendly medical icon of the female reproductive organs with a few small hormone drops fading away · s045 = OBJ: a folding hand fan next to a thermometer with small heat waves · s046 = the man at about 50 years old, a bit of grey hair at the temples, walking in a park next to a smiling woman of the same age, both relaxed · o046 = a small pink flower · s047 = OBJ: a friendly cartoon bone next to a small downward arrow and a calendar · s048 = the man at about 50 years old, a bit of grey hair at the temples, looking with interest at a bone density scan on a screen · s049 = the man at about 50 years old, a bit of grey hair at the temples, pointing at himself with a curious face · s050 = the man at about 50 years old, a bit of grey hair at the temples, walking down a very gentle ramp instead of a steep step, relaxed · s051 = OBJ: a simple line chart with a long gentle downward slope · s052 = the man at about 50 years old, a bit of grey hair at the temples, giving a thumbs up next to a gauge with the needle in the green zone · s053 = the man at about 50 years old, a bit of grey hair at the temples, talking calmly with a friendly doctor in a white coat
+(también circle_05 = the man: the man at about 50 years old, a bit of grey hair at the temples, holding a wall calendar in one hand and a sand hourglass in the other, calm)
+[95] 4.5s | Llega uno de los cambios más grandes de la vida adulta, y no es igual para todos. | s042
+[96] 3.8s | Si eres mujer, alrededor de esta edad llega la menopausia. | s042
+[97] 3.7s | Según el Instituto Nacional sobre el Envejecimiento de Estados Unidos, | s043
+[98] 4.2s | la transición suele empezar entre los cuarenta y cinco y los cincuenta y cinco años, | s043
+[99] 4.7s | y la edad media de la menopausia allí es de cincuenta y dos. | s043
+[100] 4.2s | Se considera que ha llegado cuando pasan doce meses seguidos sin menstruación. | s044,o044
+[101] 4.2s | ¿Por qué ocurre? Los ovarios van produciendo cada vez menos estrógenos, | s044,o044
+[102] 2.7s | unas hormonas que hacen mucho más que regular el ciclo: | s044,o044
+[103] 4.1s | también ayudan a proteger los huesos. Durante esos años de transición, | s044,o044,s045
+[104] 4.0s | muchas mujeres notan sofocos, que son oleadas de calor repentino, | s045
+[105] 3.4s | sudores por la noche, cambios en el sueño o en el ánimo. | s045
+[106] 3.7s | Otras apenas notan nada. Cada cuerpo lo vive a su manera, | s045,s046,o046
+[107] 3.3s | y no es una enfermedad, sino una etapa más de la vida. | s046,o046
+[108] 5.1s | Hay un dato importante: según la Oficina de Salud de la Mujer del Gobierno de Estados Unidos, | s047
+[109] 4.8s | algunas mujeres pierden hasta una cuarta parte de su masa ósea en los diez primeros años tras | s047
+[110] 5.0s | la menopausia. Por eso los médicos prestan tanta atención a los huesos a partir de aquí. | s047,s048
+[111] 3.6s | ¿Y si eres hombre? Seguro que has oído hablar de la andropausia. | s049
+[112] 5.3s | Pero la Clínica Mayo explica que no es lo mismo, porque en los hombres no hay un corte brusco. | s050
+[113] 4.8s | La testosterona baja poco a poco, de media alrededor de un uno por ciento al año a partir | s051
+[114] 5.4s | de los cuarenta. Y la mayoría de los hombres mayores sigue teniendo niveles dentro de lo normal. | s051,s052
+[115] 3.4s | ¿Qué significa para ti? Que si notas cambios que te preocupan, | s053
+[116] 3.4s | seas mujer u hombre, no tienes por qué aguantarlos en silencio. | s053
+[117] 3.9s | Es un tema médico como cualquier otro, y un profesional puede valorar qué te pasa. | s053
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[118] 2.1s | Cincuenta y cinco años. | s054
+
+## PUNTO 6 — 55 AÑOS TU CORAZÓN
+Dibujos de este punto: s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s055 = OBJ: a big red cartoon heart with small motion lines, beating · o055 = a big calculator · s056 = the man at about 55 years old, salt-and-pepper hair, bending a garden hose with both hands, curious · o056 = a stiff old garden hose · s057 = OBJ: a cartoon blood vessel tube with a round pressure gauge attached · s058 = the man at about 55 years old, salt-and-pepper hair, sitting calmly with a blood pressure cuff on his arm · s059 = the man at about 55 years old, salt-and-pepper hair, smiling and feeling fine, unaware of a small quiet blood pressure monitor behind him · s060 = OBJ: a world globe with many small people figures around it, some with question marks · s061 = OBJ: four friendly cartoon icons arranged in a 2 by 2 square: a red heart, a pink brain, a blue eye and a kidney, compact square composition · s062 = the man at about 55 years old, salt-and-pepper hair, jogging slowly in a park, a bit out of breath but happy · o062 = a speedometer whose needle stops before the top · s063 = the man at about 55 years old, salt-and-pepper hair, driving a small red car calmly on a country road · o063 = a round road sign with a blank white center and red border · s064 = the man at about 55 years old, salt-and-pepper hair, checking his blood pressure at home with a small monitor, relaxed
+(también circle_06 = the man: the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, a blood pressure cuff on his arm)
+[119] 4.6s | Tu corazón lleva más de medio siglo trabajando sin descansar ni un segundo. | s054
+[120] 3.8s | Según la Clínica Cleveland, late unas cien mil veces al día. | s055,o055
+[121] 4.4s | Si haces la cuenta, a esta edad ya ha latido unos dos mil millones de veces. | s055,o055
+[122] 4.5s | Y aunque sigue siendo un músculo increíble, con los años algunas cosas cambian. | s055,o055
+[123] 4.6s | Uno de los cambios más típicos no está en el corazón, sino en las tuberías. | s056,o056
+[124] 3.9s | Las grandes arterias, que de joven son elásticas como una manguera nueva, | s056,o056
+[125] 5.0s | se van volviendo más rígidas. ¿Y qué pasa cuando la sangre empuja contra un tubo más | s056,o056,s057
+[126] 5.0s | duro? Que la presión sube. Por eso, según el Instituto Nacional sobre el Envejecimiento, | s057,s058
+[127] 2.9s | la tensión alta se vuelve más frecuente con la edad. | s058
+[128] 4.0s | Y aquí viene lo que sorprende: la tensión alta casi nunca avisa. | s059
+[129] 5.3s | No duele, no se nota. La Organización Mundial de la Salud calcula que unos mil cuatrocientos millones | s059,s060
+[130] 4.9s | de adultos en el mundo tienen hipertensión, y que cerca de la mitad no lo sabe. | s060
+[131] 2.6s | Por eso la llaman un enemigo silencioso. | s060
+[132] 4.9s | Con el tiempo, esa presión de más obliga a trabajar más al corazón y puede dañar el | s061
+[133] 2.7s | cerebro, los ojos o los riñones. | s061
+[134] 4.9s | Otro cambio normal: tu corazón ya no puede latir tan rápido como antes cuando haces un | s062,o062
+[135] 3.9s | esfuerzo. En reposo late más o menos igual que a los veinte, | s062,o062
+[136] 4.2s | pero ya no alcanza los mismos picos. Tu motor sigue funcionando, | s062,o062,s063,o063
+[137] 3.2s | solo que con un límite de velocidad un poco más bajo. | s063,o063
+[138] 4.9s | ¿Qué significa para ti? Que tu tensión es uno de esos números que conviene conocer aunque | s064
+[139] 3.3s | te encuentres perfectamente. Medirla es rápido, | s064
+[140] 4.3s | no duele, y te da una información que tu cuerpo no te va a dar por sí solo. | s064
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[141] 1.3s | Sesenta años. | s065,o065
+
+## PUNTO 7 — 60 AÑOS MÁS DESPACIO
+Dibujos de este punto: s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s066 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, pointing at a line chart that gently drops at the end · s067 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, sitting at a table with a slightly smaller plate of food, content · o067 = a pie chart with one quarter missing · s068 = OBJ: cute cartoon cells with sleepy faces working slowly · s069 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, sitting on the edge of a cozy bed next to an alarm clock · s070 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, sleeping peacefully under a blanket · o070 = a round alarm clock · s071 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, yawning early in the evening next to a window with a sunset · o071 = a rising sun · s072 = OBJ: a small sleeping moon above a simple chart with three gentle blue waves, the last wave clearly shallower, compact square composition · s073 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, getting up from a chair and holding one knee, gently · o073 = a cartoon knee joint with smooth shiny cartilage like ice · s074 = OBJ: a cartoon knee joint where the smooth cartilage looks a bit worn · s075 = OBJ: a crowd of small friendly older people figures, some holding their knees · s076 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, doing gentle knee bends next to a chair · o076 = a small blue water drop · s077 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, walking happily in a park with a water bottle
+(también circle_07 = the man: the man at about 60 years old, mostly grey hair, a few gentle wrinkles, in cozy pajamas, yawning next to a bed and an alarm clock, holding one knee)
+[142] 3.0s | ¿Recuerdas el estudio de Pontzer, el del metabolismo? | s065,o065
+[143] 3.9s | Pues aquí es donde, por fin, el motor empieza a bajar de revoluciones. | s065,o065,s066
+[144] 5.0s | A partir de los sesenta, según ese estudio, el gasto de energía baja poco a poco, | s066
+[145] 3.0s | alrededor de un siete por ciento por cada década. | s066
+[146] 4.9s | Hacia los noventa, una persona necesita en torno a una cuarta parte menos de energía al día que en | s067,o067
+[147] 3.4s | la mediana edad. Y no se explica solo por moverse menos: | s067,o067,s068
+[148] 4.5s | los investigadores creen que las propias células van trabajando un poco más despacio. | s068
+[149] 5.5s | También cambia tu sueño. Mucha gente piensa que las personas mayores necesitan dormir menos. | s069,s070,o070
+[150] 3.4s | Pero el Instituto Nacional sobre el Envejecimiento dice que no: | s070,o070
+[151] 3.7s | siguen necesitando entre siete y nueve horas, como cualquier adulto. | s070,o070
+[152] 4.4s | Lo que cambia es la forma de dormir. El reloj interno tiende a adelantarse, | s070,o070,s071,o071
+[153] 4.5s | así que te entra sueño antes por la noche y te despiertas antes por la mañana. | s071,o071,s072
+[154] 4.0s | Y el tiempo que pasas en cada fase del sueño, incluido el sueño profundo, | s072
+[155] 2.0s | el más reparador, se va acortando. | s072,s073,o073
+[156] 5.4s | Y luego están tus articulaciones. Entre hueso y hueso hay un cartílago liso y resbaladizo, | s073,o073
+[157] 2.4s | como el hielo de una pista de patinaje. | s073,o073
+[158] 4.5s | Con los años se va desgastando, y en muchas personas aparece la artrosis. | s074,s075
+[159] 5.3s | La Organización Mundial de la Salud calcula que más de quinientos millones de personas viven con ella, | s075
+[160] 4.9s | la mayoría por encima de los cincuenta y cinco. Lo curioso es que el cartílago no tiene | s075,s076,o076
+[161] 3.1s | vasos sanguíneos. Se alimenta del líquido que lo rodea, | s076,o076
+[162] 3.0s | y ese líquido se mueve cuando tú te mueves. | s076,o076
+[163] 5.0s | ¿Qué significa para ti? Que cansarte antes, dormirte antes o notar las rodillas | s077
+[164] 3.1s | al levantarte forman parte del guion normal de los sesenta. | s077
+[165] 5.8s | Y que la OMS insiste en que mantenerse activo ayuda a cuidar esas articulaciones. | s077
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[166] 1.4s | Setenta años. Estás | s078
+
+## PUNTO 8 — 70 AÑOS OÍDO Y DEFENSAS
+Dibujos de este punto: s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s079 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, cupping his ear toward some sound waves · s080 = OBJ: a cute cartoon spiral cochlea shaped like a snail shell with tiny hair cells inside · s081 = OBJ: a big cartoon inner ear spiral (cochlea) covered in tiny hair cells like a little lawn, with a few bare gaps, compact square composition · s082 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, listening to a small bird singing high notes while a friend talks and the words look scribbly, unsure · o082 = a small whistle with high-pitched sound lines · s083 = OBJ: three simple older people figures in a row, one of them with a small ear icon above · s084 = OBJ: two simple older people figures side by side, one of them with a small ear icon above · s085 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, holding a round shield, with small cute cartoon defender cells beside him · s086 = OBJ: a small cute thymus organ icon resting just above a simple cartoon heart · s087 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, holding his shield a bit low while small cartoon germs float at a distance · o087 = a small vaccine vial · s088 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, laughing with friends, wearing a small hearing aid · o088 = a small behind-the-ear hearing aid · s089 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, holding a small vaccination card and smiling at a pharmacy counter
+(también circle_08 = the man: the man at about 70 years old, white-grey hair, kind wrinkles, lively, cupping one ear to listen, holding a small round shield in the other hand)
+[167] 3.1s | en una cena con mucha gente, todo el mundo habla a la vez, | s078
+[168] 3.3s | y te cuesta seguir la conversación. Las voces están ahí, | s078
+[169] 2.3s | pero las palabras se mezclan. | s078,s079
+[170] 5.2s | Es una de las señales típicas de la presbiacusia, la pérdida de oído que llega con la edad. | s079
+[171] 3.5s | Dentro de tu oído interno, en una espiral llamada cóclea, | s080
+[172] 2.8s | hay miles de células con unos pelillos diminutos. | s080
+[173] 4.8s | Cuando llega un sonido, se mueven y convierten la vibración en señales para el cerebro. | s080
+[174] 2.8s | El problema es que esas células no se regeneran. | s081
+[175] 3.7s | Con los años, y con todo el ruido acumulado, algunas se van perdiendo. | s081
+[176] 3.4s | Y las primeras en fallar suelen ser las de los sonidos agudos, | s082,o082
+[177] 4.5s | justo los que ayudan a distinguir consonantes como la ese o la efe. | s082,o082
+[178] 3.5s | Por eso oyes que alguien habla, pero no entiendes bien qué dice. | s082,o082
+[179] 3.4s | Según el Instituto Nacional de la Sordera de Estados Unidos, | s083
+[180] 5.0s | alrededor de una de cada tres personas de entre sesenta y cinco y setenta y cuatro años tiene | s083
+[181] 5.1s | pérdida auditiva, y casi la mitad de los mayores de setenta y cinco tiene dificultades | s083,s084
+[182] 2.8s | para oír. Y hay otro cambio que no se ve: | s084,s085
+[183] 2.8s | tu sistema inmune también cumple años. | s085
+[184] 4.8s | El timo, un órgano pequeño detrás del esternón donde se entrenan algunas de tus defensas, | s086
+[185] 2.7s | empieza a encogerse ya desde la adolescencia. | s086
+[186] 4.9s | Con la edad, según MedlinePlus, las defensas reaccionan más despacio y algunas vacunas | s087,o087
+[187] 3.0s | pueden proteger algo menos o durante menos tiempo. | s087,o087
+[188] 3.1s | Los científicos lo llaman inmunosenescencia. | s087,o087,s088,o088
+[189] 3.6s | ¿Qué significa para ti? Que oír bien es mucho más que oír: | s088,o088
+[190] 4.0s | es poder conversar, reír y seguir conectado con los demás. | s088,o088
+[191] 3.1s | Revisar el oído es tan normal como revisar la vista. | s088,o088,s089
+[192] 5.3s | Y por eso las autoridades sanitarias tienen calendarios de vacunas pensados para las personas mayores. | s089
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[193] 1.6s | Ochenta años. | s090
+
+## PUNTO 9 — 80 AÑOS TU CEREBRO
+Dibujos de este punto: s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s091 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, playing chess slowly, thinking with a hand on his chin · o091 = a small cartoon snail · s092 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, trying to remember a word, a thought bubble with a missing puzzle piece above his head · o092 = a single puzzle piece · s093 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, reading a thick dictionary with great pleasure · o093 = an open dictionary with small sparkles · s094 = OBJ: a simple line chart that keeps rising and peaks late on the right · s095 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, telling a story to two young people who listen with interest · o095 = a tall stack of books · s096 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, learning to play a guitar with concentration · o096 = a cartoon brain with glowing new connection lines · s097 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, sitting calmly with a clear blue sky thought bubble above his head · s098 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, doing a jigsaw puzzle at a table with two friends his age, laughing · s099 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, finding his lost keys under a sofa cushion and laughing
+(también circle_09 = the man: the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in one hand and an open book in the other)
+[194] 2.8s | Llegamos al órgano que más miedo da que envejezca: | s090
+[195] 3.2s | el cerebro. Pero aquí la ciencia trae buenas noticias. | s090
+[196] 5.0s | Es verdad que algunas cosas cambian. La velocidad con la que procesas la información va bajando poco | s091,o091
+[197] 3.4s | a poco. Según el Instituto Nacional sobre el Envejecimiento, | s091,o091,s092,o092
+[198] 4.9s | es normal tardar más en encontrar una palabra, en recordar un nombre o en hacer dos cosas a | s092,o092
+[199] 3.2s | la vez. Pero otras cosas no solo se mantienen: | s092,o092
+[200] 4.9s | crecen. Muchos estudios muestran que las personas mayores tienen un vocabulario más | s092,o092,s093,o093
+[201] 4.0s | amplio que las jóvenes y entienden mejor los matices de las palabras. | s093,o093,s094
+[202] 4.2s | Un estudio de dos mil quince, con datos de decenas de miles de personas, | s094
+[203] 3.3s | vio que el vocabulario seguía mejorando hasta pasados los sesenta y cinco, | s094
+[204] 3.4s | y en algunos casos hasta principios de los setenta. | s094
+[205] 3.6s | A eso se suma todo lo que has aprendido en una vida entera: | s095,o095
+[206] 3.7s | experiencia, conocimiento del mundo, saber leer a las personas. | s095,o095
+[207] 5.0s | Y hay más. Tu cerebro sigue siendo capaz de cambiar y adaptarse. | s096,o096
+[208] 4.4s | Cada vez que aprendes algo, sea una receta, una canción o un idioma, | s096,o096
+[209] 2.6s | tus neuronas refuerzan conexiones. | s096,o096
+[210] 3.7s | Eso se llama plasticidad, y no tiene fecha de caducidad. | s096,o096
+[211] 5.1s | Un dato importante: la Organización Mundial de la Salud recuerda que la demencia es más frecuente | s097
+[212] 4.6s | a partir de los sesenta y cinco, pero que no es una parte inevitable del envejecimiento. | s097
+[213] 5.1s | Muchísimas personas llegan a los ochenta y a los noventa con la cabeza perfectamente clara. | s098,s099
+[214] 5.2s | ¿Qué significa para ti? Que olvidar dónde dejaste las llaves no es lo mismo que una enfermedad. | s099
+[215] 3.5s | Y que tu cerebro, a cualquier edad, sigue siendo una máquina de aprender. | s099
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[216] 1.2s | Noventa años. | s100
+
+## PUNTO 10 — 90 AÑOS LO QUE AYUDA
+Dibujos de este punto: s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s101 = OBJ: a world globe surrounded by many happy older people figures · s102 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, thinking with a big question mark above his head · s103 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, holding up two fingers and smiling · s104 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, doing leg extensions on a simple gym machine while a friendly coach watches · o104 = a pair of sneakers · s105 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, flexing his arm proudly with a big smile · o105 = a bar chart where one bar is almost three times taller than the other · s106 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, lifting a small dumbbell, happy · o106 = a red flexed arm muscle icon · s107 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, balancing on one foot next to a chair, arms out, calm · s108 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, laughing with friends on a park bench · s109 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, hugging his family, everyone smiling · o109 = a heart made of small connected people figures · s110 = OBJ: a balance scale with a group of friends on one side and a crossed-out cigarette on the other · s111 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, chatting with a neighbor on a park bench, sharing a laugh · s112 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, standing tall in the sunshine, smiling and waving
+(también circle_10 = the man: the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, smiling and lifting a small dumbbell while two friends cheer beside him)
+[217] 4.9s | Cada vez más personas llegan hasta aquí. La Organización Mundial de la Salud calcula que el número | s100,s101
+[218] 5.7s | de personas de ochenta años o más se triplicará entre dos mil veinte y dos mil cincuenta, | s101
+[219] 2.7s | hasta unos cuatrocientos veintiséis millones. | s101
+[220] 3.9s | Y la gran pregunta es: ¿por qué unos llegan mejor que otros? | s102
+[221] 2.7s | Una parte son los genes y la suerte, claro. | s102
+[222] 3.9s | Pero la ciencia señala dos cosas que se repiten estudio tras estudio. | s103,s104,o104
+[223] 5.1s | La primera es moverse. En mil novecientos noventa, un equipo de investigadores de Estados Unidos | s104,o104
+[224] 5.2s | propuso un reto a diez personas de unos noventa años que vivían en una residencia: | s104,o104
+[225] 3.9s | ejercicios de fuerza para las piernas, siempre con supervisión. | s104,o104
+[226] 4.9s | En solo ocho semanas, quienes completaron el programa aumentaron su fuerza de media un | s105,o105
+[227] 4.2s | ciento setenta y cuatro por ciento, y caminaban con más soltura. | s105,o105
+[228] 3.2s | Era un grupo pequeño, pero el mensaje fue enorme: | s106,o106
+[229] 3.3s | tus músculos responden al entrenamiento a cualquier edad. | s106,o106
+[230] 5.0s | Por eso la Organización Mundial de la Salud anima a las personas mayores a combinar actividad | s107
+[231] 4.9s | física con ejercicios de fuerza y de equilibrio, que ayudan a evitar caídas. | s107
+[232] 5.6s | La segunda es la gente. En dos mil diez, una gran revisión que reunió ciento cuarenta y ocho | s108
+[233] 5.0s | estudios y a más de trescientas mil personas encontró que quienes tenían relaciones sociales | s108,s109,o109
+[234] 5.0s | más fuertes tenían alrededor de un cincuenta por ciento más de probabilidades de seguir | s109,o109
+[235] 5.0s | vivos durante el estudio. Sus autores compararon el efecto con el de factores de riesgo | s109,o109,s110
+[236] 3.5s | tan conocidos como el tabaco. Familia, amigos, | s110,s111
+[237] 2.8s | vecinos, una charla en el banco del parque. | s111
+[238] 2.5s | Todo eso cuenta. ¿Qué significa para ti? | s111,s112
+[239] 4.3s | Que envejecer no es apagarse. Tu cuerpo cambia en cada década, | s112
+[240] 2.7s | pero nunca deja de responder a lo que haces con él. | s112
+[241] 3.0s | A los treinta, a los sesenta y a los noventa. | s112
+
+## PUNTO intro/cierre
+Dibujos de este punto: s011 = the man at about 35 years old, standing on a bathroom scale and frowning at a slow snail sitting next to his feet · s022 = the man at about 40 years old, first faint lines on his forehead, holding his phone at arm's length and squinting at it · s032 = the man at about 45 years old, a few grey hairs at the temples, looking at his grey temples in a bathroom mirror, smiling · s042 = the man at about 50 years old, a bit of grey hair at the temples, standing at a signpost with two arrows pointing different ways, thoughtful · s054 = the man at about 55 years old, salt-and-pepper hair, holding a big red cartoon heart in his hands, smiling · s065 = the man at about 60 years old, mostly grey hair, a few gentle wrinkles, holding the science magazine again, remembering with a smile · o065 = a car tachometer with the needle moving down · s078 = the man at about 70 years old, white-grey hair, kind wrinkles, lively, sitting at a dinner table with several friends talking at once, cupping his ear · s090 = the man at about 80 years old, white hair, friendly wrinkles, bright eyes, holding a big friendly pink cartoon brain in his hands, smiling · s100 = the man at about 90 years old, white hair, gentle wrinkles, smiling, standing upright, blowing out candles on a birthday cake with family around him · s113 = OBJ: a group of six different friendly people of many ages and body types standing close together in two rows, all smiling, compact square composition · s114 = the man at about 40 years old talking calmly with a friendly doctor in a white coat · s115 = the man at about 30 years old pointing at a big red round button, a moon and a bed behind him
+[242] 5.1s | Recuerda que todo esto es lo que describe la ciencia de media, y que cada cuerpo es distinto: | s113
+[243] 4.8s | hay personas de setenta que corren maratones y personas de cuarenta con achaques. | s113
+[244] 3.3s | Si tienes cualquier duda sobre tu salud, habla con tu médico. | s114
+[245] 5.0s | Si te ha gustado, suscríbete: en el próximo vídeo veremos qué le pasa a tu cuerpo cuando | s115
+[246] 3.7s | le quitas algo que haces cada noche sin pensarlo, primero durante un día, | s115
+[247] 3.4s | y luego durante muchos más. | s115
