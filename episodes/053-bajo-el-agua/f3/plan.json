@@ -1,0 +1,3673 @@
+{
+ "stickers": {
+  "pulmones": "a pair of cartoon pink human lungs, healthy and full of air",
+  "corazon": "a cartoon red human heart organ with a small friendly face",
+  "cerebro": "a cartoon pink human brain with a small friendly face",
+  "burbuja_oxigeno": "a shiny round light-blue air bubble, glossy and transparent",
+  "nube_co2": "a small cluster of grey smoky bubbles, like a little cloud of exhaled gas",
+  "gota_sangre": "a single red blood drop with a small friendly face",
+  "globulo_rojo": "a cartoon red blood cell, a round red disc with a dimple in the center",
+  "bazo": "a cartoon human spleen organ, dark purple-red and bean shaped, with a small friendly face",
+  "musculo": "a cartoon flexed arm showing a strong biceps muscle",
+  "cronometro_azul": "a blue sports stopwatch with a silver button on top",
+  "foca": "a cute cartoon grey seal swimming",
+  "delfin": "a friendly cartoon blue dolphin jumping",
+  "gafas_buceo": "a pair of blue swimming goggles",
+  "aletas": "a pair of long black freediving fins",
+  "cubito_hielo": "two light-blue ice cubes with a few water drops",
+  "ola": "a curling blue ocean wave with white foam",
+  "lupa": "a magnifying glass with a wooden handle",
+  "libro_ciencia": "an open science book with simple drawings of a heart and lungs on its pages",
+  "microscopio": "a white laboratory microscope",
+  "trofeo": "a shiny golden trophy cup",
+  "bandera_francia": "a small waving flag of France on a pole, blue white and red vertical stripes",
+  "bandera_alemania": "a small waving flag of Germany on a pole, black red and gold horizontal stripes",
+  "bandera_croacia": "a small waving flag of Croatia on a pole, red white and blue horizontal stripes with a small red and white checkered shield in the center",
+  "pulsioximetro": "a small white pulse oximeter clipped on a cartoon finger, with a blank screen",
+  "vaso_sanguineo": "a short section of a red blood vessel tube with red blood cells flowing inside",
+  "adn": "a colorful DNA double helix",
+  "calendario": "a wall calendar with green check marks on its squares",
+  "bateria_baja": "a battery with one small red bar of charge, almost empty",
+  "hucha": "a pink piggy bank with a golden coin going into it",
+  "pez": "a small cartoon tropical fish, orange and yellow",
+  "mascara_oxigeno": "a clear medical oxygen mask with a green tube",
+  "rayo": "a bright yellow lightning bolt",
+  "hoja_calma": "a fresh green leaf with a small water drop on it",
+  "estetoscopio": "a doctor's stethoscope",
+  "grafico_bajada": "a simple line chart with a red arrow going down"
+ },
+ "shots": [
+  {
+   "i": 0,
+   "L": "big",
+   "t": "10 SEGUNDOS",
+   "w": "Diez",
+   "stk": "circle_01"
+  },
+  {
+   "i": 1,
+   "L": "full",
+   "q": "freediver taking deep breath surface",
+   "v": true,
+   "lab": {
+    "t": "CAMBIO DE MODO",
+    "w": "modo",
+    "st": "stamp"
+   },
+   "stk": "k:gafas_buceo",
+   "stkw": "cuerpo"
+  },
+  {
+   "i": 2,
+   "L": "hero",
+   "img": "s002",
+   "lab": {
+    "t": "NERVIO TRIGÉMINO",
+    "w": "trigémino",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:lupa"
+   ],
+   "stkw": "nervio"
+  },
+  {
+   "i": 3,
+   "L": "flow",
+   "items": [
+    {
+     "r": "circle_01",
+     "t": "Tu cara",
+     "w": "nariz"
+    },
+    {
+     "r": "o002",
+     "t": "Tu cerebro",
+     "w": "cerebro"
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "L": "card",
+   "q": "man splashing cold water on face",
+   "v": true,
+   "lab": {
+    "t": "AGUA FRÍA",
+    "w": "fría",
+    "st": "pill"
+   },
+   "stk": "k:cubito_hielo",
+   "stkw": "agua"
+  },
+  {
+   "i": 5,
+   "L": "hero",
+   "img": "s003",
+   "lab": {
+    "t": "REFLEJO DE INMERSIÓN",
+    "w": "reflejo",
+    "st": "stamp"
+   },
+   "stk": [
+    "o003"
+   ],
+   "stkw": "cerebro"
+  },
+  {
+   "i": 6,
+   "L": "full",
+   "q": "seal swimming underwater",
+   "v": true,
+   "lab": {
+    "t": "COMO LAS FOCAS",
+    "w": "focas",
+    "st": "pill"
+   },
+   "stk": "k:delfin",
+   "stkw": "delfines"
+  },
+  {
+   "i": 7,
+   "L": "list",
+   "img": "s004",
+   "items": [
+    {
+     "t": "No lo decides",
+     "w": "decides",
+     "mk": "cross"
+    },
+    {
+     "t": "Ocurre solo",
+     "w": "ocurre",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "L": "q",
+   "img": "s005",
+   "lab": {
+    "t": "¿Lo primero?",
+    "w": "primero"
+   },
+   "stk": "k:corazon",
+   "stkw": "corazón"
+  },
+  {
+   "i": 9,
+   "L": "card",
+   "q": "doctor listening heartbeat stethoscope",
+   "v": true,
+   "lab": {
+    "t": "PULSO MÁS LENTO",
+    "w": "pulso",
+    "st": "pill"
+   },
+   "stk": "o005",
+   "stkw": "despacio"
+  },
+  {
+   "i": 10,
+   "L": "full",
+   "q": "antique book pages turning",
+   "v": true,
+   "num": {
+    "from": 1700,
+    "to": 1786,
+    "w": "mil"
+   },
+   "lab": {
+    "t": "PRIMERA DESCRIPCIÓN",
+    "w": "describió",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 11,
+   "L": "stat",
+   "num": {
+    "from": 1786,
+    "to": 1870,
+    "w": "mil"
+   },
+   "lab": {
+    "t": "casi un siglo después",
+    "w": "siglo",
+    "st": "plain"
+   },
+   "img": "s006"
+  },
+  {
+   "i": 12,
+   "L": "card",
+   "q": "scientist writing in old notebook",
+   "v": false,
+   "lab": {
+    "t": "PAUL BERT",
+    "w": "Paul",
+    "st": "stamp"
+   },
+   "stk": "k:bandera_francia",
+   "stkw": "francés"
+  },
+  {
+   "i": 13,
+   "L": "card",
+   "q": "coins dropping into piggy bank",
+   "v": true,
+   "lab": {
+    "t": "AHORRAR OXÍGENO",
+    "w": "ahorrar",
+    "st": "stamp"
+   },
+   "stk": "k:hucha",
+   "stkw": "objetivo"
+  },
+  {
+   "i": 14,
+   "L": "stat",
+   "num": {
+    "to": 21,
+    "suf": " %",
+    "w": "veintiuno"
+   },
+   "lab": {
+    "t": "de oxígeno en el aire",
+    "w": "aire",
+    "st": "plain"
+   },
+   "img": "s007"
+  },
+  {
+   "i": 15,
+   "L": "full",
+   "q": "red blood cells flowing 3d",
+   "v": true,
+   "lab": {
+    "t": "TODA TU RESERVA",
+    "w": "reserva",
+    "st": "stamp"
+   },
+   "stk": "k:gota_sangre",
+   "stkw": "sangre"
+  },
+  {
+   "i": 16,
+   "L": "list",
+   "img": "s008",
+   "items": [
+    {
+     "t": "Pulmones",
+     "mk": "check"
+    },
+    {
+     "t": "Sangre",
+     "mk": "check"
+    },
+    {
+     "t": "Músculos",
+     "w": "músculos",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 17,
+   "L": "full",
+   "q": "hiker drinking from water bottle",
+   "v": true,
+   "lab": {
+    "t": "RACIONARLA",
+    "w": "raciona",
+    "st": "stamp"
+   },
+   "stk": "k:burbuja_oxigeno",
+   "stkw": "administrarla"
+  },
+  {
+   "i": 18,
+   "L": "big",
+   "t": "DETALLE CURIOSO",
+   "w": "detalle",
+   "stk": "k:lupa"
+  },
+  {
+   "i": 19,
+   "L": "card",
+   "q": "woman washing face with water",
+   "v": true,
+   "lab": {
+    "t": "SOLO LA CARA",
+    "w": "cara",
+    "st": "pill"
+   },
+   "stk": "k:microscopio",
+   "stkw": "científicos"
+  },
+  {
+   "i": 20,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:cubito_hielo",
+     "t": "Agua fría",
+     "w": "fría"
+    },
+    {
+     "r": "s010",
+     "t": "Cara dentro",
+     "w": "cara"
+    }
+   ]
+  },
+  {
+   "i": 21,
+   "L": "full",
+   "q": "scuba diver coral reef",
+   "v": true,
+   "lab": {
+    "t": "MODO SUBMARINO",
+    "w": "submarino",
+    "st": "stamp"
+   },
+   "stk": "k:aletas",
+   "stkw": "modo"
+  },
+  {
+   "i": 22,
+   "L": "card",
+   "q": "dolphin pod swimming underwater",
+   "v": true,
+   "lab": {
+    "t": "MAMÍFEROS DEL MAR",
+    "w": "mamíferos",
+    "st": "pill"
+   },
+   "stk": "k:foca",
+   "stkw": "mar"
+  },
+  {
+   "i": 23,
+   "L": "hero",
+   "img": "s011",
+   "lab": {
+    "t": "YA ESTÁ ENCENDIDO",
+    "w": "encendido",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cronometro_azul"
+   ],
+   "stkw": "segundos",
+   "mk": {
+    "type": "check"
+   }
+  },
+  {
+   "i": 24,
+   "L": "big",
+   "t": "30 SEGUNDOS",
+   "w": "Treinta",
+   "stk": "circle_02"
+  },
+  {
+   "i": 25,
+   "L": "full",
+   "q": "freediver swimming underwater",
+   "v": true,
+   "lab": {
+    "t": "PRESIÓN EN EL PECHO",
+    "w": "presión",
+    "st": "pill"
+   },
+   "stk": "k:pulmones",
+   "stkw": "pecho"
+  },
+  {
+   "i": 26,
+   "L": "hero",
+   "img": "s012",
+   "lab": {
+    "t": "GANAS DE RESPIRAR",
+    "w": "ganas",
+    "st": "stamp"
+   },
+   "stk": [
+    "o017"
+   ],
+   "stkw": "sorpresa"
+  },
+  {
+   "i": 27,
+   "L": "card",
+   "q": "oxygen bubbles rising underwater",
+   "v": true,
+   "lab": {
+    "t": "NO FALTA OXÍGENO",
+    "w": "falte",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "aparecen"
+   }
+  },
+  {
+   "i": 28,
+   "L": "hero",
+   "img": "s013",
+   "lab": {
+    "t": "SANGRE AÚN CARGADA",
+    "w": "cargada",
+    "st": "stamp"
+   },
+   "stk": [
+    "o013"
+   ],
+   "stkw": "oxígeno",
+   "mk": {
+    "type": "check",
+    "w": "igual"
+   }
+  },
+  {
+   "i": 29,
+   "L": "q",
+   "img": "s014",
+   "lab": {
+    "t": "¿Qué sube?",
+    "w": "subiendo"
+   },
+   "stk": "k:nube_co2",
+   "stkw": "cosa"
+  },
+  {
+   "i": 30,
+   "L": "full",
+   "q": "sparkling water bubbles close up",
+   "v": true,
+   "lab": {
+    "t": "DIÓXIDO DE CARBONO",
+    "w": "dióxido",
+    "st": "stamp"
+   },
+   "stk": "k:rayo",
+   "stkw": "energía"
+  },
+  {
+   "i": 31,
+   "L": "flow",
+   "items": [
+    {
+     "r": "o014",
+     "t": "Tu célula",
+     "w": "produce"
+    },
+    {
+     "r": "k:nube_co2",
+     "t": "Residuo de CO₂",
+     "w": "residuo"
+    }
+   ]
+  },
+  {
+   "i": 32,
+   "L": "card",
+   "q": "woman exhaling with eyes closed",
+   "v": true,
+   "lab": {
+    "t": "LO EXPULSAS",
+    "w": "expulsas",
+    "st": "pill"
+   },
+   "stk": "k:pulmones",
+   "stkw": "aire"
+  },
+  {
+   "i": 33,
+   "L": "hero",
+   "img": "s015",
+   "lab": {
+    "t": "NO SALE NADA",
+    "w": "nada",
+    "st": "stamp"
+   },
+   "stk": [
+    "o015"
+   ],
+   "stkw": "soltando"
+  },
+  {
+   "i": 34,
+   "L": "full",
+   "q": "underwater bubbles close up",
+   "v": true,
+   "lab": {
+    "t": "UNA SOLA SALIDA",
+    "w": "salida",
+    "st": "stamp"
+   },
+   "stk": "k:nube_co2",
+   "stkw": "dióxido"
+  },
+  {
+   "i": 35,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:pulmones",
+     "t": "Pulmones",
+     "w": "pulmones"
+    },
+    {
+     "r": "s016",
+     "t": "Se acumula",
+     "w": "acumulando"
+    }
+   ]
+  },
+  {
+   "i": 36,
+   "L": "card",
+   "q": "lemon slices in water",
+   "v": false,
+   "lab": {
+    "t": "SANGRE MÁS ÁCIDA",
+    "w": "ácida",
+    "st": "stamp"
+   },
+   "stk": "k:gota_sangre",
+   "stkw": "sangre"
+  },
+  {
+   "i": 37,
+   "L": "hero",
+   "img": "s017",
+   "lab": {
+    "t": "BULBO RAQUÍDEO",
+    "w": "bulbo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro"
+   ],
+   "stkw": "cerebro"
+  },
+  {
+   "i": 38,
+   "L": "full",
+   "q": "brain mri scan animation",
+   "v": true,
+   "lab": {
+    "t": "QUIMIORRECEPTORES",
+    "w": "quimiorreceptores",
+    "st": "pill"
+   },
+   "stk": "k:lupa",
+   "stkw": "sensores"
+  },
+  {
+   "i": 39,
+   "L": "flow",
+   "items": [
+    {
+     "r": "s016",
+     "t": "Acidez",
+     "w": "acidez"
+    },
+    {
+     "r": "k:cerebro",
+     "t": "Lo detectan",
+     "w": "sube"
+    }
+   ]
+  },
+  {
+   "i": 40,
+   "L": "full",
+   "q": "freediver surfacing taking breath",
+   "v": true,
+   "lab": {
+    "t": "¡RESPIRA!",
+    "w": "respira",
+    "st": "stamp"
+   },
+   "stk": "o017",
+   "stkw": "orden"
+  },
+  {
+   "i": 41,
+   "L": "stat",
+   "num": {
+    "to": 140,
+    "suf": "-160",
+    "w": "ciento"
+   },
+   "lab": {
+    "t": "veces más que el aire",
+    "w": "sangre",
+    "st": "plain"
+   },
+   "img": "s018"
+  },
+  {
+   "i": 42,
+   "L": "card",
+   "q": "scientist testing water sample",
+   "v": false,
+   "lab": {
+    "t": "CONTROLA LA ACIDEZ",
+    "w": "acidez",
+    "st": "pill"
+   },
+   "stk": "k:gota_sangre",
+   "stkw": "controlar"
+  },
+  {
+   "i": 43,
+   "L": "full",
+   "q": "water drop ripple slow motion",
+   "v": true,
+   "lab": {
+    "t": "SE NOTA ENSEGUIDA",
+    "w": "enseguida",
+    "st": "stamp"
+   },
+   "stk": "o017",
+   "stkw": "cambio"
+  },
+  {
+   "i": 44,
+   "L": "big",
+   "t": "DATO CURIOSO",
+   "w": "dato",
+   "stk": "k:lupa"
+  },
+  {
+   "i": 45,
+   "L": "hero",
+   "img": "s019",
+   "lab": {
+    "t": "ORDEN CONSTANTE",
+    "w": "orden",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro",
+    "k:pulmones"
+   ],
+   "stkw": "cerebro",
+   "stkw2": "respirar"
+  },
+  {
+   "i": 46,
+   "L": "full",
+   "q": "freediver swimming along ocean floor",
+   "v": true,
+   "lab": {
+    "t": "NO LA APAGAS",
+    "w": "apagas",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "ningún"
+   }
+  },
+  {
+   "i": 47,
+   "L": "card",
+   "q": "swimmer diving underwater pool",
+   "v": true,
+   "lab": {
+    "t": "SOLO LA FRENAS",
+    "w": "frenas",
+    "st": "pill"
+   },
+   "stk": "k:musculo",
+   "stkw": "fuerza"
+  },
+  {
+   "i": 48,
+   "L": "hero",
+   "img": "s020",
+   "lab": {
+    "t": "PUERTA CERRADA",
+    "w": "puerta",
+    "st": "stamp"
+   },
+   "stk": [
+    "o015"
+   ],
+   "stkw": "empuja"
+  },
+  {
+   "i": 49,
+   "L": "q",
+   "img": "s021",
+   "lab": {
+    "t": "¿Qué significa?",
+    "w": "significa"
+   },
+   "stk": "o021",
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 50,
+   "L": "vs",
+   "a": {
+    "r": "k:burbuja_oxigeno",
+    "t": "NO: OXÍGENO",
+    "w": "medidor"
+   },
+   "b": {
+    "r": "k:nube_co2",
+    "t": "SÍ: CO₂",
+    "w": "dióxido"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 51,
+   "L": "full",
+   "q": "diver descending into blue ocean",
+   "v": true,
+   "lab": {
+    "t": "LA CLAVE DE TODO",
+    "w": "clave",
+    "st": "stamp"
+   },
+   "stk": "k:cronometro_azul",
+   "stkw": "minutos"
+  },
+  {
+   "i": 52,
+   "L": "big",
+   "t": "1 MINUTO",
+   "w": "minuto",
+   "stk": "circle_03"
+  },
+  {
+   "i": 53,
+   "L": "full",
+   "q": "swimmer coming up for air pool",
+   "v": true,
+   "lab": {
+    "t": "EL LÍMITE",
+    "w": "límite",
+    "st": "stamp"
+   },
+   "stk": "k:pulmones",
+   "stkw": "gente"
+  },
+  {
+   "i": 54,
+   "L": "stat",
+   "num": {
+    "to": 90,
+    "pre": "30-",
+    "suf": " s",
+    "w": "noventa"
+   },
+   "lab": {
+    "t": "sin entrenamiento",
+    "w": "entrenamiento",
+    "st": "plain"
+   },
+   "img": "s022"
+  },
+  {
+   "i": 55,
+   "L": "card",
+   "q": "university campus students walking",
+   "v": false,
+   "lab": {
+    "t": "WOLLONGONG",
+    "w": "Wollongong",
+    "st": "pill"
+   },
+   "stk": "k:libro_ciencia",
+   "stkw": "fisiólogos"
+  },
+  {
+   "i": 56,
+   "L": "full",
+   "q": "australian coastline aerial",
+   "v": true,
+   "lab": {
+    "t": "DEPENDE DEL AIRE",
+    "w": "aire",
+    "st": "stamp"
+   },
+   "stk": "o022",
+   "stkw": "Australia"
+  },
+  {
+   "i": 57,
+   "L": "list",
+   "img": "s023",
+   "items": [
+    {
+     "t": "Más aire",
+     "mk": "check"
+    },
+    {
+     "t": "Calma",
+     "w": "tranquilo",
+     "mk": "check"
+    },
+    {
+     "t": "Sin moverte",
+     "w": "mueves",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 58,
+   "L": "full",
+   "q": "freediver gliding over coral",
+   "v": true,
+   "lab": {
+    "t": "SIGUE TRABAJANDO",
+    "w": "trabajando",
+    "st": "pill"
+   },
+   "stk": "k:cronometro_azul",
+   "stkw": "segundos"
+  },
+  {
+   "i": 59,
+   "L": "hero",
+   "img": "s024",
+   "lab": {
+    "t": "LATE MÁS DESPACIO",
+    "w": "despacio",
+    "st": "stamp"
+   },
+   "stk": [
+    "o024"
+   ],
+   "stkw": "corazón"
+  },
+  {
+   "i": 60,
+   "L": "card",
+   "q": "woman checking pulse on wrist",
+   "v": false,
+   "lab": {
+    "t": "BAJADA MODERADA",
+    "w": "moderada",
+    "st": "pill"
+   },
+   "stk": "k:corazon",
+   "stkw": "latidos"
+  },
+  {
+   "i": 61,
+   "L": "full",
+   "q": "freediver with long fins diving",
+   "v": true,
+   "lab": {
+    "t": "APNEÍSTAS ENTRENADOS",
+    "w": "apneístas",
+    "st": "pill"
+   },
+   "stk": "k:cubito_hielo",
+   "stkw": "fría"
+  },
+  {
+   "i": 62,
+   "L": "hero",
+   "img": "s025",
+   "lab": {
+    "t": "CAE UN TERCIO",
+    "w": "tercio",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:corazon"
+   ],
+   "stkw": "pulso"
+  },
+  {
+   "i": 63,
+   "L": "q",
+   "img": "s026",
+   "lab": {
+    "t": "Algo que no ves",
+    "w": "ves"
+   },
+   "stk": "k:lupa",
+   "stkw": "ocurre"
+  },
+  {
+   "i": 64,
+   "L": "card",
+   "q": "blood vessels 3d animation",
+   "v": true,
+   "lab": {
+    "t": "SE ESTRECHAN",
+    "w": "estrechan",
+    "st": "stamp"
+   },
+   "stk": "k:vaso_sanguineo",
+   "stkw": "vasos"
+  },
+  {
+   "i": 65,
+   "L": "hero",
+   "img": "s027",
+   "lab": {
+    "t": "VASOCONSTRICCIÓN",
+    "w": "vasoconstricción",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:gota_sangre"
+   ],
+   "stkw": "periférica"
+  },
+  {
+   "i": 66,
+   "L": "full",
+   "q": "blood circulation animation",
+   "v": true,
+   "lab": {
+    "t": "DONDE MÁS FALTA HACE",
+    "w": "falta",
+    "st": "pill"
+   },
+   "stk": "k:burbuja_oxigeno",
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 67,
+   "L": "list",
+   "img": "s028",
+   "items": [
+    {
+     "t": "Corazón",
+     "w": "corazón",
+     "mk": "check"
+    },
+    {
+     "t": "Cerebro",
+     "w": "cerebro",
+     "mk": "check"
+    },
+    {
+     "t": "Brazos y piernas",
+     "w": "brazos",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 68,
+   "L": "full",
+   "q": "city skyline at night lights",
+   "v": false,
+   "lab": {
+    "t": "POCA ELECTRICIDAD",
+    "w": "electricidad",
+    "st": "pill"
+   },
+   "stk": "k:cerebro",
+   "stkw": "cerebro"
+  },
+  {
+   "i": 69,
+   "L": "hero",
+   "img": "s029",
+   "lab": {
+    "t": "LUCES DEL HOSPITAL",
+    "w": "hospital",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:rayo"
+   ],
+   "stkw": "farolas"
+  },
+  {
+   "i": 70,
+   "L": "card",
+   "q": "nurse measuring blood pressure",
+   "v": false,
+   "lab": {
+    "t": "VASOS ESTRECHOS",
+    "w": "estrecharse",
+    "st": "pill"
+   },
+   "stk": "k:vaso_sanguineo",
+   "stkw": "vasos"
+  },
+  {
+   "i": 71,
+   "L": "hero",
+   "img": "s030",
+   "lab": {
+    "t": "SUBE LA TENSIÓN",
+    "w": "tensión",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:corazon"
+   ],
+   "stkw": "corazón"
+  },
+  {
+   "i": 72,
+   "L": "flow",
+   "items": [
+    {
+     "r": "o031",
+     "t": "Más lento",
+     "w": "lento"
+    },
+    {
+     "r": "k:rayo",
+     "t": "Trabaja menos",
+     "w": "trabaja"
+    },
+    {
+     "r": "k:burbuja_oxigeno",
+     "t": "Menos oxígeno",
+     "w": "gasta"
+    }
+   ]
+  },
+  {
+   "i": 73,
+   "L": "duo",
+   "q": "anatomical heart model",
+   "v": true,
+   "q2": "fingers touching ice",
+   "v2": false,
+   "w2": "extremos",
+   "lab": {
+    "t": "MOTOR: MENOS GASTO",
+    "w": "motor"
+   },
+   "lab2": {
+    "t": "EXTREMOS: MENOS GASTO",
+    "w": "extremos"
+   }
+  },
+  {
+   "i": 74,
+   "L": "card",
+   "q": "diver taking off mask on boat",
+   "v": false,
+   "lab": {
+    "t": "¿DEDOS FRÍOS?",
+    "w": "dedos",
+    "st": "pill"
+   },
+   "stk": "k:cubito_hielo",
+   "stkw": "fríos"
+  },
+  {
+   "i": 75,
+   "L": "full",
+   "q": "person putting on snorkel mask",
+   "v": true,
+   "lab": {
+    "t": "NO SOLO EL AGUA",
+    "w": "agua",
+    "st": "pill"
+   },
+   "stk": "k:gafas_buceo",
+   "stkw": "gafas"
+  },
+  {
+   "i": 76,
+   "L": "hero",
+   "img": "s032",
+   "lab": {
+    "t": "SANGRE AL CENTRO",
+    "w": "centro",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:gota_sangre"
+   ],
+   "stkw": "sangre"
+  },
+  {
+   "i": 77,
+   "L": "big",
+   "t": "90 SEGUNDOS",
+   "w": "Noventa",
+   "stk": "circle_04"
+  },
+  {
+   "i": 78,
+   "L": "full",
+   "q": "calm freediver holding breath underwater",
+   "v": true,
+   "lab": {
+    "t": "TIRONES EN LA BARRIGA",
+    "w": "tirones",
+    "st": "pill"
+   },
+   "stk": "k:musculo",
+   "stkw": "barriga"
+  },
+  {
+   "i": 79,
+   "L": "hero",
+   "img": "s033",
+   "lab": {
+    "t": "CONTRACCIONES",
+    "w": "contracciones",
+    "st": "stamp"
+   },
+   "stk": [
+    "s034"
+   ],
+   "stkw": "diafragma"
+  },
+  {
+   "i": 80,
+   "L": "card",
+   "q": "lungs anatomy model on table",
+   "v": true,
+   "lab": {
+    "t": "MÚSCULO EN CÚPULA",
+    "w": "cúpula",
+    "st": "pill"
+   },
+   "stk": "k:pulmones",
+   "stkw": "pulmones"
+  },
+  {
+   "i": 81,
+   "L": "hero",
+   "img": "s035",
+   "lab": {
+    "t": "PUNTO DE RUPTURA",
+    "w": "ruptura",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:libro_ciencia"
+   ],
+   "stkw": "fisiólogos",
+   "mk": {
+    "type": "cross",
+    "w": "controlas"
+   }
+  },
+  {
+   "i": 82,
+   "L": "full",
+   "q": "freediver ascending to surface",
+   "v": true,
+   "lab": {
+    "t": "RESPIRA POR SU CUENTA",
+    "w": "respirar",
+    "st": "pill"
+   },
+   "stk": "k:musculo",
+   "stkw": "cuerpo"
+  },
+  {
+   "i": 83,
+   "L": "card",
+   "q": "volunteers in research laboratory",
+   "v": false,
+   "lab": {
+    "t": "ESTUDIO DE 2023",
+    "w": "estudio",
+    "st": "pill"
+   },
+   "stk": "k:microscopio",
+   "stkw": "voluntarios"
+  },
+  {
+   "i": 84,
+   "L": "hero",
+   "img": "s036",
+   "lab": {
+    "t": "CARA EN AGUA FRÍA",
+    "w": "cara",
+    "st": "stamp"
+   },
+   "stk": [
+    "o036"
+   ],
+   "stkw": "apnea"
+  },
+  {
+   "i": 85,
+   "L": "stat",
+   "num": {
+    "to": 1.5,
+    "dec": 1,
+    "suf": " min",
+    "w": "minuto"
+   },
+   "lab": {
+    "t": "inicio de contracciones",
+    "w": "contracciones",
+    "st": "plain"
+   },
+   "img": "s037"
+  },
+  {
+   "i": 86,
+   "L": "full",
+   "q": "swimmer checking stopwatch poolside",
+   "v": false,
+   "lab": {
+    "t": "MENOS DE 2 MINUTOS",
+    "w": "minutos",
+    "st": "stamp"
+   },
+   "stk": "k:cronometro_azul",
+   "stkw": "apnea"
+  },
+  {
+   "i": 87,
+   "L": "q",
+   "img": "s038",
+   "lab": {
+    "t": "¿Por qué aparecen?",
+    "w": "aparecen"
+   },
+   "stk": "k:nube_co2",
+   "stkw": "dióxido"
+  },
+  {
+   "i": 88,
+   "L": "card",
+   "q": "brain neurons firing animation",
+   "v": true,
+   "lab": {
+    "t": "EMPUJA CON FUERZA",
+    "w": "empuja",
+    "st": "pill"
+   },
+   "stk": "k:cerebro",
+   "stkw": "cerebro"
+  },
+  {
+   "i": 89,
+   "L": "hero",
+   "img": "s039",
+   "lab": {
+    "t": "DIAFRAGMA TENSO",
+    "w": "diafragma",
+    "st": "stamp"
+   },
+   "stk": [
+    "o039"
+   ],
+   "stkw": "creen"
+  },
+  {
+   "i": 90,
+   "L": "full",
+   "q": "scientist looking through microscope",
+   "v": false,
+   "lab": {
+    "t": "AÚN SE ESTUDIA",
+    "w": "estudiando",
+    "st": "stamp"
+   },
+   "stk": "k:lupa",
+   "stkw": "mecanismo"
+  },
+  {
+   "i": 91,
+   "L": "hero",
+   "img": "s040",
+   "lab": {
+    "t": "REVISIÓN CIENTÍFICA",
+    "w": "revisión",
+    "st": "pill"
+   },
+   "stk": [
+    "k:libro_ciencia"
+   ],
+   "stkw": "científica"
+  },
+  {
+   "i": 92,
+   "L": "card",
+   "q": "swimmer underwater pool lane",
+   "v": true,
+   "lab": {
+    "t": "NO SON CAPACES",
+    "w": "capaces",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "normales"
+   }
+  },
+  {
+   "i": 93,
+   "L": "hero",
+   "img": "s041",
+   "lab": {
+    "t": "MECANISMO INVOLUNTARIO",
+    "w": "involuntario",
+    "st": "stamp"
+   },
+   "stk": [
+    "o071"
+   ],
+   "stkw": "potente"
+  },
+  {
+   "i": 94,
+   "L": "full",
+   "q": "swimmer breathing during freestyle",
+   "v": true,
+   "lab": {
+    "t": "TE OBLIGA A COGER AIRE",
+    "w": "obliga",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "aire"
+   }
+  },
+  {
+   "i": 95,
+   "L": "hero",
+   "img": "s042",
+   "lab": {
+    "t": "UN SEGURO",
+    "w": "seguro",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "funciona"
+   }
+  },
+  {
+   "i": 96,
+   "L": "card",
+   "q": "freediver preparing at pool edge",
+   "v": false,
+   "lab": {
+    "t": "SI NO LO ENGAÑAS",
+    "w": "engañes",
+    "st": "pill"
+   },
+   "stk": "o042",
+   "stkw": "engañarlo"
+  },
+  {
+   "i": 97,
+   "L": "list",
+   "img": "s043",
+   "items": [
+    {
+     "t": "No es un fallo",
+     "w": "fallo",
+     "mk": "cross"
+    },
+    {
+     "t": "No hay que vencerla",
+     "w": "vencer",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 98,
+   "L": "full",
+   "q": "fire alarm bell ringing",
+   "v": true,
+   "lab": {
+    "t": "UNA ALARMA",
+    "w": "alarma",
+    "st": "stamp"
+   },
+   "stk": "o043",
+   "stkw": "protegerte"
+  },
+  {
+   "i": 99,
+   "L": "card",
+   "q": "swimmer resting on pool edge",
+   "v": false,
+   "lab": {
+    "t": "HAZLE CASO",
+    "w": "caso",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "sensato"
+   }
+  },
+  {
+   "i": 100,
+   "L": "big",
+   "t": "2 MINUTOS",
+   "w": "Dos",
+   "stk": "circle_05"
+  },
+  {
+   "i": 101,
+   "L": "full",
+   "q": "people swimming in public pool",
+   "v": false,
+   "lab": {
+    "t": "NO CUALQUIERA",
+    "w": "cualquiera",
+    "st": "stamp"
+   },
+   "stk": "k:gafas_buceo",
+   "stkw": "piscina"
+  },
+  {
+   "i": 102,
+   "L": "card",
+   "q": "freediving instructor with student",
+   "v": false,
+   "lab": {
+    "t": "CON INSTRUCTORES",
+    "w": "instructores",
+    "st": "pill"
+   },
+   "stk": "k:aletas",
+   "stkw": "apneístas"
+  },
+  {
+   "i": 103,
+   "L": "hero",
+   "img": "s045",
+   "lab": {
+    "t": "CASI NADIE LO CONOCE",
+    "w": "nadie",
+    "st": "stamp"
+   },
+   "stk": [
+    "o044"
+   ],
+   "stkw": "seguridad"
+  },
+  {
+   "i": 104,
+   "L": "full",
+   "q": "human organs 3d anatomy",
+   "v": false,
+   "lab": {
+    "t": "EL BAZO SE ENCOGE",
+    "w": "bazo",
+    "st": "stamp"
+   },
+   "stk": "k:bazo",
+   "stkw": "encoge"
+  },
+  {
+   "i": 105,
+   "L": "hero",
+   "img": "s046",
+   "lab": {
+    "t": "TAMAÑO DE UN PUÑO",
+    "w": "puño",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:musculo"
+   ],
+   "stkw": "izquierda"
+  },
+  {
+   "i": 106,
+   "L": "card",
+   "q": "red blood cells microscope",
+   "v": false,
+   "lab": {
+    "t": "GLÓBULOS ROJOS",
+    "w": "glóbulos",
+    "st": "pill"
+   },
+   "stk": "k:globulo_rojo",
+   "stkw": "reserva"
+  },
+  {
+   "i": 107,
+   "L": "hero",
+   "img": "s047",
+   "lab": {
+    "t": "TRANSPORTAN OXÍGENO",
+    "w": "transportan",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:burbuja_oxigeno"
+   ],
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 108,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:bazo",
+     "t": "El bazo",
+     "w": "bazo"
+    },
+    {
+     "r": "s048",
+     "t": "Se contrae",
+     "w": "contrae"
+    },
+    {
+     "r": "k:globulo_rojo",
+     "t": "Exprime",
+     "w": "exprime"
+    }
+   ]
+  },
+  {
+   "i": 109,
+   "L": "full",
+   "q": "scuba tank close up underwater",
+   "v": false,
+   "lab": {
+    "t": "BOTELLA DE REPUESTO",
+    "w": "botella",
+    "st": "stamp"
+   },
+   "stk": "o048",
+   "stkw": "repuesto"
+  },
+  {
+   "i": 110,
+   "L": "card",
+   "q": "researcher taking notes laboratory",
+   "v": false,
+   "lab": {
+    "t": "ESTUDIO CLÁSICO",
+    "w": "clásico",
+    "st": "pill"
+   },
+   "stk": "k:cubito_hielo",
+   "stkw": "fría"
+  },
+  {
+   "i": 111,
+   "L": "stat",
+   "num": {
+    "to": 3,
+    "pre": "+",
+    "suf": " %",
+    "w": "tres"
+   },
+   "lab": {
+    "t": "de hemoglobina",
+    "w": "hemoglobina",
+    "st": "plain"
+   },
+   "img": "s049"
+  },
+  {
+   "i": 112,
+   "L": "full",
+   "q": "freediver diving down blue water",
+   "v": true,
+   "lab": {
+    "t": "AGUANTAN MÁS",
+    "w": "aguantaban",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "siguientes"
+   }
+  },
+  {
+   "i": 113,
+   "L": "hero",
+   "img": "s050",
+   "lab": {
+    "t": "SIN BAZO",
+    "w": "bazo",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:estetoscopio"
+   ],
+   "stkw": "médicos"
+  },
+  {
+   "i": 114,
+   "L": "big",
+   "t": "EL DATO QUE SORPRENDE",
+   "w": "dato",
+   "stk": "k:lupa"
+  },
+  {
+   "i": 115,
+   "L": "full",
+   "q": "stilt houses over turquoise sea",
+   "v": true,
+   "lab": {
+    "t": "LOS BAJAU",
+    "w": "bajau",
+    "st": "stamp"
+   },
+   "stk": "k:ola",
+   "stkw": "nómadas"
+  },
+  {
+   "i": 116,
+   "L": "card",
+   "q": "spearfisherman freediving underwater",
+   "v": true,
+   "lab": {
+    "t": "PESCAN A PULMÓN",
+    "w": "pulmón",
+    "st": "pill"
+   },
+   "stk": "k:pez",
+   "stkw": "pescando"
+  },
+  {
+   "i": 117,
+   "L": "hero",
+   "img": "s051",
+   "lab": {
+    "t": "REVISTA CELL, 2018",
+    "w": "Cell",
+    "st": "pill"
+   },
+   "stk": [
+    "k:libro_ciencia"
+   ],
+   "stkw": "revista"
+  },
+  {
+   "i": 118,
+   "L": "stat",
+   "num": {
+    "to": 50,
+    "pre": "+",
+    "suf": " %",
+    "w": "cincuenta"
+   },
+   "lab": {
+    "t": "bazo más grande",
+    "w": "grande",
+    "st": "plain"
+   },
+   "img": "s052"
+  },
+  {
+   "i": 119,
+   "L": "card",
+   "q": "dna helix 3d animation",
+   "v": true,
+   "lab": {
+    "t": "VARIANTE GENÉTICA",
+    "w": "genética",
+    "st": "stamp"
+   },
+   "stk": "k:adn",
+   "stkw": "variante"
+  },
+  {
+   "i": 120,
+   "L": "full",
+   "q": "local fisherman diving tropical sea",
+   "v": true,
+   "lab": {
+    "t": "EVOLUCIÓN",
+    "w": "evolución",
+    "st": "stamp"
+   },
+   "stk": "k:pez",
+   "stkw": "buceo"
+  },
+  {
+   "i": 121,
+   "L": "q",
+   "img": "s045",
+   "lab": {
+    "t": "¿Qué significa?",
+    "w": "significa"
+   },
+   "stk": "k:lupa",
+   "stkw": "nombras"
+  },
+  {
+   "i": 122,
+   "L": "full",
+   "q": "diving cylinders lined up on boat",
+   "v": false,
+   "lab": {
+    "t": "DEPÓSITO DE RESERVA",
+    "w": "depósito",
+    "st": "pill"
+   },
+   "stk": "k:bazo",
+   "stkw": "trabajar"
+  },
+  {
+   "i": 123,
+   "L": "hero",
+   "img": "s054",
+   "lab": {
+    "t": "DEPÓSITO PEQUEÑO",
+    "w": "pequeño",
+    "st": "stamp"
+   },
+   "stk": [
+    "o054"
+   ],
+   "stkw": "depósito",
+   "mk": {
+    "type": "cross",
+    "w": "milagros"
+   }
+  },
+  {
+   "i": 124,
+   "L": "big",
+   "t": "3 MINUTOS",
+   "w": "minutos",
+   "stk": "circle_06"
+  },
+  {
+   "i": 125,
+   "L": "full",
+   "q": "diver ascending from deep water",
+   "v": true,
+   "lab": {
+    "t": "EL OXÍGENO BAJA",
+    "w": "bajar",
+    "st": "stamp"
+   },
+   "stk": "k:grafico_bajada",
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 126,
+   "L": "card",
+   "q": "doctor explaining to patient",
+   "v": false,
+   "lab": {
+    "t": "HIPOXEMIA",
+    "w": "hipoxemia",
+    "st": "stamp"
+   },
+   "stk": "k:estetoscopio",
+   "stkw": "médicos"
+  },
+  {
+   "i": 127,
+   "L": "hero",
+   "img": "s057",
+   "lab": {
+    "t": "MENOS OXÍGENO EN SANGRE",
+    "w": "menos",
+    "st": "stamp"
+   },
+   "stk": [
+    "o055"
+   ],
+   "stkw": "sangre"
+  },
+  {
+   "i": 128,
+   "L": "hero",
+   "img": "s056",
+   "lab": {
+    "t": "PULSIOXÍMETRO",
+    "w": "pulsioxímetro",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:pulsioximetro"
+   ],
+   "stkw": "dedo"
+  },
+  {
+   "i": 129,
+   "L": "card",
+   "q": "pulse oximeter on finger",
+   "v": false,
+   "num": {
+    "from": 95,
+    "to": 100,
+    "pre": "95-",
+    "w": "cien"
+   },
+   "lab": {
+    "t": "SANO Y EN REPOSO",
+    "w": "reposo",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 130,
+   "L": "full",
+   "q": "freediver with monofin underwater",
+   "v": true,
+   "lab": {
+    "t": "APNEA LARGA",
+    "w": "larga",
+    "st": "pill"
+   },
+   "stk": "k:aletas",
+   "stkw": "apneísta"
+  },
+  {
+   "i": 131,
+   "L": "vs",
+   "a": {
+    "r": "o056",
+    "t": "EN REPOSO"
+   },
+   "b": {
+    "r": "k:grafico_bajada",
+    "t": "MUCHO MÁS ABAJO",
+    "w": "abajo"
+   }
+  },
+  {
+   "i": 132,
+   "L": "q",
+   "img": "s057",
+   "lab": {
+    "t": "¿Por qué vigila el CO₂?",
+    "w": "vigila"
+   },
+   "stk": "k:nube_co2",
+   "stkw": "dióxido"
+  },
+  {
+   "i": 133,
+   "L": "card",
+   "q": "doctor examining patient neck",
+   "v": false,
+   "lab": {
+    "t": "SENSORES EN EL CUELLO",
+    "w": "cuello",
+    "st": "pill"
+   },
+   "stk": "k:burbuja_oxigeno",
+   "stkw": "sensores"
+  },
+  {
+   "i": 134,
+   "L": "hero",
+   "img": "s058",
+   "lab": {
+    "t": "ARTERIAS CARÓTIDAS",
+    "w": "carótidas",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:vaso_sanguineo"
+   ],
+   "stkw": "arterias"
+  },
+  {
+   "i": 135,
+   "L": "full",
+   "q": "man breathing fresh air nature",
+   "v": true,
+   "lab": {
+    "t": "CUANDO YA HA BAJADO",
+    "w": "bajado",
+    "st": "pill"
+   },
+   "stk": "k:grafico_bajada",
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 136,
+   "L": "hero",
+   "img": "s059",
+   "lab": {
+    "t": "EL CO₂ AVISA ANTES",
+    "w": "antes",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:nube_co2"
+   ],
+   "stkw": "dióxido",
+   "mk": {
+    "type": "check",
+    "w": "margen"
+   }
+  },
+  {
+   "i": 137,
+   "L": "card",
+   "q": "swimmer adjusting goggles poolside",
+   "v": false,
+   "lab": {
+    "t": "SI ALGUIEN LO ENGAÑA",
+    "w": "engaña",
+    "st": "stamp"
+   },
+   "stk": "o060",
+   "stkw": "problema"
+  },
+  {
+   "i": 138,
+   "L": "big",
+   "t": "HIPERVENTILAR",
+   "w": "hiperventilar",
+   "stk": "k:pulmones"
+  },
+  {
+   "i": 139,
+   "L": "hero",
+   "img": "s060",
+   "lab": {
+    "t": "RÁPIDO Y HONDO",
+    "w": "rápido",
+    "st": "stamp"
+   },
+   "stk": [
+    "o060"
+   ],
+   "stkw": "hondo",
+   "mk": {
+    "type": "cross",
+    "w": "sumergirse"
+   }
+  },
+  {
+   "i": 140,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:nube_co2",
+     "t": "Baja el CO₂",
+     "w": "baja"
+    },
+    {
+     "r": "s061",
+     "t": "Alarma tardía",
+     "w": "tardan"
+    }
+   ]
+  },
+  {
+   "i": 141,
+   "L": "card",
+   "q": "glass of water filled to brim",
+   "v": false,
+   "lab": {
+    "t": "SANGRE CASI LLENA",
+    "w": "llena",
+    "st": "pill"
+   },
+   "stk": "k:burbuja_oxigeno",
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 142,
+   "L": "hero",
+   "img": "s062",
+   "lab": {
+    "t": "SE AGOTA ANTES",
+    "w": "agotar",
+    "st": "stamp"
+   },
+   "stk": [
+    "o017"
+   ],
+   "stkw": "alarma"
+  },
+  {
+   "i": 143,
+   "L": "big",
+   "t": "BLACKOUT",
+   "w": "blackout",
+   "stk": "o042"
+  },
+  {
+   "i": 144,
+   "L": "card",
+   "q": "scientist analyzing data laboratory",
+   "v": false,
+   "lab": {
+    "t": "SIN AVISO PREVIO",
+    "w": "aviso",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "ningún"
+   }
+  },
+  {
+   "i": 145,
+   "L": "stat",
+   "num": {
+    "to": 15,
+    "suf": " s",
+    "w": "quince"
+   },
+   "lab": {
+    "t": "hiperventilando",
+    "w": "hiperventilar",
+    "st": "plain"
+   },
+   "img": "s063"
+  },
+  {
+   "i": 146,
+   "L": "full",
+   "q": "new york city skyline day",
+   "v": false,
+   "lab": {
+    "t": "NUEVA YORK",
+    "w": "Nueva",
+    "st": "pill"
+   },
+   "stk": "o055",
+   "stkw": "sangre"
+  },
+  {
+   "i": 147,
+   "L": "hero",
+   "img": "s064",
+   "lab": {
+    "t": "ACCIDENTES REVISADOS",
+    "w": "accidentes",
+    "st": "stamp"
+   },
+   "stk": [
+    "o064"
+   ],
+   "stkw": "autoridades"
+  },
+  {
+   "i": 148,
+   "L": "full",
+   "q": "lifeguard sitting by swimming pool",
+   "v": false,
+   "lab": {
+    "t": "EN PISCINAS",
+    "w": "piscinas",
+    "st": "stamp"
+   },
+   "stk": "k:gafas_buceo",
+   "stkw": "socorrista"
+  },
+  {
+   "i": 149,
+   "L": "card",
+   "q": "competitive swimmer racing pool",
+   "v": true,
+   "lab": {
+    "t": "NADADORES AVANZADOS",
+    "w": "nadadores",
+    "st": "stamp"
+   },
+   "stk": "k:trofeo",
+   "stkw": "avanzados"
+  },
+  {
+   "i": 150,
+   "L": "hero",
+   "img": "s065",
+   "lab": {
+    "t": "NUNCA HIPERVENTILES",
+    "w": "hiperventiles",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "nunca"
+   },
+   "stk": [
+    "k:pulmones"
+   ],
+   "stkw": "meterte"
+  },
+  {
+   "i": 151,
+   "L": "list",
+   "img": "s066",
+   "items": [
+    {
+     "t": "Nunca solo",
+     "w": "solo",
+     "mk": "cross"
+    },
+    {
+     "t": "Ni en el mar",
+     "w": "mar",
+     "mk": "cross"
+    },
+    {
+     "t": "Ni en la piscina",
+     "w": "piscina",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 152,
+   "L": "full",
+   "q": "diving instructor briefing students",
+   "v": true,
+   "lab": {
+    "t": "CON SUPERVISIÓN",
+    "w": "supervisión",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "formación"
+   }
+  },
+  {
+   "i": 153,
+   "L": "big",
+   "t": "4 MINUTOS",
+   "w": "Cuatro",
+   "stk": "circle_07"
+  },
+  {
+   "i": 154,
+   "L": "full",
+   "q": "freediver looking up underwater sunlight",
+   "v": true,
+   "lab": {
+    "t": "UN SOLO ÓRGANO",
+    "w": "órgano",
+    "st": "stamp"
+   },
+   "stk": "k:lupa",
+   "stkw": "estrategia"
+  },
+  {
+   "i": 155,
+   "L": "stat",
+   "num": {
+    "to": 2,
+    "suf": " %",
+    "w": "dos"
+   },
+   "lab": {
+    "t": "de tu cuerpo",
+    "w": "cuerpo",
+    "st": "plain"
+   },
+   "img": "s068"
+  },
+  {
+   "i": 156,
+   "L": "card",
+   "q": "brain 3d rotating hologram",
+   "v": true,
+   "num": {
+    "to": 20,
+    "suf": " %",
+    "w": "veinte"
+   },
+   "lab": {
+    "t": "DEL OXÍGENO",
+    "w": "oxígeno",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 157,
+   "L": "hero",
+   "img": "s069",
+   "lab": {
+    "t": "EL ÓRGANO MÁS CARO",
+    "w": "caro",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hucha"
+   ],
+   "stkw": "guardar",
+   "mk": {
+    "type": "cross",
+    "w": "reservas"
+   }
+  },
+  {
+   "i": 158,
+   "L": "hero",
+   "img": "s070",
+   "lab": {
+    "t": "SUMINISTRO CONTINUO",
+    "w": "suministro",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:rayo"
+   ],
+   "stkw": "continuo"
+  },
+  {
+   "i": 159,
+   "L": "card",
+   "q": "scientist in lab coat thinking",
+   "v": false,
+   "lab": {
+    "t": "LO RESUME ASÍ",
+    "w": "resume",
+    "st": "pill"
+   },
+   "stk": "k:libro_ciencia",
+   "stkw": "revisión"
+  },
+  {
+   "i": 160,
+   "L": "hero",
+   "img": "s071",
+   "lab": {
+    "t": "CONSERVAR OXÍGENO",
+    "w": "conservar",
+    "st": "stamp"
+   },
+   "stk": [
+    "o071"
+   ],
+   "stkw": "sensibles"
+  },
+  {
+   "i": 161,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:cerebro",
+     "t": "Cerebro",
+     "w": "cerebro"
+    },
+    {
+     "r": "k:corazon",
+     "t": "Corazón",
+     "w": "corazón"
+    },
+    {
+     "r": "k:cronometro_azul",
+     "t": "Retrasar el daño",
+     "w": "retrasar"
+    }
+   ]
+  },
+  {
+   "i": 162,
+   "L": "full",
+   "q": "freediver swimming slowly with fins",
+   "v": true,
+   "lab": {
+    "t": "CORAZÓN MÁS LENTO",
+    "w": "lento",
+    "st": "pill"
+   },
+   "stk": "k:gota_sangre",
+   "stkw": "sangre"
+  },
+  {
+   "i": 163,
+   "L": "hero",
+   "img": "s072",
+   "lab": {
+    "t": "TODO PARA EL CEREBRO",
+    "w": "cerebro",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:bazo"
+   ],
+   "stkw": "bazo"
+  },
+  {
+   "i": 164,
+   "L": "card",
+   "q": "elite freediver diving deep blue",
+   "v": true,
+   "lab": {
+    "t": "APNEÍSTAS DE ÉLITE",
+    "w": "élite",
+    "st": "pill"
+   },
+   "stk": "k:cronometro_azul",
+   "stkw": "minutos"
+  },
+  {
+   "i": 165,
+   "L": "stat",
+   "num": {
+    "from": 100,
+    "to": 75,
+    "w": "setenta"
+   },
+   "lab": {
+    "t": "saturación de oxígeno",
+    "w": "saturación",
+    "st": "plain"
+   },
+   "img": "s056"
+  },
+  {
+   "i": 166,
+   "L": "full",
+   "q": "circulatory system 3d body",
+   "v": true,
+   "lab": {
+    "t": "SIGUE CIRCULANDO",
+    "w": "circulando",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "llevando"
+   }
+  },
+  {
+   "i": 167,
+   "L": "vs",
+   "a": {
+    "r": "k:pulmones",
+    "t": "AGUANTAR EL AIRE",
+    "w": "Aguantar"
+   },
+   "b": {
+    "r": "k:bateria_baja",
+    "t": "CEREBRO SIN NADA",
+    "w": "nada"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 168,
+   "L": "card",
+   "q": "neurons 3d animation",
+   "v": true,
+   "lab": {
+    "t": "MUY SENSIBLES",
+    "w": "sensibles",
+    "st": "pill"
+   },
+   "stk": "k:cerebro",
+   "stkw": "cerebro"
+  },
+  {
+   "i": 169,
+   "L": "hero",
+   "img": "s075",
+   "lab": {
+    "t": "BIBLIOTECA DE MEDICINA",
+    "w": "Biblioteca",
+    "st": "pill"
+   },
+   "stk": [
+    "k:libro_ciencia"
+   ],
+   "stkw": "Medicina"
+  },
+  {
+   "i": 170,
+   "L": "hero",
+   "img": "s076",
+   "lab": {
+    "t": "PRIMERO, LA CONSCIENCIA",
+    "w": "consciencia",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:bateria_baja"
+   ],
+   "stkw": "demasiado"
+  },
+  {
+   "i": 171,
+   "L": "full",
+   "q": "deep dark ocean water",
+   "v": true,
+   "lab": {
+    "t": "LLEGA SIN AVISAR",
+    "w": "avisar",
+    "st": "stamp"
+   },
+   "stk": "o042",
+   "stkw": "blackout"
+  },
+  {
+   "i": 172,
+   "L": "card",
+   "q": "freediving competition safety divers",
+   "v": false,
+   "lab": {
+    "t": "ALGUIEN QUE VIGILA",
+    "w": "vigila",
+    "st": "pill"
+   },
+   "stk": "o077",
+   "stkw": "competiciones"
+  },
+  {
+   "i": 173,
+   "L": "hero",
+   "img": "s085",
+   "lab": {
+    "t": "LISTO AL INSTANTE",
+    "w": "instante",
+    "st": "stamp"
+   },
+   "stk": [
+    "o066"
+   ],
+   "stkw": "listo"
+  },
+  {
+   "i": 174,
+   "L": "q",
+   "img": "s078",
+   "lab": {
+    "t": "Tu cerebro manda",
+    "w": "manda"
+   },
+   "stk": "k:cerebro",
+   "stkw": "cerebro"
+  },
+  {
+   "i": 175,
+   "L": "full",
+   "q": "freediver exhaling bubbles underwater",
+   "v": true,
+   "lab": {
+    "t": "SE REORGANIZA",
+    "w": "reorganiza",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "cuidarlo"
+   }
+  },
+  {
+   "i": 176,
+   "L": "card",
+   "q": "determined athlete concentrating",
+   "v": false,
+   "lab": {
+    "t": "NO ES LA VOLUNTAD",
+    "w": "voluntad",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "fuerza"
+   }
+  },
+  {
+   "i": 177,
+   "L": "hero",
+   "img": "s074",
+   "lab": {
+    "t": "LA QUÍMICA DE TU SANGRE",
+    "w": "química",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:gota_sangre"
+   ],
+   "stkw": "sangre"
+  },
+  {
+   "i": 178,
+   "L": "big",
+   "t": "5 MINUTOS",
+   "w": "Cinco",
+   "stk": "circle_08"
+  },
+  {
+   "i": 179,
+   "L": "full",
+   "q": "crowd of people at beach",
+   "v": false,
+   "lab": {
+    "t": "IMPENSABLE",
+    "w": "impensable",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "mayoría"
+   }
+  },
+  {
+   "i": 180,
+   "L": "card",
+   "q": "freediver training in pool",
+   "v": true,
+   "lab": {
+    "t": "APNEA DE ENTRENAMIENTO",
+    "w": "entrenamiento",
+    "st": "pill"
+   },
+   "stk": "k:aletas",
+   "stkw": "apneísta"
+  },
+  {
+   "i": 181,
+   "L": "q",
+   "img": "s080",
+   "lab": {
+    "t": "¿Qué tiene de distinto?",
+    "w": "distinto"
+   },
+   "stk": "k:lupa",
+   "stkw": "cuerpo"
+  },
+  {
+   "i": 182,
+   "L": "full",
+   "q": "freediver smiling underwater",
+   "v": true,
+   "lab": {
+    "t": "1. TOLERA EL CO₂",
+    "w": "tolera",
+    "st": "stamp"
+   },
+   "stk": "k:nube_co2",
+   "stkw": "dióxido"
+  },
+  {
+   "i": 183,
+   "L": "hero",
+   "img": "s086",
+   "lab": {
+    "t": "CON CALMA",
+    "w": "calma",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hoja_calma"
+   ],
+   "stkw": "convivir"
+  },
+  {
+   "i": 184,
+   "L": "card",
+   "q": "woman calm breathing exercise",
+   "v": true,
+   "lab": {
+    "t": "2. OTRO REFLEJO",
+    "w": "reflejo",
+    "st": "stamp"
+   },
+   "stk": "k:rayo",
+   "stkw": "energía"
+  },
+  {
+   "i": 185,
+   "L": "hero",
+   "img": "s081",
+   "lab": {
+    "t": "PULSO EN DOS FASES",
+    "w": "fases",
+    "st": "stamp"
+   },
+   "stk": [
+    "o081"
+   ],
+   "stkw": "estudio"
+  },
+  {
+   "i": 186,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:corazon",
+     "t": "1.ª bajada",
+     "w": "principio"
+    },
+    {
+     "r": "k:grafico_bajada",
+     "t": "2.ª bajada",
+     "w": "otra"
+    }
+   ]
+  },
+  {
+   "i": 187,
+   "L": "duo",
+   "q": "professional freediver deep dive",
+   "v": true,
+   "q2": "beginner swimmer in pool",
+   "v2": true,
+   "w2": "menos",
+   "lab": {
+    "t": "PROFESIONALES: 2 FASES"
+   },
+   "lab2": {
+    "t": "MENOS ENTRENADOS: 1",
+    "w": "entrenadas"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 188,
+   "L": "card",
+   "q": "woman taking deep breath by sea",
+   "v": true,
+   "lab": {
+    "t": "3. SUS PULMONES",
+    "w": "pulmones",
+    "st": "stamp"
+   },
+   "stk": "k:pulmones",
+   "stkw": "llenar"
+  },
+  {
+   "i": 189,
+   "L": "hero",
+   "img": "s082",
+   "lab": {
+    "t": "MÁS OXÍGENO DE RESERVA",
+    "w": "reserva",
+    "st": "stamp"
+   },
+   "stk": [
+    "o082"
+   ],
+   "stkw": "aire"
+  },
+  {
+   "i": 190,
+   "L": "card",
+   "q": "person meditating by the sea",
+   "v": false,
+   "lab": {
+    "t": "4. LA CALMA",
+    "w": "calma",
+    "st": "stamp"
+   },
+   "stk": "k:hoja_calma",
+   "stkw": "cuarto"
+  },
+  {
+   "i": 191,
+   "L": "list",
+   "img": "s090",
+   "items": [
+    {
+     "t": "Moverse",
+     "mk": "cross"
+    },
+    {
+     "t": "Estar nervioso",
+     "w": "nervioso",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 192,
+   "L": "hero",
+   "img": "s080",
+   "lab": {
+    "t": "TOTALMENTE RELAJADO",
+    "w": "relajado",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:hoja_calma"
+   ],
+   "stkw": "completamente"
+  },
+  {
+   "i": 193,
+   "L": "full",
+   "q": "two freedivers buddy system",
+   "v": true,
+   "lab": {
+    "t": "TENLO MUY PRESENTE",
+    "w": "presente",
+    "st": "stamp"
+   },
+   "stk": "o042",
+   "stkw": "dato"
+  },
+  {
+   "i": 194,
+   "L": "hero",
+   "img": "s084",
+   "lab": {
+    "t": "REVISIÓN PUBLICADA",
+    "w": "revisión",
+    "st": "pill"
+   },
+   "stk": [
+    "k:libro_ciencia"
+   ],
+   "stkw": "Journal"
+  },
+  {
+   "i": 195,
+   "L": "duo",
+   "q": "recreational snorkelers at sea",
+   "v": true,
+   "q2": "spearfisherman holding speargun underwater",
+   "v2": true,
+   "w2": "pescadores",
+   "lab": {
+    "t": "RECREATIVOS",
+    "w": "recreativos"
+   },
+   "lab2": {
+    "t": "PESCADORES SUBMARINOS",
+    "w": "pescadores"
+   }
+  },
+  {
+   "i": 196,
+   "L": "vs",
+   "a": {
+    "r": "k:bateria_baja",
+    "t": "FALTA DE OXÍGENO",
+    "w": "falta"
+   },
+   "b": {
+    "r": "k:trofeo",
+    "t": "NO EN CAMPEONES",
+    "w": "campeones"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 197,
+   "L": "full",
+   "q": "freediving competition judges",
+   "v": false,
+   "lab": {
+    "t": "LOS JUECES VIGILAN",
+    "w": "jueces",
+    "st": "pill"
+   },
+   "stk": "o085",
+   "stkw": "vigilan"
+  },
+  {
+   "i": 198,
+   "L": "card",
+   "q": "freediver giving ok sign surface",
+   "v": false,
+   "lab": {
+    "t": "DEMOSTRAR QUE ESTÁ BIEN",
+    "w": "demostrar",
+    "st": "pill"
+   },
+   "mk": {
+    "type": "check",
+    "w": "bien"
+   }
+  },
+  {
+   "i": 199,
+   "L": "list",
+   "img": "s086",
+   "items": [
+    {
+     "t": "No es un truco",
+     "w": "truco",
+     "mk": "cross"
+    },
+    {
+     "t": "No es un don",
+     "w": "don",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 200,
+   "L": "full",
+   "q": "freediving buddies training together",
+   "v": true,
+   "lab": {
+    "t": "AÑOS DE ENTRENAMIENTO",
+    "w": "años",
+    "st": "stamp"
+   },
+   "stk": "k:calendario",
+   "stkw": "método"
+  },
+  {
+   "i": 201,
+   "L": "big",
+   "t": "10 MINUTOS",
+   "w": "Diez",
+   "stk": "circle_09"
+  },
+  {
+   "i": 202,
+   "L": "full",
+   "q": "athlete lifting trophy celebration",
+   "v": true,
+   "lab": {
+    "t": "TERRENO DE RÉCORDS",
+    "w": "récords",
+    "st": "stamp"
+   },
+   "stk": "k:trofeo",
+   "stkw": "terreno"
+  },
+  {
+   "i": 203,
+   "L": "card",
+   "q": "freediver descending along rope",
+   "v": true,
+   "lab": {
+    "t": "AIDA",
+    "w": "AIDA",
+    "st": "stamp"
+   },
+   "stk": "o087",
+   "stkw": "competición"
+  },
+  {
+   "i": 204,
+   "L": "hero",
+   "img": "s087",
+   "lab": {
+    "t": "SOLO AIRE NORMAL",
+    "w": "normal",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:pulmones"
+   ],
+   "stkw": "aire"
+  },
+  {
+   "i": 205,
+   "L": "full",
+   "q": "stopwatch counting seconds close up",
+   "v": true,
+   "num": {
+    "to": 11,
+    "suf": " min 35 s",
+    "w": "once"
+   },
+   "lab": {
+    "t": "RÉCORD MASCULINO",
+    "w": "minutos",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 206,
+   "L": "card",
+   "q": "french flag waving",
+   "v": true,
+   "lab": {
+    "t": "STÉPHANE MIFSUD, 2009",
+    "w": "Stéphane",
+    "st": "pill"
+   },
+   "stk": "k:bandera_francia",
+   "stkw": "francés"
+  },
+  {
+   "i": 207,
+   "L": "stat",
+   "num": {
+    "to": 9,
+    "suf": " min 22 s",
+    "w": "nueve"
+   },
+   "lab": {
+    "t": "Heike Schwerdtner",
+    "w": "Heike",
+    "st": "plain"
+   },
+   "img": "s088"
+  },
+  {
+   "i": 208,
+   "L": "hero",
+   "img": "s089",
+   "lab": {
+    "t": "EN 2025",
+    "w": "veinticinco",
+    "st": "pill"
+   },
+   "stk": [
+    "k:bandera_alemania"
+   ],
+   "stkw": "dos"
+  },
+  {
+   "i": 209,
+   "L": "card",
+   "q": "scientists discussing research data",
+   "v": false,
+   "lab": {
+    "t": "CERCA DE LOS LÍMITES",
+    "w": "límites",
+    "st": "stamp"
+   },
+   "stk": "k:lupa",
+   "stkw": "investigadores"
+  },
+  {
+   "i": 210,
+   "L": "q",
+   "img": "s087",
+   "lab": {
+    "t": "¿Cómo lo hacen?",
+    "w": "hacen"
+   },
+   "stk": "k:trofeo",
+   "stkw": "humano"
+  },
+  {
+   "i": 211,
+   "L": "full",
+   "q": "freediver kicking fins deep blue",
+   "v": true,
+   "lab": {
+    "t": "TODO, AL EXTREMO",
+    "w": "extremo",
+    "st": "stamp"
+   },
+   "stk": "k:aletas",
+   "stkw": "visto"
+  },
+  {
+   "i": 212,
+   "L": "list",
+   "img": "s090",
+   "items": [
+    {
+     "t": "Reflejo entrenado",
+     "w": "reflejo",
+     "mk": "check"
+    },
+    {
+     "t": "Mucho aire",
+     "w": "pulmones",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 213,
+   "L": "card",
+   "q": "scuba diver gliding slowly reef",
+   "v": true,
+   "lab": {
+    "t": "GASTA LO MÍNIMO",
+    "w": "mínimo",
+    "st": "pill"
+   },
+   "stk": "k:hoja_calma",
+   "stkw": "calma"
+  },
+  {
+   "i": 214,
+   "L": "full",
+   "q": "whale diving into deep ocean",
+   "v": true,
+   "lab": {
+    "t": "AUTÉNTICOS CAMPEONES",
+    "w": "campeones",
+    "st": "stamp"
+   },
+   "stk": "k:trofeo",
+   "stkw": "compáralo"
+  },
+  {
+   "i": 215,
+   "L": "hero",
+   "img": "s091",
+   "lab": {
+    "t": "ZIFIO DE CUVIER",
+    "w": "zifio",
+    "st": "stamp"
+   },
+   "stk": [
+    "o091"
+   ],
+   "stkw": "registró"
+  },
+  {
+   "i": 216,
+   "L": "stat",
+   "num": {
+    "to": 222,
+    "suf": " min",
+    "w": "doscientos"
+   },
+   "lab": {
+    "t": "una ballena de pico",
+    "w": "ballena",
+    "st": "plain"
+   },
+   "img": "s092"
+  },
+  {
+   "i": 217,
+   "L": "full",
+   "q": "whale tail above ocean surface",
+   "v": true,
+   "lab": {
+    "t": "MÁS DE 3 H Y MEDIA",
+    "w": "horas",
+    "st": "stamp"
+   },
+   "stk": "k:cronometro_azul",
+   "stkw": "animales"
+  },
+  {
+   "i": 218,
+   "L": "card",
+   "q": "humpback whale swimming underwater",
+   "v": true,
+   "lab": {
+    "t": "MUCHÍSIMO MÁS OXÍGENO",
+    "w": "muchísimo",
+    "st": "pill"
+   },
+   "stk": "k:burbuja_oxigeno",
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 219,
+   "L": "q",
+   "img": "s093",
+   "lab": {
+    "t": "¿Y para ti?",
+    "w": "ti"
+   },
+   "stk": "k:corazon",
+   "stkw": "despacio"
+  },
+  {
+   "i": 220,
+   "L": "full",
+   "q": "whale swimming near surface",
+   "v": true,
+   "lab": {
+    "t": "EL MISMO REFLEJO",
+    "w": "mismo",
+    "st": "stamp"
+   },
+   "stk": "o004",
+   "stkw": "ballena"
+  },
+  {
+   "i": 221,
+   "L": "flow",
+   "items": [
+    {
+     "r": "k:delfin",
+     "t": "Mamífero marino"
+    },
+    {
+     "r": "k:trofeo",
+     "t": "Campeón",
+     "w": "campeón"
+    },
+    {
+     "r": "circle_09",
+     "t": "Tú",
+     "w": "ti"
+    }
+   ]
+  },
+  {
+   "i": 222,
+   "L": "vs",
+   "a": {
+    "r": "k:calendario",
+    "t": "ENTRENAMIENTO",
+    "w": "entrenado"
+   },
+   "b": {
+    "r": "k:adn",
+    "t": "EVOLUCIÓN",
+    "w": "evolución"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 223,
+   "L": "full",
+   "q": "old map unrolled on table",
+   "v": false,
+   "lab": {
+    "t": "EL BORDE DEL MAPA",
+    "w": "borde",
+    "st": "stamp"
+   },
+   "stk": "o094",
+   "stkw": "mapa"
+  },
+  {
+   "i": 224,
+   "L": "big",
+   "t": "29 MINUTOS",
+   "w": "Veintinueve",
+   "stk": "circle_10"
+  },
+  {
+   "i": 225,
+   "L": "hero",
+   "img": "s095",
+   "lab": {
+    "t": "EL RÉCORD MÁS LARGO",
+    "w": "récord",
+    "st": "stamp"
+   },
+   "stk": [
+    "o087"
+   ],
+   "stkw": "largo"
+  },
+  {
+   "i": 226,
+   "L": "card",
+   "q": "croatian flag waving",
+   "v": true,
+   "lab": {
+    "t": "VITOMIR MARIČIĆ",
+    "w": "Vitomir",
+    "st": "pill"
+   },
+   "stk": "k:bandera_croacia",
+   "stkw": "croata"
+  },
+  {
+   "i": 227,
+   "L": "full",
+   "q": "adriatic coast town croatia",
+   "v": false,
+   "lab": {
+    "t": "OPATIJA, CROACIA",
+    "w": "Opatija",
+    "st": "pill"
+   },
+   "stk": "k:ola",
+   "stkw": "Croacia"
+  },
+  {
+   "i": 228,
+   "L": "stat",
+   "num": {
+    "to": 29,
+    "suf": " min 3 s",
+    "w": "veintinueve"
+   },
+   "lab": {
+    "t": "casi 5 min más",
+    "w": "superó",
+    "st": "plain"
+   },
+   "img": "s096"
+  },
+  {
+   "i": 229,
+   "L": "full",
+   "q": "athlete checking sports watch",
+   "v": true,
+   "num": {
+    "to": 24,
+    "suf": " min 37 s",
+    "w": "veinticuatro"
+   },
+   "lab": {
+    "t": "MARCA ANTERIOR",
+    "w": "segundos",
+    "st": "pill"
+   }
+  },
+  {
+   "i": 230,
+   "L": "hero",
+   "img": "s097",
+   "lab": {
+    "t": "BUDIMIR ŠOBAT",
+    "w": "Budimir",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:bandera_croacia"
+   ],
+   "stkw": "compatriota"
+  },
+  {
+   "i": 231,
+   "L": "big",
+   "t": "DETALLE FUNDAMENTAL",
+   "w": "detalle",
+   "stk": "k:lupa"
+  },
+  {
+   "i": 232,
+   "L": "card",
+   "q": "person breathing through oxygen mask",
+   "v": true,
+   "lab": {
+    "t": "OXÍGENO PURO",
+    "w": "puro",
+    "st": "stamp"
+   },
+   "stk": "k:mascara_oxigeno",
+   "stkw": "respiró"
+  },
+  {
+   "i": 233,
+   "L": "stat",
+   "num": {
+    "to": 21,
+    "suf": " %",
+    "w": "veintiuno"
+   },
+   "lab": {
+    "t": "de oxígeno en el aire",
+    "w": "aire",
+    "st": "plain"
+   },
+   "img": "s099"
+  },
+  {
+   "i": 234,
+   "L": "hero",
+   "img": "s098",
+   "lab": {
+    "t": "RESERVA MUCHO MAYOR",
+    "w": "reserva",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:pulmones"
+   ],
+   "stkw": "pulmones"
+  },
+  {
+   "i": 235,
+   "L": "card",
+   "q": "green oxygen cylinder with regulator",
+   "v": false,
+   "lab": {
+    "t": "CATEGORÍA GUINNESS",
+    "w": "Guinness",
+    "st": "pill"
+   },
+   "stk": "o100",
+   "stkw": "oxígeno"
+  },
+  {
+   "i": 236,
+   "L": "vs",
+   "a": {
+    "r": "k:mascara_oxigeno",
+    "t": "GUINNESS",
+    "w": "comparar"
+   },
+   "b": {
+    "r": "k:trofeo",
+    "t": "AIDA",
+    "w": "AIDA"
+   },
+   "mid": "VS"
+  },
+  {
+   "i": 237,
+   "L": "hero",
+   "img": "s100",
+   "lab": {
+    "t": "UNOS 10 MINUTOS",
+    "w": "diez",
+    "st": "stamp"
+   },
+   "stk": [
+    "o100"
+   ],
+   "stkw": "oxígeno",
+   "mk": {
+    "type": "cross",
+    "w": "Sin"
+   }
+  },
+  {
+   "i": 238,
+   "L": "full",
+   "q": "bubbles rising from scuba diver",
+   "v": true,
+   "lab": {
+    "t": "EL CO₂ SIGUE SUBIENDO",
+    "w": "subiendo",
+    "st": "stamp"
+   },
+   "stk": "k:nube_co2",
+   "stkw": "dióxido"
+  },
+  {
+   "i": 239,
+   "L": "hero",
+   "img": "s101",
+   "lab": {
+    "t": "SOLO SALE AL RESPIRAR",
+    "w": "sale",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:pulmones"
+   ],
+   "stkw": "respirar"
+  },
+  {
+   "i": 240,
+   "L": "vs",
+   "a": {
+    "r": "k:bateria_baja",
+    "t": "FALTA DE OXÍGENO",
+    "w": "falta"
+   },
+   "b": {
+    "r": "s102",
+    "t": "EL NUEVO RIVAL",
+    "w": "pasa"
+   }
+  },
+  {
+   "i": 241,
+   "L": "card",
+   "q": "hand on belly deep breathing",
+   "v": true,
+   "lab": {
+    "t": "CO₂ Y DIAFRAGMA",
+    "w": "diafragma",
+    "st": "pill"
+   },
+   "stk": "o017",
+   "stkw": "alarma"
+  },
+  {
+   "i": 242,
+   "L": "full",
+   "q": "man meditating with eyes closed",
+   "v": true,
+   "lab": {
+    "t": "PASADOS 20 MINUTOS",
+    "w": "veinte",
+    "st": "stamp"
+   },
+   "stk": "k:cronometro_azul",
+   "stkw": "minutos"
+  },
+  {
+   "i": 243,
+   "L": "hero",
+   "img": "s103",
+   "lab": {
+    "t": "MÁS FÁCIL",
+    "w": "fácil",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:cerebro"
+   ],
+   "stkw": "mentalmente",
+   "mk": {
+    "type": "check",
+    "w": "todo"
+   }
+  },
+  {
+   "i": 244,
+   "L": "full",
+   "q": "empty swimming pool blue water",
+   "v": true,
+   "lab": {
+    "t": "EN UNA PISCINA",
+    "w": "piscina",
+    "st": "pill"
+   },
+   "stk": "k:gafas_buceo",
+   "stkw": "hizo"
+  },
+  {
+   "i": 245,
+   "L": "list",
+   "img": "s085",
+   "items": [
+    {
+     "t": "Jueces",
+     "w": "jueces",
+     "mk": "check"
+    },
+    {
+     "t": "Equipo de seguridad",
+     "w": "equipo",
+     "mk": "check"
+    }
+   ]
+  },
+  {
+   "i": 246,
+   "L": "card",
+   "q": "oxygen cylinders in hospital room",
+   "v": false,
+   "lab": {
+    "t": "TAMBIÉN TIENE RIESGOS",
+    "w": "riesgos",
+    "st": "stamp"
+   },
+   "stk": "o042",
+   "stkw": "inocuo"
+  },
+  {
+   "i": 247,
+   "L": "hero",
+   "img": "s105",
+   "lab": {
+    "t": "TÓXICO PARA LAS CÉLULAS",
+    "w": "tóxico",
+    "st": "stamp"
+   },
+   "stk": [
+    "o014"
+   ],
+   "stkw": "células"
+  },
+  {
+   "i": 248,
+   "L": "q",
+   "img": "s106",
+   "lab": {
+    "t": "No es una meta",
+    "w": "meta"
+   },
+   "stk": "k:trofeo",
+   "stkw": "número"
+  },
+  {
+   "i": 249,
+   "L": "full",
+   "q": "freediver training open water",
+   "v": true,
+   "lab": {
+    "t": "HASTA DÓNDE LLEGA",
+    "w": "llega",
+    "st": "stamp"
+   },
+   "stk": "k:calendario",
+   "stkw": "años"
+  },
+  {
+   "i": 250,
+   "L": "card",
+   "q": "safety divers in pool",
+   "v": false,
+   "lab": {
+    "t": "EQUIPO DE SEGURIDAD",
+    "w": "seguridad",
+    "st": "pill"
+   },
+   "stk": "k:mascara_oxigeno",
+   "stkw": "técnica"
+  },
+  {
+   "i": 251,
+   "L": "list",
+   "img": "s107",
+   "items": [
+    {
+     "t": "Para admirar",
+     "w": "admirar",
+     "mk": "check"
+    },
+    {
+     "t": "No para imitar",
+     "w": "imitar",
+     "mk": "cross"
+    }
+   ]
+  },
+  {
+   "i": 252,
+   "L": "big",
+   "t": "LO MÁS IMPORTANTE",
+   "w": "importante",
+   "stk": "o064"
+  },
+  {
+   "i": 253,
+   "L": "full",
+   "q": "adults swimming laps in pool",
+   "v": true,
+   "lab": {
+    "t": "NO ES UN RETO",
+    "w": "reto",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "casa"
+   }
+  },
+  {
+   "i": 254,
+   "L": "card",
+   "q": "lifeguard tower on beach",
+   "v": false,
+   "lab": {
+    "t": "LA OMS CALCULA",
+    "w": "calcula",
+    "st": "pill"
+   },
+   "stk": "k:estetoscopio",
+   "stkw": "Salud"
+  },
+  {
+   "i": 255,
+   "L": "stat",
+   "num": {
+    "to": 300000,
+    "w": "mil"
+   },
+   "lab": {
+    "t": "personas cada año",
+    "w": "personas",
+    "st": "plain"
+   },
+   "img": "s108"
+  },
+  {
+   "i": 256,
+   "L": "big",
+   "t": "3 REGLAS",
+   "w": "tres",
+   "stk": "o066"
+  },
+  {
+   "i": 257,
+   "L": "full",
+   "q": "two divers swimming together ocean",
+   "v": true,
+   "lab": {
+    "t": "1. NUNCA SOLO",
+    "w": "solo",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "cross",
+    "w": "Nunca"
+   }
+  },
+  {
+   "i": 258,
+   "L": "card",
+   "q": "backyard swimming pool",
+   "v": false,
+   "lab": {
+    "t": "2. NO HIPERVENTILES",
+    "w": "hiperventiles",
+    "st": "stamp"
+   },
+   "stk": "k:pulmones",
+   "stkw": "sumergirte"
+  },
+  {
+   "i": 259,
+   "L": "hero",
+   "img": "s110",
+   "lab": {
+    "t": "ENGAÑA A TU ALARMA",
+    "w": "engaña",
+    "st": "stamp"
+   },
+   "stk": [
+    "o017"
+   ],
+   "stkw": "alarma"
+  },
+  {
+   "i": 260,
+   "L": "full",
+   "q": "scuba diving class in pool",
+   "v": true,
+   "lab": {
+    "t": "3. APRENDE EN UN CURSO",
+    "w": "curso",
+    "st": "stamp"
+   },
+   "stk": "o111",
+   "stkw": "titulados"
+  },
+  {
+   "i": 261,
+   "L": "hero",
+   "img": "s111",
+   "lab": {
+    "t": "CON SUPERVISIÓN",
+    "w": "supervisión",
+    "st": "stamp"
+   },
+   "stk": [
+    "k:corazon",
+    "k:pulmones"
+   ],
+   "stkw": "corazón",
+   "stkw2": "pulmones"
+  },
+  {
+   "i": 262,
+   "L": "card",
+   "q": "patient talking to doctor office",
+   "v": false,
+   "lab": {
+    "t": "HABLA CON UN MÉDICO",
+    "w": "médico",
+    "st": "stamp"
+   },
+   "stk": "k:estetoscopio",
+   "stkw": "dudas"
+  },
+  {
+   "i": 263,
+   "L": "hero",
+   "img": "s113",
+   "lab": {
+    "t": "¡SUSCRÍBETE!",
+    "w": "suscríbete",
+    "st": "stamp"
+   },
+   "mk": {
+    "type": "check",
+    "w": "gustado"
+   }
+  },
+  {
+   "i": 264,
+   "L": "full",
+   "q": "woman sleeping peacefully in bed",
+   "v": true,
+   "lab": {
+    "t": "CADA NOCHE",
+    "w": "noche",
+    "st": "stamp"
+   },
+   "stk": "k:cronometro_azul",
+   "stkw": "horas"
+  }
+ ]
+}

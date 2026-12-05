@@ -1,0 +1,337 @@
+# PLANOS de 053-bajo-el-agua — 265 planos (1011 s)
+# Formato: [nº] duración | texto de la voz | dibujos de su escena
+
+## PUNTO 1 — 10 SEGUNDOS BAJO EL AGUA
+Dibujos de este punto: s001 = the man in a swimming pool wearing swim goggles, taking a deep breath and putting his face into the water · s002 = the man touching his cheek and nose, a glowing yellow nerve line drawn across his face · o002 = a cartoon brain with a small lightning bolt · s003 = the man splashing cold water on his face from a blue basin with ice cubes floating in it · o003 = a cute cartoon brain pressing a big round button with a wave symbol · s004 = the man swimming underwater with goggles beside a friendly seal and a dolphin · o004 = a small friendly whale · s005 = the man holding a big cartoon heart with a speedometer dial pointing to slow · o005 = a heartbeat line getting slower · s006 = the man reading an old leather book with a quill pen and an antique scroll on a desk · s007 = the man putting a blue oxygen bubble into a piggy bank · o007 = big cartoon lungs full of air · s008 = the man in the pool pointing at three small jars: lungs, a blood drop and a muscle · s009 = the man on a hiking trail pouring water from a canteen into tiny cups · s010 = the man lying on a lab bed with his face in a bowl of cold water, a heart monitor beside him · o010 = a scientist clipboard · s011 = the man underwater with goggles giving a thumbs up next to a small yellow submarine
+(también circle_01 = the man: the man wearing swim goggles putting his face into calm pool water, small bubbles, a stopwatch on the pool edge)
+[0] 5.3s | Diez segundos. Has cogido aire, has metido la cara en el agua y todavía no notas nada raro. | s001
+[1] 2.6s | Pero tu cuerpo ya ha empezado a cambiar de modo. | s001
+[2] 4.2s | En tu cara hay un nervio, el trigémino, que lleva las sensaciones de la frente, | s001,s002,o002
+[3] 2.4s | la nariz y las mejillas hasta tu cerebro. | s002,o002
+[4] 4.3s | Cuando nota agua, sobre todo si está fría, manda un aviso muy antiguo: | s003,o003
+[5] 5.6s | estamos sumergidos. Y tu cerebro responde con algo que se llama reflejo de inmersión. | s003,o003
+[6] 4.8s | Es una respuesta automática que compartes con las focas, los delfines y las ballenas. | s004,o004
+[7] 3.0s | No la decides tú. Simplemente ocurre. | s004,o004
+[8] 3.2s | ¿Lo primero que hace? Frenar tu corazón. Poco a poco, | s004,o004,s005,o005
+[9] 3.3s | latido a latido, el pulso empieza a ir más despacio. | s005,o005
+[10] 3.9s | Este reflejo se describió por primera vez en mil setecientos ochenta y seis, | s006
+[11] 4.0s | y casi un siglo después, en mil ochocientos setenta, | s006
+[12] 4.3s | el fisiólogo francés Paul Bert empezó a explicar para qué servía. | s006,s007,o007
+[13] 3.0s | Tiene un objetivo muy claro: ahorrar oxígeno. | s007,o007
+[14] 5.1s | Ahora mismo tus pulmones están llenos de aire, y ese aire lleva un veintiuno por ciento de | s007,o007
+[15] 5.0s | oxígeno. Esa es toda tu reserva, junto con el oxígeno que ya viaja en tu sangre | s007,o007,s008
+[16] 2.8s | y el que guardan tus músculos. No hay más. | s008
+[17] 5.0s | Así que tu cuerpo empieza a administrarla como quien raciona el agua en una excursión larga. | s009
+[18] 3.9s | Fíjate en un detalle curioso: no hace falta meter todo el cuerpo. | s009,s010,o010
+[19] 5.1s | Basta con mojar la cara. Por eso los científicos estudian este reflejo con algo tan sencillo | s010,o010
+[20] 4.6s | como un recipiente de agua fría y una persona tumbada que mete la cara dentro. | s010,o010
+[21] 4.7s | Para ti, esto significa que dentro de tu cuerpo hay un modo submarino de serie, | s011
+[22] 2.7s | el mismo que usan los mamíferos que viven en el mar. | s011
+[23] 3.1s | Y en estos primeros diez segundos ya se ha encendido. | s011
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[24] 1.3s | Treinta segundos. | s012
+
+## PUNTO 2 — 30 SEGUNDOS SUBE EL CO2
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s013 = the man underwater shrugging next to a big oxygen gauge that still reads full · o013 = a fuel gauge pointing to full · s014 = the man underwater watching grey CO2 bubbles pile up around him · o014 = a cute cartoon cell with a tiny chimney puffing grey smoke · s015 = the man sitting on the pool edge breathing out a big cloud of air · o015 = a closed door with a lock · s016 = OBJ: a short thick cartoon blood vessel filled with grey bubbles, a lemon next to it, compact square composition · s017 = the man pointing at the back of his head where a small sensor glows on the brainstem · o017 = a ringing alarm bell · s018 = the man holding a balance scale with a tiny cloud of air on one side and a big grey bubble on the other · s019 = OBJ: a cartoon brain above a pair of lungs, a few curved arrows going from the brain down to the lungs, compact square composition · s020 = the man pressing his back against a wooden door that bulges as if pushed from the other side · s021 = the man pointing at a round gauge with a grey bubble on its dial · o021 = a crossed-out blue oxygen bubble
+(también circle_02 = the man: the man underwater with goggles, cheeks puffed, one hand on his chest, grey bubbles labeled CO2 rising around him)
+[25] 4.5s | Empiezas a notar una sensación suave, como una pequeña presión en el pecho. | s012
+[26] 3.7s | Son las primeras ganas de respirar. Y aquí viene la sorpresa: | s012,s013,o013
+[27] 2.3s | no aparecen porque te falte oxígeno. | s013,o013
+[28] 5.1s | A los treinta segundos, tu sangre sigue casi igual de cargada de oxígeno que al principio. | s013,o013
+[29] 2.2s | Lo que está subiendo es otra cosa: | s014,o014
+[30] 4.3s | el dióxido de carbono. Cada célula de tu cuerpo, al fabricar energía, | s014,o014
+[31] 2.7s | produce dióxido de carbono como residuo. | s014,o014
+[32] 3.2s | Normalmente lo expulsas cada vez que sueltas el aire. | s015,o015
+[33] 2.3s | Pero ahora no estás soltando nada. | s015,o015
+[34] 3.0s | Y el dióxido de carbono solo tiene una salida: | s015,o015
+[35] 3.4s | tus pulmones. Así que se va acumulando en la sangre. | s015,o015,s016
+[36] 3.2s | Al disolverse, vuelve tu sangre un poco más ácida. | s016
+[37] 3.7s | En la base de tu cerebro, en una zona llamada bulbo raquídeo, | s016,s017,o017
+[38] 3.3s | hay unos sensores, los quimiorreceptores centrales, | s017,o017
+[39] 3.7s | que vigilan justo eso. Cuando detectan que la acidez sube, | s017,o017
+[40] 3.4s | lanzan la orden: respira. Tu cuerpo, de hecho, | s017,o017,s018
+[41] 4.9s | mantiene en la sangre una cantidad de dióxido de carbono entre ciento cuarenta y ciento sesenta | s018
+[42] 4.6s | veces mayor que la del aire, porque lo usa para controlar esa acidez. | s018
+[43] 2.4s | Cualquier cambio pequeño se nota enseguida. | s018
+[44] 2.2s | Y hay un dato todavía más curioso. | s018,s019
+[45] 5.0s | Los estudios sobre la apnea sugieren que tu cerebro no deja de mandar la orden de respirar | s019
+[46] 3.3s | en ningún momento. Tú no apagas la respiración. | s019,s020
+[47] 3.7s | Solo la frenas, sujetando el pecho con fuerza de voluntad. | s020
+[48] 4.1s | Es como mantener una puerta cerrada mientras alguien empuja desde el otro lado. | s020
+[49] 4.5s | ¿Qué significa para ti? Que las ganas de respirar no son un medidor de oxígeno. | s020,s021,o021
+[50] 2.5s | Son un medidor de dióxido de carbono. | s021,o021
+[51] 4.3s | Y eso, como verás en unos minutos, es la clave de casi todo lo que viene. | s021,o021
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[52] 1.0s | Un minuto. | s022,o022
+
+## PUNTO 3 — 1 MINUTO EL PULSO BAJA
+Dibujos de este punto: s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s023 = the man sitting calmly at the pool edge with eyes closed, relaxed, taking a slow breath · s024 = the man underwater with goggles beside a big cartoon heart beating slowly · o024 = a heart rate monitor screen · s025 = OBJ: a heart rate chart with a line dropping about one third · s026 = the man looking at his hands while thin blood vessels narrow like garden hoses being squeezed · s027 = OBJ: a simple body outline with red arrows moving blood from arms and legs toward the heart and brain · s028 = the man underwater with relaxed arms and legs, a glowing brain icon over his head · s029 = OBJ: a small city at night with the outer street lights off and a hospital fully lit · s030 = the man with a blood pressure cuff on his arm, the gauge rising a little · s031 = the man holding a small engine with a low fuel use dial · o031 = a sleepy slow cartoon heart · s032 = the man sitting on a beach with swim goggles on his forehead, looking at his cold fingers with small snowflakes around them
+(también circle_03 = the man: the man underwater with goggles next to a big cartoon heart beating slowly, a heartbeat line going down)
+[53] 3.1s | Para mucha gente, este es más o menos el límite. | s022,o022
+[54] 4.9s | La mayoría de las personas sin entrenamiento aguanta la respiración entre treinta y noventa | s022,o022
+[55] 3.7s | segundos, según explican fisiólogos de la Universidad de Wollongong, | s022,o022
+[56] 3.6s | en Australia. Depende de cuánto aire hayas cogido, | s022,o022,s023
+[57] 2.9s | de lo tranquilo que estés y de si te mueves o no. | s023
+[58] 5.0s | Pero mientras tú cuentas los segundos, el reflejo de inmersión sigue trabajando. | s023
+[59] 2.5s | Tu corazón ya late más despacio. | s023,s024,o024
+[60] 5.1s | En muchas personas la bajada es moderada, unos cuantos latidos menos por minuto. | s024,o024
+[61] 4.2s | En algunos estudios con apneístas entrenados y la cara en agua fría, | s024,o024,s025
+[62] 2.5s | el pulso llega a caer alrededor de un tercio. | s025
+[63] 2.6s | Y a la vez ocurre otra cosa que no ves: | s026
+[64] 4.6s | los vasos sanguíneos de tus manos, tus pies y tu piel se estrechan. | s026
+[65] 3.2s | Es la vasoconstricción periférica. ¿Para qué sirve? | s027
+[66] 4.2s | Para que la sangre, y el oxígeno que lleva, se quede donde más falta hace: | s027
+[67] 5.2s | en el corazón y en el cerebro. Tus brazos y tus piernas pueden aguantar un rato con menos. | s027,s028
+[68] 5.0s | Tu cerebro, no. Imagina una ciudad que se queda con poca electricidad y decide apagar | s028,s029
+[69] 3.8s | las farolas de las afueras para que no se vayan las luces del hospital. | s029
+[70] 3.5s | Eso es lo que hace tu cuerpo. Al estrecharse los vasos, | s030
+[71] 3.0s | tu tensión arterial sube un poco. Y el corazón, | s030,s031,o031
+[72] 3.8s | al latir más lento, trabaja menos y gasta menos oxígeno. | s031,o031
+[73] 4.6s | Todo encaja: menos gasto en el motor y menos gasto en los extremos. | s031,o031
+[74] 4.9s | ¿Qué significa para ti? Que si alguna vez has notado los dedos más fríos después de bucear | s032
+[75] 3.0s | con gafas, puede que no sea solo por el agua. | s032
+[76] 2.8s | También es tu cuerpo moviendo su sangre hacia el centro. | s032
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[77] 1.4s | Noventa segundos. | s033
+
+## PUNTO 4 — 90 SEGUNDOS EL DIAFRAGMA
+Dibujos de este punto: s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s034 = OBJ: a cartoon dome-shaped diaphragm muscle under a pair of lungs, bouncing · s035 = the man underwater with goggles next to a road sign with an exclamation mark · s036 = the man lying on a lab bed with his face in a bowl of cold water while a laptop shows graphs · o036 = a stopwatch · s037 = OBJ: two stopwatches, one at one and a half minutes and one just under two minutes · s038 = the man underwater while grey bubbles grow bigger around him and a brain icon sends arrows · s039 = the man looking through a magnifying glass at a drawing of a diaphragm · o039 = a big question mark · s040 = the man reading a science journal at the pool edge, a lightbulb above his head · s041 = the man coming up out of the pool water and taking a big breath, a protective shield icon over his chest · s042 = the man standing at the pool edge holding a shield with a check mark · o042 = a yellow warning triangle · s043 = the man sitting on the pool edge with a towel, breathing calmly, a small alarm bell beside him · o043 = a green check mark
+(también circle_04 = the man: the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach)
+[78] 3.3s | Ahora sí lo notas. Tu barriga da pequeños tirones, | s033
+[79] 4.0s | como hipos que no llegan a salir. Son contracciones de tu diafragma, | s033,s034
+[80] 5.6s | el músculo con forma de cúpula que está debajo de tus pulmones y que mueves cada vez que respiras. | s034
+[81] 5.7s | Ya no las controlas tú. Los fisiólogos llaman a este momento el punto de ruptura fisiológico: | s034,s035
+[82] 2.9s | tu cuerpo empieza a intentar respirar por su cuenta. | s035
+[83] 5.2s | En un estudio publicado en dos mil veintitrés, un grupo de voluntarios con poca o ninguna experiencia | s036,o036
+[84] 3.7s | en apnea aguantó la respiración con la cara en agua fría. | s036,o036
+[85] 3.0s | De media, esas contracciones empezaron hacia el minuto y medio, | s037
+[86] 3.5s | y la apnea entera duró algo menos de dos minutos. | s037
+[87] 3.3s | ¿Por qué aparecen? Porque el dióxido de carbono sigue subiendo, | s038
+[88] 5.4s | y la orden de respirar que tu cerebro nunca dejó de enviar ya empuja con mucha fuerza. | s038
+[89] 4.3s | Algunos investigadores creen que el propio diafragma, tenso y quieto, | s039,o039
+[90] 4.3s | también manda señales. El mecanismo exacto todavía se está estudiando. | s039,o039
+[91] 5.2s | Pero aquí está lo más interesante. Una revisión científica sobre la apnea concluye | s040
+[92] 4.9s | que las personas normales no parecen capaces de aguantar la respiración hasta perder el | s040
+[93] 3.8s | conocimiento. Hay un mecanismo involuntario tan potente que, | s040,s041
+[94] 3.2s | antes o después, te obliga a coger aire. | s041
+[95] 3.3s | Tu cuerpo tiene un seguro. Un seguro que funciona muy bien, | s042,o042
+[96] 4.6s | siempre que no lo engañes. Y hay una forma de engañarlo que veremos dentro de muy poco. | s042,o042
+[97] 5.1s | Para ti, esto significa que esa incomodidad no es un fallo ni algo que haya que vencer. | s042,o042,s043,o043
+[98] 2.5s | Es una alarma que existe para protegerte. | s043,o043
+[99] 2.4s | Y lo más sensato es hacerle caso. | s043,o043
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[100] 1.0s | Dos minutos. | s044,o044
+
+## PUNTO 5 — 2 MINUTOS EL BAZO
+Dibujos de este punto: s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s045 = the man surprised, pointing at his left side where a small cartoon spleen appears · s046 = OBJ: a cartoon spleen the size of a fist next to a few ribs · s047 = the man opening a small cupboard full of red blood cells · s048 = OBJ: a cartoon spleen squeezing red blood cells into a blood vessel like a sponge · o048 = a small spare oxygen bottle · s049 = the man lying with his face in a basin of cold water next to a test tube of blood · o049 = a bar chart going up a little · s050 = OBJ: a dashed spleen outline with a red cross · s051 = the man in a small wooden boat on a turquoise sea near stilt houses, holding a fishing net · s052 = OBJ: two cartoon spleens side by side, one much bigger than the other · s053 = the man holding up a colorful DNA double helix · s054 = the man patting his left side next to a small fuel tank icon · o054 = a small fuel tank
+(también circle_05 = the man: the man in a pool holding a cartoon spleen that squeezes out red blood cells like a sponge)
+[101] 3.6s | A partir de aquí ya no hablamos de una persona cualquiera en una piscina, | s044,o044
+[102] 3.5s | sino de apneístas entrenados, que practican con instructores, | s044,o044
+[103] 5.4s | jueces y compañeros de seguridad. Y en su cuerpo pasa algo que casi nadie conoce: | s044,o044,s045
+[104] 3.5s | el bazo se encoge. El bazo es un órgano blando, | s045,s046
+[105] 4.0s | más o menos del tamaño de un puño, que está en la parte izquierda de tu abdomen, | s046
+[106] 4.9s | detrás de las costillas. Entre otras cosas, guarda una reserva de glóbulos rojos, | s046,s047
+[107] 2.3s | las células que transportan el oxígeno. | s047
+[108] 5.0s | Durante una apnea, como parte del reflejo de inmersión, el bazo se contrae y exprime esa | s048,o048
+[109] 4.8s | reserva hacia la sangre. Es como si tu cuerpo abriera una pequeña botella de repuesto. | s048,o048
+[110] 5.2s | En un estudio clásico, con voluntarios que hacían varias apneas seguidas con la cara en agua fría, | s049,o049
+[111] 2.6s | la hemoglobina subió alrededor de un tres por ciento. | s049,o049
+[112] 3.6s | Y esas personas aguantaban más en las apneas siguientes. | s049,o049
+[113] 4.2s | En cambio, en voluntarios a los que les habían quitado el bazo por motivos médicos, | s050
+[114] 4.1s | ese efecto no apareció. Ahora, el dato que sorprende. | s050,s051
+[115] 5.2s | En el sudeste asiático viven los bajau, un pueblo conocido como los nómadas del mar, | s051
+[116] 2.3s | que lleva generaciones pescando a pulmón. | s051
+[117] 5.0s | Un estudio publicado en la revista Cell en dos mil dieciocho encontró que su bazo es, | s052
+[118] 4.9s | de media, alrededor de un cincuenta por ciento más grande que el de un pueblo vecino que no | s052
+[119] 4.5s | bucea. Y detectó una variante genética que parece estar detrás. | s052,s053
+[120] 3.9s | Es decir, la evolución ha ido moldeando su cuerpo para el buceo. | s053
+[121] 3.9s | ¿Qué significa para ti? Que tienes un órgano que casi nunca nombras y que, | s054,o054
+[122] 4.2s | cuando dejas de respirar, se pone a trabajar como un depósito de reserva. | s054,o054
+[123] 2.8s | Pero es un depósito pequeño. No hace milagros. Tres | s054,o054
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[124] 1.0s | minutos. | s055,o055
+
+## PUNTO 6 — 3 MINUTOS MENOS OXÍGENO
+Dibujos de este punto: s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s056 = the man sitting at the pool edge looking at a pulse oximeter clipped to his finger · o056 = a small screen showing 98 · s057 = the man scratching his head between a blue O2 bubble and a grey CO2 bubble · s058 = the man touching the side of his neck where a small sensor glows · s059 = OBJ: two alarm clocks, a grey one ringing early and a blue one still silent · s060 = the man at the pool edge breathing very fast with puffed cheeks, next to a big red prohibition sign on a post · o060 = a yellow warning triangle · s061 = OBJ: an alarm clock with its bell muffled under a pillow · o061 = a glass of water already full · s062 = OBJ: an empty oxygen gauge with a warning sign and a lifebuoy · s063 = the man at a desk looking at a chart where one line ends lower than the other · s064 = the man reading a report beside a pool with an empty lifeguard chair · o064 = a lifebuoy · s065 = the man at the pool edge raising one hand in a stop gesture, a crossed-out fast-breathing icon beside him · s066 = the man at the pool edge next to a buddy, both giving the OK hand sign · o066 = a whistle · s067 = the man in a freediving class in a pool with an instructor holding a clipboard
+(también circle_06 = the man: the man sitting at the pool edge with goggles looking at a pulse oximeter on his finger, a falling arrow next to it)
+[125] 3.3s | Ahora sí, el oxígeno empieza a bajar de verdad. | s055,o055
+[126] 2.3s | Los médicos lo llaman hipoxemia: | s055,o055
+[127] 2.3s | menos oxígeno del normal en la sangre. | s055,o055
+[128] 3.4s | Con un pulsioxímetro, ese aparatito que se pone en el dedo, | s056,o056
+[129] 4.3s | una persona sana en reposo suele marcar entre noventa y cinco y cien. | s056,o056
+[130] 3.5s | En un apneísta entrenado, al final de una apnea larga, | s056,o056
+[131] 4.1s | ese número cae bastante más abajo. Y aquí está la pregunta clave: | s056,o056,s057
+[132] 5.1s | si el oxígeno es lo que necesitas, ¿por qué tu alarma principal vigila el dióxido de carbono? | s057
+[133] 3.3s | Tu cuerpo también tiene sensores de oxígeno, en el cuello, | s057,s058
+[134] 4.8s | junto a las arterias carótidas. Pero esos sensores reaccionan con fuerza solo cuando el | s058
+[135] 3.3s | oxígeno ya ha bajado bastante. En la vida normal, | s058,s059
+[136] 4.5s | el dióxido de carbono sube mucho antes y da la alarma con margen de sobra. | s059
+[137] 4.5s | El sistema funciona de maravilla. El problema aparece cuando alguien lo engaña. | s059,s060,o060
+[138] 2.7s | Y el engaño tiene nombre: hiperventilar. | s060,o060
+[139] 3.6s | Es respirar muy rápido y muy hondo antes de sumergirse. | s060,o060
+[140] 5.1s | Hiperventilar baja el dióxido de carbono, así que las ganas de respirar tardan más en llegar. | s061,o061
+[141] 3.7s | Pero apenas añade oxígeno, porque tu sangre ya iba casi llena. | s061,o061,s062
+[142] 4.2s | Resultado: el oxígeno se puede agotar antes de que suene la alarma. | s062
+[143] 3.5s | Y entonces llega el blackout: un desmayo bajo el agua, | s062
+[144] 3.8s | sin ningún aviso previo. En un estudio de dos mil veintitrés, | s062,s063
+[145] 5.0s | hiperventilar solo quince segundos alargó la apnea, pero los voluntarios terminaron con | s063
+[146] 3.4s | menos oxígeno en la sangre. En el estado de Nueva York, | s063,s064,o064
+[147] 4.5s | las autoridades sanitarias revisaron accidentes ligados a estas prácticas. | s064,o064
+[148] 3.6s | Casi todos ocurrieron en piscinas, muchas veces con socorrista, | s064,o064
+[149] 3.0s | y la mitad de los afectados eran nadadores avanzados. | s064,o064,s065
+[150] 4.6s | Por eso, escucha bien: nunca hiperventiles antes de meterte bajo el agua. | s065,s066,o066
+[151] 4.0s | Nunca practiques apnea solo, ni en el mar ni en una piscina. | s066,o066
+[152] 5.6s | Y si te interesa la apnea, apréndela con formación y bajo la supervisión de alguien preparado. | s067
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[153] 1.3s | Cuatro minutos. | s068
+
+## PUNTO 7 — 4 MINUTOS EL CEREBRO
+Dibujos de este punto: s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s069 = the man holding a balance scale with a small brain on one side and a big pile of blue oxygen bubbles on the other · s070 = OBJ: a cartoon brain plugged into a power cable, with an empty battery next to it · s071 = the man reading a science journal with a heart and a brain drawn on the cover · o071 = a protective shield · s072 = OBJ: a heart, a spleen and two limbs with arrows all pointing to a central brain · s073 = the man floating calmly face down in a pool with a pulse oximeter on his finger · o073 = a small screen showing 75 · s074 = OBJ: a short thick cartoon blood vessel with red blood cells flowing and small blue oxygen bubbles, compact square composition · s075 = the man reading a big medical book open on a brain diagram · s076 = OBJ: a cartoon brain with a light switch turning off and a warning sign · s077 = the man floating face down in a competition pool while a safety diver beside him watches closely with one hand ready · o077 = a judge with a clipboard · s078 = the man pointing at his head with a small crown above a brain icon
+(también circle_07 = the man: the man underwater with goggles, a big glowing cartoon brain above his head receiving blue oxygen bubbles)
+[154] 3.4s | Toda la estrategia de tu cuerpo apunta a un solo órgano: | s068
+[155] 3.4s | tu cerebro. Pesa más o menos un dos por ciento de tu cuerpo, | s068,s069
+[156] 3.9s | pero se lleva alrededor del veinte por ciento del oxígeno que consumes. | s069,s070
+[157] 3.7s | Es el órgano más caro que tienes. Y no puede guardar reservas: | s070
+[158] 5.1s | necesita un suministro continuo. Por eso el reflejo de inmersión hace lo que hace. | s070
+[159] 3.1s | Una revisión científica sobre el tema lo resume así: | s071,o071
+[160] 4.6s | su función principal parece ser conservar oxígeno para los tejidos más sensibles, | s071,o071
+[161] 4.9s | el cerebro y el corazón, y retrasar el momento en que la falta de oxígeno empieza a | s071,o071
+[162] 5.2s | hacer daño. El corazón más lento, los brazos y las piernas con menos sangre, | s071,o071,s072
+[163] 4.3s | el bazo exprimido: todo sirve para que al cerebro le siga llegando lo suyo. | s072
+[164] 4.9s | En un estudio con apneístas de élite, tras casi cuatro minutos de apnea estática, | s073,o073
+[165] 4.4s | la saturación de oxígeno bajó de media hasta alrededor de setenta y cinco. | s073,o073
+[166] 4.6s | Ojo con esto: la sangre sigue circulando y sigue llevando oxígeno. | s074
+[167] 3.8s | Aguantar la respiración no es lo mismo que dejar al cerebro sin nada. | s074
+[168] 3.9s | Pero las células del cerebro son muy sensibles a la falta de oxígeno, | s075
+[169] 3.6s | como explica la Biblioteca Nacional de Medicina de Estados Unidos. | s075,s076
+[170] 4.5s | Y cuando el oxígeno baja demasiado, lo primero que se pierde es la consciencia. | s076
+[171] 3.3s | Es el blackout del que hablábamos. Llega sin avisar. | s076,s077,o077
+[172] 4.9s | Por eso, en las competiciones, cada atleta tiene a su lado a alguien que lo vigila segundo a | s077,o077
+[173] 4.4s | segundo y que está listo para sujetarle la cara fuera del agua al instante. | s077,o077
+[174] 2.7s | ¿Qué significa para ti? Que tu cerebro manda. | s078
+[175] 2.1s | Todo tu cuerpo se reorganiza para cuidarlo. | s078
+[176] 3.2s | Y que el límite real no lo pone la fuerza de voluntad, | s078
+[177] 1.9s | sino la química de tu sangre. | s078
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[178] 1.0s | Cinco minutos. | s079
+
+## PUNTO 8 — 5 MINUTOS APNEÍSTAS
+Dibujos de este punto: s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s080 = the man meditating calmly underwater while grey bubbles float around him · s081 = OBJ: a heart rate chart with a line dropping in two steps · o081 = a tablet comparing two heart rate charts · s082 = the man stretching his chest while big cartoon lungs inflate like balloons · o082 = a measuring tape · s083 = the man floating face down totally relaxed in a pool, a small green leaf icon beside him · s084 = the man reading a scientific journal with a warning icon on the cover · s085 = the man at a competition pool with a judge holding a white card and a safety diver in the water · o085 = a white card · s086 = the man training in a pool with a buddy, a calendar full of check marks at the edge
+(también circle_08 = the man: the man with goggles standing upright in chest-deep pool water, smiling and giving the OK hand sign, next to a safety diver who also gives the OK sign)
+[179] 3.5s | Para la inmensa mayoría de la gente, esto es impensable. | s079
+[180] 3.8s | Pero para un apneísta entrenado puede ser una apnea de entrenamiento, | s079
+[181] 3.4s | siempre con supervisión. ¿Qué tiene su cuerpo de distinto? | s079,s080
+[182] 3.1s | Para empezar, tolera mejor el dióxido de carbono. | s080
+[183] 4.1s | Siente las ganas de respirar, pero ha aprendido a convivir con ellas con calma, | s080
+[184] 5.6s | sin gastar energía en pelear. Segundo, su reflejo de inmersión funciona de otra manera. | s080,s081,o081
+[185] 4.9s | En un estudio con buceadores profesionales de apnea, su pulso bajaba en dos fases: | s081,o081
+[186] 3.6s | una al principio y otra cuando el oxígeno empezaba a caer. | s081,o081
+[187] 3.5s | En las personas menos entrenadas solo se vio una bajada. | s081,o081
+[188] 5.3s | Tercero, sus pulmones. El entrenamiento les permite llenar los pulmones con más aire, | s082,o082
+[189] 2.9s | y más aire significa más oxígeno de reserva. | s082,o082
+[190] 3.3s | Y cuarto, la calma. Moverse gasta oxígeno, | s082,o082,s083
+[191] 3.5s | y estar nervioso también. Por eso, en la apnea estática, | s083
+[192] 4.5s | se flota boca abajo, completamente relajado y sin mover un dedo. | s083
+[193] 2.7s | Pero hay un dato que conviene tener muy presente. | s083
+[194] 5.1s | Una revisión publicada en el Journal of Applied Physiology señala que las muertes en la apnea se concentran | s084
+[195] 4.8s | sobre todo en buceadores recreativos menos entrenados y en pescadores submarinos, | s084
+[196] 4.5s | víctimas de la falta de oxígeno. No en los campeones con su equipo de seguridad. | s084,s085,o085
+[197] 4.9s | En competición, los jueces vigilan, los buceadores de seguridad están dentro del agua y, | s085,o085
+[198] 3.1s | al salir, el atleta tiene que demostrar que está bien. | s085,o085
+[199] 4.2s | ¿Qué significa para ti? Que estos cinco minutos no son un truco ni un don. | s086
+[200] 4.1s | Son años de entrenamiento, con método, y siempre con alguien al lado. | s086
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[201] 1.3s | Diez minutos. | s087,o087
+
+## PUNTO 9 — 10 MINUTOS RÉCORDS
+Dibujos de este punto: s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s088 = the man holding a French flag and a German flag beside a stopwatch · o088 = a silver medal · s089 = the man standing at a dashed line drawn on the floor with a limit sign · s090 = the man floating calmly surrounded by a lungs icon, a slow heart icon and a green leaf icon · s091 = the man swimming with goggles right next to a friendly beaked whale, both close together, compact composition · o091 = a clock · s092 = OBJ: a cartoon whale next to a big clock showing more than three and a half hours · s093 = the man swimming between a whale and a seal, all three with the same small heart icon · s094 = the man standing at the edge of a big old map pointing at its border · o094 = a compass
+(también circle_09 = the man: the man in a pool holding a gold medal and a stopwatch, a friendly whale swimming behind him)
+[202] 2.3s | Aquí entramos en el terreno de los récords. | s087,o087
+[203] 4.1s | La AIDA, la asociación internacional que organiza la apnea de competición, | s087,o087
+[204] 4.3s | tiene como récord masculino de apnea estática, respirando solo aire normal, | s087,o087
+[205] 2.4s | once minutos y treinta y cinco segundos. | s087,o087
+[206] 3.4s | Lo logró el francés Stéphane Mifsud en dos mil nueve. | s088,o088
+[207] 5.2s | El femenino es de la alemana Heike Shvérdtner, con nueve minutos y veintidós segundos, | s088,o088
+[208] 5.5s | en dos mil veinticinco. Son personas que llevan su cuerpo muy cerca de lo que la fisiología permite. | s088,o088,s089
+[209] 4.9s | De hecho, los investigadores que estudian la apnea creen que ya se están acercando a los límites | s089
+[210] 2.9s | absolutos del ser humano. ¿Y cómo lo hacen? | s089,s090
+[211] 3.0s | Con todo lo que has visto hasta ahora llevado al extremo: | s090
+[212] 5.0s | un reflejo de inmersión muy entrenado, unos pulmones que almacenan mucho aire, | s090
+[213] 3.5s | una calma enorme y un cuerpo quieto que gasta lo mínimo. | s090,s091,o091
+[214] 3.2s | Ahora compáralo con los auténticos campeones del buceo, | s091,o091
+[215] 4.9s | que no son humanos. En dos mil veinte, un estudio registró a un zifio de Cuvier, | s091,o091
+[216] 4.3s | una ballena de pico, que estuvo sumergido doscientos veintidós minutos. | s091,o091
+[217] 4.3s | Más de tres horas y media. Estos animales tienen la misma base que tú: | s092
+[218] 5.0s | el reflejo de inmersión. Pero con un cuerpo preparado para guardar muchísimo más oxígeno | s092
+[219] 3.3s | y gastarlo muy despacio. ¿Qué significa para ti? | s092,s093
+[220] 3.1s | Que el reflejo de inmersión es el mismo en una ballena, | s093
+[221] 2.3s | en un campeón de apnea y en ti. | s093,s094,o094
+[222] 4.2s | Lo que cambia es cuánto se ha entrenado o cuánto lo ha moldeado la evolución. | s094,o094
+[223] 4.2s | Y que diez minutos, para un ser humano, ya son el borde del mapa. | s094,o094
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[224] 1.4s | Veintinueve minutos. | s095
+
+## PUNTO 10 — 29 MINUTOS CON OXÍGENO
+Dibujos de este punto: s095 = the man in a pool next to a giant stopwatch · s096 = OBJ: a small coastal town with a harbour and a big golden trophy in front, compact square composition · s097 = the man looking at two stopwatches side by side, one with a longer bar · s098 = the man at the pool edge breathing from a mask connected to a green oxygen tank · s099 = OBJ: two pairs of lungs side by side, one with few blue dots and one packed full of blue dots · s100 = the man holding two different trophies, one with a small oxygen tank icon · o100 = a green oxygen tank · s101 = the man underwater with goggles while grey bubbles slowly build up around him · s102 = OBJ: a cartoon diaphragm muscle with small zigzag twitch lines next to a grey bubble with an alarm bell · s103 = the man floating calmly in a pool with a small smile, a clock beside him · s104 = the man floating face down in a pool while judges with clipboards and a safety diver watch · o104 = a judge clipboard · s105 = the man looking at a green oxygen tank with a yellow warning sign on it · s106 = the man applauding in front of a trophy inside a glass display case · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer
+(también circle_10 = the man: the man in a pool next to a green oxygen tank with a mask and a giant stopwatch)
+[225] 5.2s | Este es el récord más largo registrado de una persona aguantando la respiración bajo el agua. | s095
+[226] 3.9s | Lo consiguió el croata Vitomir Marichich el catorce de junio de dos mil veinticinco, | s096
+[227] 2.4s | en Opatija, en Croacia: | s096
+[228] 4.7s | veintinueve minutos y tres segundos. Superó en casi cinco minutos la marca anterior, | s096,s097
+[229] 2.9s | de veinticuatro minutos y treinta y siete segundos, | s097
+[230] 3.2s | que tenía su compatriota Budimir Shóbat. | s097
+[231] 3.3s | Pero hay un detalle fundamental. Antes de empezar, | s098
+[232] 3.4s | respiró oxígeno puro durante unos diez minutos. | s098
+[233] 3.7s | El aire normal tiene un veintiuno por ciento de oxígeno. | s099
+[234] 5.7s | Si llenas los pulmones de oxígeno casi puro, la reserva con la que empiezas es muchísimo mayor. | s099
+[235] 4.7s | Por eso este récord es de una categoría de Guinness que permite respirar oxígeno antes, | s100,o100
+[236] 2.6s | y no se puede comparar con los de la AIDA. | s100,o100
+[237] 3.9s | Sin oxígeno extra, su mejor marca personal ronda los diez minutos. | s100,o100
+[238] 3.5s | ¿Y el dióxido de carbono? Ese sigue subiendo igual, | s101
+[239] 2.2s | porque solo sale al respirar. | s101
+[240] 4.9s | Así que, en un intento así, el gran rival deja de ser la falta de oxígeno y pasa a | s102
+[241] 3.6s | ser la alarma del dióxido de carbono y las contracciones del diafragma. | s102
+[242] 3.6s | Marichich contó que, pasados los veinte minutos, | s103
+[243] 3.2s | todo se le hizo más fácil, al menos mentalmente. | s103,s104,o104
+[244] 3.2s | Lo hizo en una piscina, boca abajo e inmóvil, | s104,o104
+[245] 3.6s | rodeado de jueces y de un equipo pendiente de su seguridad. | s104,o104
+[246] 4.5s | Y aun así no es algo inocuo: respirar oxígeno puro también tiene riesgos, | s105
+[247] 4.6s | y los fisiólogos recuerdan que puede ser tóxico para las células. | s105
+[248] 3.5s | ¿Qué significa para ti? Que este número no es una meta. | s106
+[249] 4.3s | Es la prueba de hasta dónde llega el cuerpo humano con años de entrenamiento, | s106
+[250] 2.7s | ayuda técnica y un equipo de seguridad. | s106
+[251] 2.1s | Un dato para admirar, no para imitar. | s106,s107
+
+## PUNTO intro/cierre
+Dibujos de este punto: s012 = the man underwater with goggles, cheeks puffed, one hand on his chest · s022 = the man lifting his face out of the pool water and taking a big breath, a stopwatch showing one minute · o022 = a small map of Australia with a pin · s033 = the man underwater with goggles holding his belly, small zigzag twitch lines around his stomach · s044 = the man floating calmly face down in a pool with goggles while an instructor with a clipboard watches from the edge · o044 = a safety buoy · s055 = the man floating calmly face down in a pool while a big oxygen gauge beside him drops · o055 = a red blood drop with only a few blue bubbles · s068 = the man underwater with goggles, a big glowing cartoon brain above his head · s079 = the man floating relaxed face down in a pool while a coach at the edge times him with a stopwatch · s087 = the man standing on a podium beside a pool holding a trophy · o087 = a giant stopwatch · s095 = the man in a pool next to a giant stopwatch · s107 = the man standing at the pool edge holding a lifebuoy, looking at the viewer · s108 = OBJ: a world globe with a lifebuoy around it · s109 = the man at the pool edge next to a buddy, both giving the OK hand sign · s110 = the man at the pool edge breathing calmly next to a crossed-out fast-breathing icon · s111 = the man in a pool class with an instructor holding a clipboard · o111 = a certificate · s112 = the man talking with a friendly doctor who holds a stethoscope · s113 = the man waving at the viewer next to a cozy bed with a moon and stars
+[252] 3.5s | Y ahora, lo más importante de todo el vídeo. | s107
+[253] 4.2s | Todo esto es lo que describe la ciencia, no un reto para probar en casa. | s107
+[254] 5.0s | La Organización Mundial de la Salud calcula que cada año mueren ahogadas en el mundo unas trescientas | s108
+[255] 4.8s | mil personas, y considera el ahogamiento un problema de salud pública que se puede | s108
+[256] 3.3s | prevenir. Así que quédate con tres reglas. | s108,s109
+[257] 3.8s | Nunca practiques apnea solo: ni en el mar, ni en un lago, | s109
+[258] 3.6s | ni en la piscina de casa. Nunca hiperventiles antes de sumergirte, | s109,s110
+[259] 3.9s | porque engaña a tu alarma y puede provocar un desmayo bajo el agua sin aviso. | s110,s111,o111
+[260] 5.0s | Y si te atrae la apnea, aprende en un curso con instructores titulados y siempre bajo | s111,o111
+[261] 3.4s | supervisión. Si tienes algún problema de corazón o de pulmones, | s111,o111,s112
+[262] 3.8s | o simplemente tienes dudas, habla antes con un médico. | s112
+[263] 5.1s | Si te ha gustado, suscríbete: en el próximo vídeo vamos a ver qué hace tu cuerpo durante esas | s113
+[264] 6.1s | horas en las que no te enteras de nada, cada noche, cuando cierras los ojos. | s113
